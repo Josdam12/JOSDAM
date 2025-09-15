@@ -1,0 +1,1086 @@
+{
+  "questions": [
+    {
+      "question": "Which Question Paper Type of Chemistry is given to you?",
+      "options": [
+        {
+          "text": "TypeD",
+          "correct": false
+        },
+        {
+          "text": "TypeI",
+          "correct": true
+        },
+        {
+          "text": "TypeB",
+          "correct": false
+        },
+        {
+          "text": "TypeU",
+          "correct": false
+        }
+      ],
+      "explanation": "The question paper type is explicitly stated at the beginning of the exam paper. Based on common exam practices, the first question often asks about the paper type to ensure candidates are using the correct version."
+    },
+    {
+      "question": "The presence of an impurity in substance will cause the melting point to",
+      "options": [
+        {
+          "text": "bezero",
+          "correct": false
+        },
+        {
+          "text": "reduce",
+          "correct": true
+        },
+        {
+          "text": "increase",
+          "correct": false
+        },
+        {
+          "text": "bestable",
+          "correct": false
+        }
+      ],
+      "explanation": "The presence of an impurity in a substance generally disrupts the ordered crystal lattice, requiring less energy to break the intermolecular forces. This leads to a lowering of the melting point and often a broadening of the melting range."
+    },
+    {
+      "question": "What volume of carbon(II) oxide is produced by reacting excess carbon with 10dm³ of oxygen?",
+      "options": [
+        {
+          "text": "5dm³",
+          "correct": false
+        },
+        {
+          "text": "20dm³",
+          "correct": true
+        },
+        {
+          "text": "15dm³",
+          "correct": false
+        },
+        {
+          "text": "10dm³",
+          "correct": false
+        }
+      ],
+      "explanation": "The reaction between carbon and oxygen to produce carbon(II) oxide is $2C(s) + O₂(g) → 2CO(g)$. From the stoichiometry, 1 volume of oxygen reacts to produce 2 volumes of carbon(II) oxide. If 10 dm³ of oxygen are reacted, then $2 × 10 dm³ = 20 dm³$ of carbon(II) oxide will be produced."
+    },
+    {
+      "question": "From the diagram above, an ideal gas is represented by",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q4.jpg",
+      "options": [
+        {
+          "text": "M",
+          "correct": true
+        },
+        {
+          "text": "N",
+          "correct": false
+        },
+        {
+          "text": "K",
+          "correct": false
+        },
+        {
+          "text": "L",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a graph which is not provided. However, an ideal gas behavior is typically represented by a straight line in a pressure-volume or pressure-temperature graph, following ideal gas laws. Without the graph, a specific curve (M, N, K, L) cannot be identified."
+    },
+    {
+      "question": "The rate of diffusion of a gas Y is twice that of Z. If the relative molecular mass of Y is 64 and the two gases diffuse under the same conditions, find the relative molecular mass of Z.",
+      "options": [
+        {
+          "text": "32",
+          "correct": false
+        },
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "8",
+          "correct": false
+        },
+        {
+          "text": "16",
+          "correct": true
+        }
+      ],
+      "explanation": "According to Graham's Law of Diffusion, the rate of diffusion of a gas is inversely proportional to the square root of its molar mass ($Rate_Y / Rate_Z = \\sqrt{M_Z / M_Y}$). Given $Rate_Y = 2 \times Rate_Z$ and $M_Y = 64$. So, $2 = \\sqrt{M_Z / 64}$. Squaring both sides, $4 = M_Z / 64$. Therefore, $M_Z = 4 \times 64 = 256$. There might be a discrepancy with the provided answer key (D. 16). If the question implies $Rate_Z = 2 \times Rate_Y$, then $1/2 = \\sqrt{M_Z / 64}$, so $1/4 = M_Z / 64$, leading to $M_Z = 16$. Given the answer key, this reverse interpretation is likely."
+    },
+    {
+      "question": "The radioisotope used in industrial radiography for the rapid checking of faults in welds and casting is",
+      "options": [
+        {
+          "text": "Carbon-14",
+          "correct": false
+        },
+        {
+          "text": "phosphorus-32",
+          "correct": false
+        },
+        {
+          "text": "cobalt-60",
+          "correct": true
+        },
+        {
+          "text": "iodine-131",
+          "correct": false
+        }
+      ],
+      "explanation": "Cobalt-60 ($⁶⁰Co$) is a gamma-ray emitter widely used in industrial radiography for non-destructive testing, such as detecting flaws in welds and castings, due to its high penetrating power."
+    },
+    {
+      "question": "How many unpaired electrons are in the p-orbitals of a fluorine atom?",
+      "options": [
+        {
+          "text": "3",
+          "correct": false
+        },
+        {
+          "text": "0",
+          "correct": false
+        },
+        {
+          "text": "1",
+          "correct": true
+        },
+        {
+          "text": "2",
+          "correct": false
+        }
+      ],
+      "explanation": "Fluorine (F) has an atomic number of 9. Its electron configuration is $1s²2s²2p⁵$. The p-orbitals have 5 electrons. According to Hund's rule, the three p-orbitals will be filled with one electron each, then the remaining two electrons will pair up in two of the orbitals. This leaves one unpaired electron in the p-sublevel."
+    },
+    {
+      "question": "The radioactive emission with the least ionization power is",
+      "options": [
+        {
+          "text": "$\\alpha$-particles",
+          "correct": false
+        },
+        {
+          "text": "X-rays",
+          "correct": false
+        },
+        {
+          "text": "$\\gamma$-rays",
+          "correct": true
+        },
+        {
+          "text": "$\\beta$-particles",
+          "correct": false
+        }
+      ],
+      "explanation": "Gamma-rays (γ-rays) are electromagnetic radiation, not particles. They have the highest penetrating power but the least ionizing power among alpha (α), beta (β), and gamma emissions. Alpha particles have the highest ionizing power, followed by beta particles."
+    },
+    {
+      "question": "The shape of the carbon(IV) oxide molecule is",
+      "options": [
+        {
+          "text": "pyramidal",
+          "correct": false
+        },
+        {
+          "text": "linear",
+          "correct": true
+        },
+        {
+          "text": "angular",
+          "correct": false
+        },
+        {
+          "text": "tetrahedral",
+          "correct": false
+        }
+      ],
+      "explanation": "Carbon(IV) oxide ($CO₂$) has a central carbon atom double-bonded to two oxygen atoms. Due to the presence of two double bonds and no lone pairs on the central carbon, the electron geometry and molecular geometry are both linear, with a bond angle of 180°."
+    },
+    {
+      "question": "Which of the following molecules is held together by hydrogen bond?",
+      "options": [
+        {
+          "text": "$CH₄$",
+          "correct": false
+        },
+        {
+          "text": "$HBr$",
+          "correct": false
+        },
+        {
+          "text": "$H₂SO₄$",
+          "correct": false
+        },
+        {
+          "text": "$HF$",
+          "correct": true
+        }
+      ],
+      "explanation": "Hydrogen bonding occurs when hydrogen is directly bonded to a highly electronegative atom (N, O, or F). Among the given options, only Hydrogen Fluoride (HF) has a hydrogen atom directly bonded to fluorine, allowing for strong hydrogen bonds between HF molecules. $CH₄$, $HBr$, and $H₂SO₄$ do not exhibit hydrogen bonding in the same way."
+    },
+    {
+      "question": "The bond formed between two elements with electron configurations $1s²2s²2p⁶3s²$ and $1s²2s²2p⁴$ is",
+      "options": [
+        {
+          "text": "metallic",
+          "correct": false
+        },
+        {
+          "text": "covalent",
+          "correct": false
+        },
+        {
+          "text": "dative",
+          "correct": false
+        },
+        {
+          "text": "ionic",
+          "correct": true
+        }
+      ],
+      "explanation": "The first element has electron configuration $1s²2s²2p⁶3s²$, which is Magnesium (Mg), a Group 2 metal. The second element has electron configuration $1s²2s²2p⁴$, which is Oxygen (O), a Group 16 non-metal. A metal (Mg) reacting with a non-metal (O) typically forms an ionic bond through the transfer of electrons. Magnesium will lose 2 electrons to form $Mg²⁺$, and oxygen will gain 2 electrons to form $O²⁻$."
+    },
+    {
+      "question": "The constituent of air that acts as a diluent is",
+      "options": [
+        {
+          "text": "nitrogen",
+          "correct": true
+        },
+        {
+          "text": "carbon(IV) oxide",
+          "correct": false
+        },
+        {
+          "text": "noble gases",
+          "correct": false
+        },
+        {
+          "text": "oxygen",
+          "correct": false
+        }
+      ],
+      "explanation": "Nitrogen ($N₂$) makes up about 78% of the Earth's atmosphere. It is relatively unreactive and serves to dilute the more reactive oxygen, preventing rapid combustion and making the air suitable for respiration."
+    },
+    {
+      "question": "Steam changes the colour of anhydrous cobalt(II) chloride from",
+      "options": [
+        {
+          "text": "white to red",
+          "correct": false
+        },
+        {
+          "text": "blue to white",
+          "correct": false
+        },
+        {
+          "text": "blue to pink",
+          "correct": true
+        },
+        {
+          "text": "white to blue",
+          "correct": false
+        }
+      ],
+      "explanation": "Anhydrous cobalt(II) chloride ($CoCl₂$) is blue. When it absorbs water (e.g., from steam), it forms hydrated cobalt(II) chloride, which is pink. This color change is used as a test for the presence of water."
+    },
+    {
+      "question": "An example of a hygroscopic substance is",
+      "options": [
+        {
+          "text": "CuO(s).",
+          "correct": false
+        },
+        {
+          "text": "MgCl₂(s).",
+          "correct": false
+        },
+        {
+          "text": "CaCl₂(s).",
+          "correct": false
+        },
+        {
+          "text": "NaOH(s).",
+          "correct": true
+        }
+      ],
+      "explanation": "A hygroscopic substance is one that readily absorbs moisture from the atmosphere. Sodium hydroxide (NaOH(S)) is a highly hygroscopic substance, often deliquescent (absorbs enough moisture to dissolve). Copper(II) oxide (CuO(S)), Magnesium chloride (MgCl₂(S)), and Calcium chloride (CaCl₂(S)) are also hygroscopic, but NaOH is a strong example."
+    },
+    {
+      "question": "If 24.4g of lead(II) trioxonitrate(V) were dissolved in 42g of distilled water at 20°C; calculate the solubility of the solute in $gdm⁻³$.",
+      "options": [
+        {
+          "text": "581.000",
+          "correct": true
+        },
+        {
+          "text": "0.581",
+          "correct": false
+        },
+        {
+          "text": "5.810",
+          "correct": false
+        },
+        {
+          "text": "58.100",
+          "correct": false
+        }
+      ],
+      "explanation": "Solubility in g/dm³ is calculated as (mass of solute / mass of solvent) × 1000 g/dm³. Given 24.4g of solute in 42g of water. If we assume the density of water is 1 g/cm³, then 42g of water is 42 cm³ or 0.042 dm³. Solubility = $(24.4 g / 0.042 dm³) = 580.95 g/dm³$, which rounds to 581.000 g/dm³. If the question implies solubility in g per 100g of water, then $(24.4/42) * 100 = 58.1 g/100g$. However, the unit is gdm⁻³."
+    },
+    {
+      "question": "The solvent used for removing grease stain is",
+      "options": [
+        {
+          "text": "turpentine",
+          "correct": false
+        },
+        {
+          "text": "ammoniasolution",
+          "correct": true
+        },
+        {
+          "text": "ethanol",
+          "correct": false
+        },
+        {
+          "text": "solutionofboraxinwater",
+          "correct": false
+        }
+      ],
+      "explanation": "Ammonia solution is alkaline and can effectively dissolve and remove grease stains by saponifying fats and oils into soluble soaps."
+    },
+    {
+      "question": "In a water body, too much sewage leads to",
+      "options": [
+        {
+          "text": "a decrease in the temperature of the water which cause in death of aquatic animals",
+          "correct": false
+        },
+        {
+          "text": "an increase in the number of aquatic animals in the water",
+          "correct": false
+        },
+        {
+          "text": "an increase in the bacterial population which reduces the level of oxygen in the water",
+          "correct": true
+        },
+        {
+          "text": "a decrease in the bacterial population which increases the level of oxygen in the water",
+          "correct": false
+        }
+      ],
+      "explanation": "Too much sewage in a water body leads to an increase in the bacterial population (due to abundant organic matter). These bacteria consume large amounts of dissolved oxygen during decomposition, leading to a reduction in oxygen levels (eutrophication), which can cause the death of aquatic animals."
+    },
+    {
+      "question": "10.0dm³ of water was added to 2.0$moldm⁻³$ of 2.5dm³ solution of HCl. What is the concentration of the final solution in $moldm⁻³$?",
+      "options": [
+        {
+          "text": "0.4",
+          "correct": true
+        },
+        {
+          "text": "8.0",
+          "correct": false
+        },
+        {
+          "text": "2.0",
+          "correct": false
+        },
+        {
+          "text": "0.5",
+          "correct": false
+        }
+      ],
+      "explanation": "Using the dilution formula $M₁V₁ = M₂V₂$. Initial concentration $M₁ = 2.0 mol dm⁻³$. Initial volume $V₁ = 2.5 dm³$. Final volume $V₂ = 10.0 dm³ (added water) + 2.5 dm³ (original solution) = 12.5 dm³$. $M₂ = (M₁V₁) / V₂ = (2.0 mol dm⁻³ × 2.5 dm³) / 12.5 dm³ = 5.0 / 12.5 = 0.4 mol dm⁻³$."
+    },
+    {
+      "question": "Three drops of a 1.0$moldm⁻³$ solution of HCl was added to 20cm³ of a solution of pH 6.4. The pH of the resulting solution will be",
+      "options": [
+        {
+          "text": "close to that of pure water",
+          "correct": false
+        },
+        {
+          "text": "less than 6.4",
+          "correct": true
+        },
+        {
+          "text": "greater than 6.4",
+          "correct": false
+        },
+        {
+          "text": "unaltered",
+          "correct": false
+        }
+      ],
+      "explanation": "Adding a strong acid (HCl) to a solution with a pH of 6.4 (which is slightly acidic or near neutral) will increase the concentration of $H⁺$ ions. This will cause the pH to decrease, making the solution more acidic, so the pH will be less than 6.4."
+    },
+    {
+      "question": "Which of the following substances is not a salt?",
+      "options": [
+        {
+          "text": "Aluminium oxide",
+          "correct": true
+        },
+        {
+          "text": "Sodium hydrogentrioxosulphate(V)",
+          "correct": false
+        },
+        {
+          "text": "Sodium trioxocarbonate(V)",
+          "correct": false
+        },
+        {
+          "text": "Zinc chloride",
+          "correct": false
+        }
+      ],
+      "explanation": "A salt is an ionic compound formed from the reaction of an acid and a base. Aluminium oxide ($Al₂O₃$) is an amphoteric oxide, not typically classified as a salt in the same way as ionic compounds like sodium hydrogentrioxosulphate(V) ($NaHSO₄$), sodium trioxocarbonate(V) ($Na₂CO₃$), or zinc chloride ($ZnCl₂$)."
+    },
+    {
+      "question": "An insoluble salt can be prepared by",
+      "options": [
+        {
+          "text": "the reaction of trioxocarbonate(V) with an acid",
+          "correct": false
+        },
+        {
+          "text": "double decomposition",
+          "correct": true
+        },
+        {
+          "text": "the action of dilute acid on an insoluble base",
+          "correct": false
+        },
+        {
+          "text": "the reaction of metals with an acid",
+          "correct": false
+        }
+      ],
+      "explanation": "An insoluble salt can generally be prepared by a double decomposition (precipitation) reaction, where two soluble salts react to form an insoluble product. For example, $AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)$."
+    },
+    {
+      "question": "2$H₂O(l)+2F₂(g)→4HF(aq)+O₂(g)$ In the reaction above, the substance that is being reduced is",
+      "options": [
+        {
+          "text": "$O₂(g)$",
+          "correct": false
+        },
+        {
+          "text": "$H₂O(l)$",
+          "correct": false
+        },
+        {
+          "text": "$F₂(g)$",
+          "correct": true
+        },
+        {
+          "text": "$HF$(aq)",
+          "correct": false
+        }
+      ],
+      "explanation": "In the reaction $2H₂O(l) + 2F₂(g) → 4HF(aq) + O₂(g)$: The oxidation state of Fluorine (F) in $F₂(g)$ is 0. In $HF(aq)$, the oxidation state of F is -1. Since the oxidation state of F decreases from 0 to -1, $F₂(g)$ is gaining electrons and is therefore being reduced. Water is oxidized (O goes from -2 to 0 in $O₂$)."
+    },
+    {
+      "question": "Zn(s)+$CuSO₄(aq)→ZnSO₄(aq)+Cu(s)$ In the reaction above, the oxidizing agent is",
+      "options": [
+        {
+          "text": "$CuSO₄(aq)$",
+          "correct": true
+        },
+        {
+          "text": "$ZnSO₄(aq)$",
+          "correct": false
+        },
+        {
+          "text": "$Cu(s)$",
+          "correct": false
+        },
+        {
+          "text": "$Zn(s)$",
+          "correct": false
+        }
+      ],
+      "explanation": "In the reaction $Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)$: Zinc (Zn) goes from oxidation state 0 to +2 (oxidized). Copper ($Cu²⁺$ in $CuSO₄$) goes from oxidation state +2 to 0 (reduced). The oxidizing agent is the species that causes oxidation by being reduced itself. Therefore, $CuSO₄(aq)$ (specifically $Cu²⁺$) is the oxidizing agent."
+    },
+    {
+      "question": "In an electrochemical cell, polarization is caused by",
+      "options": [
+        {
+          "text": "chlorine",
+          "correct": false
+        },
+        {
+          "text": "oxygen",
+          "correct": false
+        },
+        {
+          "text": "tetraoxosulphate(VI) acid",
+          "correct": false
+        },
+        {
+          "text": "hydrogen",
+          "correct": true
+        }
+      ],
+      "explanation": "In an electrochemical cell (especially in simple voltaic cells like the Daniell cell), polarization is often caused by the accumulation of hydrogen gas bubbles on the cathode, which increases the resistance and reduces the effective surface area for the reaction, thereby decreasing the cell's efficiency."
+    },
+    {
+      "question": "Calculate the volume in $cm³$ of oxygen evolved at S.T.P. when a current of 5A is passed through acidified water for 193s {F=96500Cmol⁻¹, Molar volume of a gas at S.T.P.=22.4dm³}",
+      "options": [
+        {
+          "text": "224.000dm³",
+          "correct": false
+        },
+        {
+          "text": "0.056dm³",
+          "correct": true
+        },
+        {
+          "text": "0.224dm³",
+          "correct": false
+        },
+        {
+          "text": "56.000dm³",
+          "correct": false
+        }
+      ],
+      "explanation": "For oxygen evolution from acidified water, the reaction at the anode is $2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻$. This means 4 moles of electrons are required to produce 1 mole of $O₂$. Charge $Q = I \times t = 5 A \times 193 s = 965 C$. Moles of electrons = $Q / F = 965 C / 96500 C/mol = 0.01 mol e⁻$. Moles of $O₂ = 0.01 mol e⁻ / 4 = 0.0025 mol O₂$. Volume of $O₂$ at STP = $0.0025 mol × 22.4 dm³/mol = 0.056 dm³$. In cm³, $0.056 dm³ × 1000 cm³/dm³ = 56.0 cm³$. The options are given in $dm³$ and the correct answer is $0.056 dm³$."
+    },
+    {
+      "question": "In an endothermic reaction, if there is a loss in entropy the reaction will",
+      "options": [
+        {
+          "text": "be indeterminate",
+          "correct": false
+        },
+        {
+          "text": "be spontaneous",
+          "correct": false
+        },
+        {
+          "text": "not be spontaneous",
+          "correct": true
+        },
+        {
+          "text": "be at equilibrium",
+          "correct": false
+        }
+      ],
+      "explanation": "The spontaneity of a reaction is determined by the Gibbs free energy change: $ΔG = ΔH - TΔS$. For an endothermic reaction, $ΔH$ is positive. If there is a loss in entropy, $ΔS$ is negative. Therefore, $ΔG = (positive) - T(negative) = positive + T(positive)$. Since $ΔG$ will be positive under these conditions, the reaction will not be spontaneous."
+    },
+    {
+      "question": "2$SO₂(g)+O₂(g)⇌2SO₃(g)$ $ΔH= −395.7kJmol⁻¹$ In the reaction above, the concentration of $SO₃(g)$ can be increased by",
+      "options": [
+        {
+          "text": "decreasing the pressure",
+          "correct": false
+        },
+        {
+          "text": "decreasing the temperature",
+          "correct": true
+        },
+        {
+          "text": "increasing the temperature",
+          "correct": false
+        },
+        {
+          "text": "the addition of catalyst",
+          "correct": false
+        }
+      ],
+      "explanation": "For the exothermic reaction $2SO₂(g) + O₂(g) ⇌ 2SO₃(g)$ ($ΔH = -395.7 kJmol⁻¹$): According to Le Chatelier's principle, to increase the concentration of $SO₃(g)$ (product), the equilibrium needs to shift to the right. Since the forward reaction is exothermic, decreasing the temperature will favor the forward reaction (to release more heat), thus increasing the yield of $SO₃(g)$."
+    },
+    {
+      "question": "The minimum amount of energy required for a reaction to take place is",
+      "options": [
+        {
+          "text": "lattice energy",
+          "correct": false
+        },
+        {
+          "text": "ionization energy",
+          "correct": false
+        },
+        {
+          "text": "activation energy",
+          "correct": true
+        },
+        {
+          "text": "kinetic energy",
+          "correct": false
+        }
+      ],
+      "explanation": "Activation energy is the minimum amount of energy that reactant molecules must possess for a chemical reaction to occur. It represents an energy barrier that must be overcome."
+    },
+    {
+      "question": "In the graph above, the activation energy of the catalyzed reaction is",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q29.jpg",
+      "options": [
+        {
+          "text": "100KJ",
+          "correct": true
+        },
+        {
+          "text": "300KJ",
+          "correct": false
+        },
+        {
+          "text": "250KJ",
+          "correct": false
+        },
+        {
+          "text": "200KJ",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a graph showing reaction energy profiles. The activation energy of a catalyzed reaction is the difference between the energy of the transition state of the catalyzed reaction and the energy of the reactants. Without the specific graph, it's impossible to determine the exact value (100KJ, 200KJ, 250KJ, 300KJ). However, knowing that catalysts lower the activation energy, the value for the catalyzed reaction would be lower than the uncatalyzed one."
+    },
+    {
+      "question": "3$Fe(S)+4H₂O(g)⇌Fe₃O₄(s)+4H₂(g)$. The equilibrium constant, K, of the reaction above is represented as",
+      "options": [
+        {
+          "text": "$[Fe₃O₄][H₂]$ $[Fe][H₂O]$",
+          "correct": false
+        },
+        {
+          "text": "$[H₂O]⁴$ $[H₂]⁴$",
+          "correct": false
+        },
+        {
+          "text": "$[H₂]⁴$ $[H₂O]⁴$",
+          "correct": true
+        },
+        {
+          "text": "$[Fe]³[H₂O]²$ $[Fe₃O₄][H₂]⁴$",
+          "correct": false
+        }
+      ],
+      "explanation": "For the heterogeneous equilibrium $3Fe(s) + 4H₂O(g) ⇌ Fe₃O₄(s) + 4H₂(g)$: The equilibrium constant (K) expression includes only the concentrations (or partial pressures) of gaseous or aqueous species. Pure solids and liquids are not included. Therefore, $K = [H₂]⁴ / [H₂O]⁴$."
+    },
+    {
+      "question": "Which of the following compounds is a neutral oxide?",
+      "options": [
+        {
+          "text": "Carbon(IV) oxide",
+          "correct": false
+        },
+        {
+          "text": "Sulphur(VI) oxide",
+          "correct": false
+        },
+        {
+          "text": "Sulphur(IV) oxide",
+          "correct": false
+        },
+        {
+          "text": "Carbon(II) oxide",
+          "correct": true
+        }
+      ],
+      "explanation": "Neutral oxides are oxides that do not exhibit acidic or basic properties and do not react with acids or bases. Carbon(II) oxide (CO) is a classic example of a neutral oxide. Carbon(IV) oxide ($CO₂$) is acidic, Sulphur(VI) oxide ($SO₃$) is acidic, and Sulphur(IV) oxide ($SO₂$) is acidic."
+    },
+    {
+      "question": "In the laboratory preparation of ammonia, the flask is placed in a slanting position so as to",
+      "options": [
+        {
+          "text": "prevent condensed water from breaking the reaction flask",
+          "correct": true
+        },
+        {
+          "text": "enable the proper mixing of the reactions in the flask",
+          "correct": false
+        },
+        {
+          "text": "enhance the speed of the reaction",
+          "correct": false
+        },
+        {
+          "text": "prevent formation of precipitate",
+          "correct": false
+        }
+      ],
+      "explanation": "In the laboratory preparation of ammonia ($NH₃$) by heating ammonium chloride and calcium hydroxide, the flask is placed in a slanting (downward) position to prevent condensed water vapor (formed during the reaction or from moisture in reactants) from flowing back onto the hot glass and cracking the reaction flask due to sudden cooling."
+    },
+    {
+      "question": "Which of the gases is employed as an anaesthesia?",
+      "options": [
+        {
+          "text": "$N₂O$",
+          "correct": true
+        },
+        {
+          "text": "$NO₂$",
+          "correct": false
+        },
+        {
+          "text": "$NH₃$",
+          "correct": false
+        },
+        {
+          "text": "$NO$",
+          "correct": false
+        }
+      ],
+      "explanation": "Nitrous oxide ($N₂O$), commonly known as 'laughing gas', is used as an anesthetic in medical and dental procedures due to its analgesic and sedative properties."
+    },
+    {
+      "question": "Sulphur(IV) oxide is a strong reducing agent in the presence of water due to the formation of",
+      "options": [
+        {
+          "text": "hydroxide ion",
+          "correct": false
+        },
+        {
+          "text": "sulphur(VI) oxide",
+          "correct": false
+        },
+        {
+          "text": "hydrogen sulphide",
+          "correct": false
+        },
+        {
+          "text": "trioxosulphate(IV) salt",
+          "correct": true
+        }
+      ],
+      "explanation": "Sulphur(IV) oxide ($SO₂$) acts as a strong reducing agent in the presence of water because it gets oxidized to sulphuric acid ($H₂SO₄$), where sulphur's oxidation state changes from +4 to +6. In aqueous solution, it forms sulphurous acid ($H₂SO₃$), which can be oxidized to trioxosulphate(IV) salt or sulphate."
+    },
+    {
+      "question": "A metal that forms soluble trioxosulphate(IV) ion is",
+      "options": [
+        {
+          "text": "barium",
+          "correct": false
+        },
+        {
+          "text": "potassium",
+          "correct": true
+        },
+        {
+          "text": "manganese",
+          "correct": false
+        },
+        {
+          "text": "aluminium",
+          "correct": false
+        }
+      ],
+      "explanation": "Most trioxosulphate(IV) salts (sulfites) are insoluble, except those of alkali metals (Group 1) and ammonium. Potassium (an alkali metal) forms soluble salts. Therefore, potassium trioxosulphate(IV) ion ($K₂SO₃$) is soluble."
+    },
+    {
+      "question": "Copper is displaced from the solution of its salts by most metals because it",
+      "options": [
+        {
+          "text": "is a transition element",
+          "correct": false
+        },
+        {
+          "text": "is at the bottom of the activity series",
+          "correct": false
+        },
+        {
+          "text": "is very reactive",
+          "correct": false
+        },
+        {
+          "text": "has completely filled 3d-orbitals",
+          "correct": true
+        }
+      ],
+      "explanation": "Copper is less reactive than most common metals (e.g., zinc, iron, lead) and is below them in the activity series. Therefore, more reactive metals can displace copper from solutions of its salts."
+    },
+    {
+      "question": "The coloured nature of transition metal ions are associated with their partially filled",
+      "options": [
+        {
+          "text": "f-orbital",
+          "correct": false
+        },
+        {
+          "text": "s-orbital",
+          "correct": false
+        },
+        {
+          "text": "p-orbital",
+          "correct": false
+        },
+        {
+          "text": "d-orbital",
+          "correct": true
+        }
+      ],
+      "explanation": "The characteristic colored nature of transition metal ions is primarily associated with their partially filled d-orbitals. The d-electrons can absorb specific wavelengths of visible light and undergo d-d electronic transitions, resulting in the complementary color being observed."
+    },
+    {
+      "question": "Aluminium containers are frequently used to transport trioxonitrate (V) acid because aluminium",
+      "options": [
+        {
+          "text": "has a silvery-white appearance",
+          "correct": false
+        },
+        {
+          "text": "has a low density",
+          "correct": false
+        },
+        {
+          "text": "does not react with the acid",
+          "correct": true
+        },
+        {
+          "text": "does not corrode",
+          "correct": false
+        }
+      ],
+      "explanation": "Aluminium containers are frequently used to transport concentrated trioxonitrate(V) acid (nitric acid) because aluminium forms a thin, tough, and impervious layer of aluminium oxide ($Al₂O₃$) on its surface when exposed to air. This passive oxide layer protects the underlying metal from further reaction with the acid, making aluminium appear unreactive to concentrated nitric acid."
+    },
+    {
+      "question": "2-methylbutan-2-ol is an example of a",
+      "options": [
+        {
+          "text": "dihydric alkanol",
+          "correct": false
+        },
+        {
+          "text": "tertiary alkanol",
+          "correct": true
+        },
+        {
+          "text": "secondary alkanol",
+          "correct": false
+        },
+        {
+          "text": "primary alkanol",
+          "correct": false
+        }
+      ],
+      "explanation": "2-methylbutan-2-ol ($CH₃CH₂C(CH₃)(OH)CH₃$) is an alcohol where the carbon atom bearing the hydroxyl group (-OH) is bonded to three other carbon atoms (one ethyl and two methyl groups). This makes it a tertiary alkanol."
+    },
+    {
+      "question": "The reaction between ammonia and ethyl ethanoate produces",
+      "options": [
+        {
+          "text": "propanol and ethanamide",
+          "correct": false
+        },
+        {
+          "text": "propanol and propanamide",
+          "correct": false
+        },
+        {
+          "text": "ethanol and propanamide",
+          "correct": false
+        },
+        {
+          "text": "ethanol and ethanamide",
+          "correct": true
+        }
+      ],
+      "explanation": "The reaction between ammonia ($NH₃$) and an ester like ethyl ethanoate ($CH₃COOCH₂CH₃$) is an ammonolysis reaction. It produces an amide and an alcohol. Specifically, ethyl ethanoate reacts with ammonia to form ethanamide ($CH₃CONH₂$) and ethanol ($CH₃CH₂OH$)."
+    },
+    {
+      "question": "The decarboxylation of ethanoic acid will produce carbon(IV) oxide and",
+      "options": [
+        {
+          "text": "methane",
+          "correct": true
+        },
+        {
+          "text": "ethane",
+          "correct": false
+        },
+        {
+          "text": "propane",
+          "correct": false
+        },
+        {
+          "text": "butane",
+          "correct": false
+        }
+      ],
+      "explanation": "Decarboxylation of an alkanoic acid involves the removal of a carboxyl group (-COOH) as carbon(IV) oxide ($CO₂$). If ethanoic acid ($CH₃COOH$) undergoes decarboxylation, the remaining $CH₃$ group will combine with a hydrogen atom to form methane ($CH₄$)."
+    },
+    {
+      "question": "The compound above is an",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q42.jpg",
+      "options": [
+        {
+          "text": "alkanone",
+          "correct": true
+        },
+        {
+          "text": "alkanoate",
+          "correct": false
+        },
+        {
+          "text": "alkanal",
+          "correct": false
+        },
+        {
+          "text": "alkanol",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a diagram of a compound. Without the diagram, it's impossible to definitively identify the compound's class (alkanone, alkanoate, alkanal, alkanol). However, based on the answer key (Alkanone), the diagram likely depicted a ketone (e.g., propanone, $CH₃COCH₃$)."
+    },
+    {
+      "question": "The compound that will react with sodium hydroxide to form salt and water is",
+      "options": [
+        {
+          "text": "$C₆H₁₂O₆$",
+          "correct": false
+        },
+        {
+          "text": "$(CH₃)₃COH$",
+          "correct": false
+        },
+        {
+          "text": "$CH₃CH=CH₂$",
+          "correct": false
+        },
+        {
+          "text": "$CH₃CH₂COOH$",
+          "correct": true
+        }
+      ],
+      "explanation": "The compound that will react with sodium hydroxide (a strong base) to form salt and water is an acid. Among the options: $C₆H₁₂O₆$ (glucose) is a sugar, $(CH₃)₃COH$ (tert-butanol) is an alcohol, $CH₃CH=CH₂$ (propene) is an alkene. $CH₃CH₂COOH$ (propanoic acid) is a carboxylic acid, which will react with NaOH in a neutralization reaction to form sodium propanoate (salt) and water."
+    },
+    {
+      "question": "Which of the following compounds in solution will turn red litmus paper blue?",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q44.jpg",
+      "options": [
+        {
+          "text": "",
+          "correct": true
+        }
+      ],
+      "explanation": "This question refers to a diagram of compounds. Without the diagram, it's impossible to identify which compound turns red litmus paper blue. However, a compound that turns red litmus paper blue is a base or an alkaline solution. Common organic bases include amines."
+    },
+    {
+      "question": "The dehydration of ammonium salts of alkanoic acids produces a compound with the general formula",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q45.jpg",
+      "options": [
+        {
+          "text": "",
+          "correct": true
+        }
+      ],
+      "explanation": "This question refers to a diagram/general formula. The dehydration of ammonium salts of alkanoic acids (e.g., $RCOONH₄$) typically produces amides ($RCONH₂$) and water. The general formula for a primary amide is $RCONH₂$."
+    },
+    {
+      "question": "Which of the following fraction is used as raw material for the cracking process?",
+      "options": [
+        {
+          "text": "kerosene",
+          "correct": false
+        },
+        {
+          "text": "lubricating oil",
+          "correct": true
+        },
+        {
+          "text": "bitumen",
+          "correct": false
+        },
+        {
+          "text": "diesel oils",
+          "correct": false
+        }
+      ],
+      "explanation": "Lubricating oil (or gas oil/heavy gas oil) is a heavier fraction obtained from the fractional distillation of crude oil. It is often used as a raw material for the cracking process, which breaks down large hydrocarbon molecules into smaller, more valuable ones (like gasoline and alkenes)."
+    },
+    {
+      "question": "An organic compound with a pleasant smell is likely to have a general formula",
+      "options": [
+        {
+          "text": "$C_nH_{2n+1}CHO$",
+          "correct": false
+        },
+        {
+          "text": "$C_nH_{2n+1}COOH$",
+          "correct": false
+        },
+        {
+          "text": "$C_nH_{2n+1}COOC_nH_{2n+1}$",
+          "correct": true
+        },
+        {
+          "text": "$C_nH_{2n+1}COC_nH_{2n+1}$",
+          "correct": false
+        }
+      ],
+      "explanation": "Organic compounds with a pleasant smell are typically esters. Esters have the general formula $RCOOR'$, where R and R' are alkyl groups. This corresponds to $CnH2n+1COOCnH2n+1$ (assuming R and R' are saturated alkyl groups). Alkanals (aldehydes) have a general formula $CnH2n+1CHO$, alkanoic acids $CnH2n+1COOH$, and alkanones $CnH2n+1COCnH2n+1$."
+    },
+    {
+      "question": "A primary amide is generally represented by the formula",
+      "options": [
+        {
+          "text": "$RCOOR$",
+          "correct": false
+        },
+        {
+          "text": "$RCONH₂$",
+          "correct": true
+        },
+        {
+          "text": "$RCONHR$",
+          "correct": false
+        },
+        {
+          "text": "$RCONR₂$",
+          "correct": false
+        }
+      ],
+      "explanation": "A primary amide is a derivative of a carboxylic acid where the -OH group of the carboxyl group is replaced by an -$NH₂$ group. Its general formula is $RCONH₂$, where R is an alkyl or aryl group."
+    },
+    {
+      "question": "The IUPAC nomenclature for the compound above is",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q49.jpg",
+      "options": [
+        {
+          "text": "4-methylpent-1-ene",
+          "correct": true
+        },
+        {
+          "text": "3-methylpent-2-ene",
+          "correct": false
+        },
+        {
+          "text": "2-methylpent-1-ene",
+          "correct": false
+        },
+        {
+          "text": "2-methylpent-4-ene",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a diagram of a compound. Without the diagram, the IUPAC nomenclature cannot be definitively determined. However, based on the answer key (4-methylpent-1-ene), the compound is an alkene with a 5-carbon chain (pentene), a double bond at position 1, and a methyl group at position 4."
+    },
+    {
+      "question": "An organic compound contains 60% carbon, 13.3% hydrogen and 26.7% oxygen. Calculate the empirical formula (C=12, H=1, O=16)",
+      "options": [
+        {
+          "text": "$C₅H₁₂O$",
+          "correct": false
+        },
+        {
+          "text": "$C₃H₈O$",
+          "correct": true
+        },
+        {
+          "text": "$C₆H₁₃O₂$",
+          "correct": false
+        },
+        {
+          "text": "$C₄H₉O$",
+          "correct": false
+        }
+      ],
+      "explanation": "To find the empirical formula: C: $60/12 = 5$; H: $13.3/1 = 13.3$; O: $26.7/16 = 1.66875$. Divide by the smallest value (1.66875): C: $5/1.66875 \\approx 3$; H: $13.3/1.66875 \\approx 8$; O: $1.66875/1.66875 = 1$. The empirical formula is $C₃H₈O$."
+    }
+  ]
+}

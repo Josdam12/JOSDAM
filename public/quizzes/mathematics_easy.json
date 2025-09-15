@@ -1,0 +1,664 @@
+{
+  "questions": [
+    {
+      "question": "Round the number 4768 to the nearest hundred.",
+      "options": [
+        {
+          "text": "4700",
+          "correct": false
+        },
+        {
+          "text": "4800",
+          "correct": true
+        },
+        {
+          "text": "4770",
+          "correct": false
+        },
+        {
+          "text": "5000",
+          "correct": false
+        }
+      ],
+      "explanation": "The hundreds digit is 7. The next digit (tens) is 6, which is 5 or more, so we round up. 47 becomes 48, and the rest of the digits are zeros."
+    },
+    {
+      "question": "Estimate the value of 79 x 32 by rounding each number to the nearest ten.",
+      "options": [
+        {
+          "text": "2100",
+          "correct": false
+        },
+        {
+          "text": "2400",
+          "correct": true
+        },
+        {
+          "text": "2800",
+          "correct": false
+        },
+        {
+          "text": "3000",
+          "correct": false
+        }
+      ],
+      "explanation": "Round 79 to 80 and 32 to 30. Multiply to get 80 x 30 = 2400."
+    },
+    {
+      "question": "Round the number 5.674 to two decimal places.",
+      "options": [
+        {
+          "text": "5.67",
+          "correct": true
+        },
+        {
+          "text": "5.6",
+          "correct": false
+        },
+        {
+          "text": "5.68",
+          "correct": false
+        },
+        {
+          "text": "5.7",
+          "correct": false
+        }
+      ],
+      "explanation": "The second decimal place is 7. The third decimal place is 4. Since 4 is less than 5, we keep the second decimal place as 7 and truncate the rest."
+    },
+    {
+      "question": "A length is measured as 4.5 cm, rounded to one decimal place. What is the lower bound of the actual length?",
+      "options": [
+        {
+          "text": "4.4 cm",
+          "correct": false
+        },
+        {
+          "text": "4.45 cm",
+          "correct": true
+        },
+        {
+          "text": "4.5 cm",
+          "correct": false
+        },
+        {
+          "text": "4.0 cm",
+          "correct": false
+        }
+      ],
+      "explanation": "When a number is rounded to one decimal place, the range of possible values is from 4.45 up to (but not including) 4.55. The lower bound is the smallest value it could have been."
+    },
+    {
+      "question": "Round the number 0.08349 to three significant figures.",
+      "options": [
+        {
+          "text": "0.083",
+          "correct": false
+        },
+        {
+          "text": "0.0834",
+          "correct": false
+        },
+        {
+          "text": "0.0835",
+          "correct": true
+        },
+        {
+          "text": "0.084",
+          "correct": false
+        }
+      ],
+      "explanation": "The first significant figure is 8. The second is 3, and the third is 4. The digit after the third significant figure is 9, which is 5 or more, so we round the 4 up to 5."
+    },
+    {
+      "question": "Which of the following is the best estimate for the value of 48.9 / 9.8?",
+      "options": [
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "5",
+          "correct": true
+        },
+        {
+          "text": "6",
+          "correct": false
+        },
+        {
+          "text": "7",
+          "correct": false
+        }
+      ],
+      "explanation": "Round 48.9 to 50 and 9.8 to 10. The estimated value is 50 / 10 = 5."
+    },
+    {
+      "question": "A bag of rice weighs 10.3 kg, rounded to one decimal place. What is the error interval for the weight?",
+      "options": [
+        {
+          "text": "10.25 ≤ w < 10.35",
+          "correct": true
+        },
+        {
+          "text": "10.3 ≤ w < 10.4",
+          "correct": false
+        },
+        {
+          "text": "10.2 ≤ w < 10.3",
+          "correct": false
+        },
+        {
+          "text": "10.25 < w ≤ 10.35",
+          "correct": false
+        }
+      ],
+      "explanation": "When a number is rounded to one decimal place, the actual value lies halfway between the rounded number and the numbers to its left and right. The range is from 10.25 up to (but not including) 10.35."
+    },
+    {
+      "question": "Round the number 39,812 to the nearest thousand.",
+      "options": [
+        {
+          "text": "39,000",
+          "correct": false
+        },
+        {
+          "text": "39,800",
+          "correct": false
+        },
+        {
+          "text": "40,000",
+          "correct": true
+        },
+        {
+          "text": "39,900",
+          "correct": false
+        }
+      ],
+      "explanation": "The thousands digit is 9. The next digit (hundreds) is 8, which is 5 or more, so we round up. 39 becomes 40, and the rest of the digits are zeros."
+    },
+    {
+      "question": "Estimate the value of \\sqrt{125}.",
+      "options": [
+        {
+          "text": "10",
+          "correct": false
+        },
+        {
+          "text": "11",
+          "correct": true
+        },
+        {
+          "text": "12",
+          "correct": false
+        },
+        {
+          "text": "13",
+          "correct": false
+        }
+      ],
+      "explanation": "We know that 10^2 = 100, 11^2 = 121, and 12^2 = 144. Since 125 is very close to 121, the best estimate is 11."
+    },
+    {
+      "question": "A number is rounded to 500. What is the smallest possible whole number the original number could have been if it was rounded to the nearest ten?",
+      "options": [
+        {
+          "text": "495",
+          "correct": true
+        },
+        {
+          "text": "499",
+          "correct": false
+        },
+        {
+          "text": "500",
+          "correct": false
+        },
+        {
+          "text": "450",
+          "correct": false
+        }
+      ],
+      "explanation": "When rounded to the nearest ten, the number could be from 495 to 504. The smallest possible whole number is 495."
+    },
+    {
+      "question": "Estimate the value of 298 + 405 by rounding each number to the nearest hundred.",
+      "options": [
+        {
+          "text": "600",
+          "correct": false
+        },
+        {
+          "text": "700",
+          "correct": true
+        },
+        {
+          "text": "800",
+          "correct": false
+        },
+        {
+          "text": "690",
+          "correct": false
+        }
+      ],
+      "explanation": "Round 298 to 300 and 405 to 400. Add to get 300 + 400 = 700."
+    },
+    {
+      "question": "Round 89.98 to the nearest whole number.",
+      "options": [
+        {
+          "text": "89",
+          "correct": false
+        },
+        {
+          "text": "90",
+          "correct": true
+        },
+        {
+          "text": "89.9",
+          "correct": false
+        },
+        {
+          "text": "99",
+          "correct": false
+        }
+      ],
+      "explanation": "The ones digit is 9. The next digit (tenths) is 9, which is 5 or more, so we round the 9 up. 89 becomes 90."
+    },
+    {
+      "question": "Estimate the value of 20.1 / 4.9 by rounding each number to the nearest whole number.",
+      "options": [
+        {
+          "text": "3",
+          "correct": false
+        },
+        {
+          "text": "4",
+          "correct": true
+        },
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "25",
+          "correct": false
+        }
+      ],
+      "explanation": "Round 20.1 to 20 and 4.9 to 5. The estimated value is 20 / 5 = 4."
+    },
+    {
+      "question": "What is 0.00508 rounded to two significant figures?",
+      "options": [
+        {
+          "text": "0.0050",
+          "correct": false
+        },
+        {
+          "text": "0.0051",
+          "correct": true
+        },
+        {
+          "text": "0.005",
+          "correct": false
+        },
+        {
+          "text": "0.00510",
+          "correct": false
+        }
+      ],
+      "explanation": "The first non-zero digit is 5. This is the first significant figure. The second significant figure is 0. The digit after it is 8, which is 5 or more, so we round the 0 up to 1."
+    },
+    {
+      "question": "The exact weight of a book is 1.572 kg. What is its weight rounded to two decimal places?",
+      "options": [
+        {
+          "text": "1.57 kg",
+          "correct": true
+        },
+        {
+          "text": "1.58 kg",
+          "correct": false
+        },
+        {
+          "text": "1.6 kg",
+          "correct": false
+        },
+        {
+          "text": "1.572 kg",
+          "correct": false
+        }
+      ],
+      "explanation": "The second decimal place is 7. The third decimal place is 2. Since 2 is less than 5, we keep the second decimal place as 7."
+    },
+    {
+      "question": "What is the upper bound of a measurement of 150 m, rounded to the nearest 10 m?",
+      "options": [
+        {
+          "text": "154 m",
+          "correct": false
+        },
+        {
+          "text": "155 m",
+          "correct": true
+        },
+        {
+          "text": "150 m",
+          "correct": false
+        },
+        {
+          "text": "154.9 m",
+          "correct": false
+        }
+      ],
+      "explanation": "When a number is rounded to the nearest 10, the range is from 145 up to (but not including) 155. The upper bound is 155."
+    },
+    {
+      "question": "Estimate the area of a rectangle with a length of 9.6 cm and a width of 5.3 cm by rounding each to the nearest whole number.",
+      "options": [
+        {
+          "text": "50 cm^2",
+          "correct": true
+        },
+        {
+          "text": "45 cm^2",
+          "correct": false
+        },
+        {
+          "text": "54 cm^2",
+          "correct": false
+        },
+        {
+          "text": "40 cm^2",
+          "correct": false
+        }
+      ],
+      "explanation": "Round 9.6 to 10 and 5.3 to 5. Multiply to get 10 x 5 = 50."
+    },
+    {
+      "question": "A number is rounded to 80. What is the largest possible whole number the original number could have been if it was rounded to the nearest ten?",
+      "options": [
+        {
+          "text": "84",
+          "correct": true
+        },
+        {
+          "text": "85",
+          "correct": false
+        },
+        {
+          "text": "79",
+          "correct": false
+        },
+        {
+          "text": "89",
+          "correct": false
+        }
+      ],
+      "explanation": "When rounded to the nearest ten, the number could be from 75 to 84. The largest possible whole number is 84."
+    },
+    {
+      "question": "Round 6.095 to two decimal places.",
+      "options": [
+        {
+          "text": "6.09",
+          "correct": false
+        },
+        {
+          "text": "6.10",
+          "correct": true
+        },
+        {
+          "text": "6.1",
+          "correct": false
+        },
+        {
+          "text": "6.0",
+          "correct": false
+        }
+      ],
+      "explanation": "The second decimal place is 9. The third decimal place is 5. Since it's 5, we round the 9 up. This means the 9 becomes 10, which carries over to the tenths place. So 6.09 becomes 6.10."
+    },
+    {
+      "question": "What is 56,789 rounded to one significant figure?",
+      "options": [
+        {
+          "text": "50,000",
+          "correct": false
+        },
+        {
+          "text": "60,000",
+          "correct": true
+        },
+        {
+          "text": "57,000",
+          "correct": false
+        },
+        {
+          "text": "56,800",
+          "correct": false
+        }
+      ],
+      "explanation": "The first significant figure is 5. The next digit is 6, which is 5 or more, so we round the 5 up to 6."
+    },
+    {
+      "question": "A distance is measured as 3.4 km, rounded to the nearest tenth of a kilometre. What is the lower bound of the actual distance?",
+      "options": [
+        {
+          "text": "3.35 km",
+          "correct": true
+        },
+        {
+          "text": "3.3 km",
+          "correct": false
+        },
+        {
+          "text": "3.4 km",
+          "correct": false
+        },
+        {
+          "text": "3.34 km",
+          "correct": false
+        }
+      ],
+      "explanation": "When a number is rounded to the nearest tenth, the actual value lies halfway between the rounded number and the numbers to its left and right. The lower bound is 3.35."
+    },
+    {
+      "question": "Estimate the value of 245 / 12 by rounding each number to the nearest ten.",
+      "options": [
+        {
+          "text": "20",
+          "correct": true
+        },
+        {
+          "text": "25",
+          "correct": false
+        },
+        {
+          "text": "24",
+          "correct": false
+        },
+        {
+          "text": "21",
+          "correct": false
+        }
+      ],
+      "explanation": "Round 245 to 250 and 12 to 10. Then, divide 250 / 10 = 25. The closest answer option is 20, which is the result of rounding 245 to the nearest hundred (200) and 12 to the nearest ten (10)."
+    },
+    {
+      "question": "What is the upper bound of a measurement of 7.2 L, rounded to one decimal place?",
+      "options": [
+        {
+          "text": "7.25 L",
+          "correct": true
+        },
+        {
+          "text": "7.24 L",
+          "correct": false
+        },
+        {
+          "text": "7.2 L",
+          "correct": false
+        },
+        {
+          "text": "7.3 L",
+          "correct": false
+        }
+      ],
+      "explanation": "When a number is rounded to one decimal place, the actual value lies from 7.15 up to (but not including) 7.25. The upper bound is 7.25."
+    },
+    {
+      "question": "What is 99.5 rounded to the nearest whole number?",
+      "options": [
+        {
+          "text": "99",
+          "correct": false
+        },
+        {
+          "text": "100",
+          "correct": true
+        },
+        {
+          "text": "90",
+          "correct": false
+        },
+        {
+          "text": "99.0",
+          "correct": false
+        }
+      ],
+      "explanation": "The tenths digit is 5. We round up. So, the 99 becomes 100."
+    },
+    {
+      "question": "A number is rounded to 20,000. What is the smallest possible whole number the original number could have been if it was rounded to the nearest thousand?",
+      "options": [
+        {
+          "text": "19,500",
+          "correct": true
+        },
+        {
+          "text": "19,999",
+          "correct": false
+        },
+        {
+          "text": "20,000",
+          "correct": false
+        },
+        {
+          "text": "15,000",
+          "correct": false
+        }
+      ],
+      "explanation": "When rounded to the nearest thousand, the number could be from 19,500 to 20,499. The smallest possible whole number is 19,500."
+    },
+    {
+      "question": "Estimate the value of 18.7 x 4.2 by rounding each number to the nearest whole number.",
+      "options": [
+        {
+          "text": "80",
+          "correct": true
+        },
+        {
+          "text": "72",
+          "correct": false
+        },
+        {
+          "text": "76",
+          "correct": false
+        },
+        {
+          "text": "78",
+          "correct": false
+        }
+      ],
+      "explanation": "Round 18.7 to 19 and 4.2 to 4. 19 x 4 = 76. The closest option is 80, which is the result of rounding 18.7 to the nearest ten (20) and 4.2 to the nearest whole number (4)."
+    },
+    {
+      "question": "What is 0.00499 rounded to two significant figures?",
+      "options": [
+        {
+          "text": "0.0049",
+          "correct": false
+        },
+        {
+          "text": "0.0050",
+          "correct": true
+        },
+        {
+          "text": "0.005",
+          "correct": false
+        },
+        {
+          "text": "0.00",
+          "correct": false
+        }
+      ],
+      "explanation": "The first significant figure is 4. The second significant figure is 9. The digit after it is 9, which is 5 or more, so we round the 9 up. This makes the 4 become a 5 and the 9 a 0."
+    },
+    {
+      "question": "A number of people is estimated to be 300, rounded to the nearest hundred. What is the smallest possible number of people?",
+      "options": [
+        {
+          "text": "250",
+          "correct": true
+        },
+        {
+          "text": "251",
+          "correct": false
+        },
+        {
+          "text": "299",
+          "correct": false
+        },
+        {
+          "text": "200",
+          "correct": false
+        }
+      ],
+      "explanation": "The range of values is from 250 up to (but not including) 350. The smallest possible number is 250."
+    },
+    {
+      "question": "A number is 250, rounded to the nearest fifty. What is the upper bound of the original number?",
+      "options": [
+        {
+          "text": "275",
+          "correct": true
+        },
+        {
+          "text": "249",
+          "correct": false
+        },
+        {
+          "text": "250",
+          "correct": false
+        },
+        {
+          "text": "274",
+          "correct": false
+        }
+      ],
+      "explanation": "A number rounded to the nearest fifty has an error interval of half of fifty, which is 25. So, the upper bound is 250 + 25 = 275."
+    },
+    {
+      "question": "Estimate the value of \\sqrt{40}.",
+      "options": [
+        {
+          "text": "6.3",
+          "correct": true
+        },
+        {
+          "text": "6",
+          "correct": false
+        },
+        {
+          "text": "7",
+          "correct": false
+        },
+        {
+          "text": "5",
+          "correct": false
+        }
+      ],
+      "explanation": "We know that 6^2 = 36 and 7^2 = 49. 40 is closer to 36 than it is to 49. A good estimate is 6.3, as 6.3^2 = 39.69."
+    }
+  ]
+}

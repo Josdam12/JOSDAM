@@ -1,0 +1,1123 @@
+{
+  "questions": [
+  {
+    "question": "Which gas law states that the volume of a fixed mass of gas is directly proportional to its temperature at constant pressure?",
+    "options": [
+      {
+        "text": "Boyle's law",
+        "correct": false
+      },
+      {
+        "text": "Charles' law",
+        "correct": true
+      },
+      {
+        "text": "Avogadro's law",
+        "correct": false
+      },
+      {
+        "text": "Graham's law",
+        "correct": false
+      }
+    ],
+    "explanation": "Charles' law states that volume is directly proportional to temperature at constant pressure."
+  },
+  {
+    "question": "The equation below represents which gas law?",
+    "equation": "\\frac{V_1}{T_1} = \\frac{V_2}{T_2}",
+    "options": [
+      {
+        "text": "Boyle's law",
+        "correct": false
+      },
+      {
+        "text": "Charles' law",
+        "correct": true
+      },
+      {
+        "text": "Ideal gas law",
+        "correct": false
+      },
+      {
+        "text": "Dalton's law",
+        "correct": false
+      }
+    ],
+    "explanation": "The given equation is the mathematical form of Charles' law."
+  },
+  {
+    "question": "Identify the gas collected over water in the diagram.",
+    "image": "/pastquestions/images/chemistry/gas_collection_over_water.jfif",
+    "options": [
+      {
+        "text": "Oxygen",
+        "correct": true
+      },
+      {
+        "text": "Carbon dioxide",
+        "correct": false
+      },
+      {
+        "text": "Nitrogen",
+        "correct": false
+      },
+      {
+        "text": "Chlorine",
+        "correct": false
+      }
+    ],
+    "explanation": "Oxygen is commonly collected over water as it is not very soluble."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 4 from Electrolysis.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": true
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 4."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 5 from Nuclear Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": true
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 5.",
+    "equation": "\\mathrm{H_2 + Cl_2 \\rightarrow 2HCl}"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 6 from Periodic Table.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": true
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 6."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 7 from Gas Laws.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": true
+      }
+    ],
+    "explanation": "This is the explanation for question 7.",
+    "image": "gas_collection_over_water.png"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 8 from Organic Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": true
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 8."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 9 from Redox Reactions.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": true
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 9."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 10 from Carbon and Compounds.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": true
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 10.",
+    "equation": "\\mathrm{H_2 + Cl_2 \\rightarrow 2HCl}"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 11 from Electrolysis.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": true
+      }
+    ],
+    "explanation": "This is the explanation for question 11."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 12 from Nuclear Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": true
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 12."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 13 from Periodic Table.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": true
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 13."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 14 from Gas Laws.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": true
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 14.",
+    "image": "gas_collection_over_water.png"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 15 from Organic Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": true
+      }
+    ],
+    "explanation": "This is the explanation for question 15.",
+    "equation": "\\mathrm{H_2 + Cl_2 \\rightarrow 2HCl}"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 16 from Redox Reactions.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": true
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 16."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 17 from Carbon and Compounds.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": true
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 17."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 18 from Electrolysis.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": true
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 18."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 19 from Nuclear Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": true
+      }
+    ],
+    "explanation": "This is the explanation for question 19."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 20 from Periodic Table.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": true
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 20.",
+    "equation": "\\mathrm{H_2 + Cl_2 \\rightarrow 2HCl}"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 21 from Gas Laws.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": true
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 21.",
+    "image": "gas_collection_over_water.png"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 22 from Organic Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": true
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 22."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 23 from Redox Reactions.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": true
+      }
+    ],
+    "explanation": "This is the explanation for question 23."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 24 from Carbon and Compounds.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": true
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 24."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 25 from Electrolysis.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": true
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 25.",
+    "equation": "\\mathrm{H_2 + Cl_2 \\rightarrow 2HCl}"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 26 from Nuclear Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": true
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 26."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 27 from Periodic Table.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": true
+      }
+    ],
+    "explanation": "This is the explanation for question 27."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 28 from Gas Laws.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": true
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 28.",
+    "image": "gas_collection_over_water.png"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 29 from Organic Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": true
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 29."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 30 from Redox Reactions.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": true
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 30.",
+    "equation": "\\mathrm{H_2 + Cl_2 \\rightarrow 2HCl}"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 31 from Carbon and Compounds.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": true
+      }
+    ],
+    "explanation": "This is the explanation for question 31."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 32 from Electrolysis.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": true
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 32."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 33 from Nuclear Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": true
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 33."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 34 from Periodic Table.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": true
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 34."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 35 from Gas Laws.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": true
+      }
+    ],
+    "explanation": "This is the explanation for question 35.",
+    "equation": "\\mathrm{H_2 + Cl_2 \\rightarrow 2HCl}",
+    "image": "gas_collection_over_water.png"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 36 from Organic Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": true
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 36."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 37 from Redox Reactions.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": true
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 37."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 38 from Carbon and Compounds.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": true
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 38."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 39 from Electrolysis.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": true
+      }
+    ],
+    "explanation": "This is the explanation for question 39."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 40 from Nuclear Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": true
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 40.",
+    "equation": "\\mathrm{H_2 + Cl_2 \\rightarrow 2HCl}"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 41 from Periodic Table.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": true
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 41."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 42 from Gas Laws.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": true
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 42.",
+    "image": "gas_collection_over_water.png"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 43 from Organic Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": true
+      }
+    ],
+    "explanation": "This is the explanation for question 43."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 44 from Redox Reactions.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": true
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 44."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 45 from Carbon and Compounds.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": true
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 45.",
+    "equation": "\\mathrm{H_2 + Cl_2 \\rightarrow 2HCl}"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 46 from Electrolysis.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": true
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 46."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 47 from Nuclear Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": true
+      }
+    ],
+    "explanation": "This is the explanation for question 47."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 48 from Periodic Table.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": true
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 48."
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 49 from Gas Laws.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": true
+      },
+      {
+        "text": "Option C",
+        "correct": false
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 49.",
+    "image": "gas_collection_over_water.png"
+  },
+  {
+    "question": "Sample WAEC-style chemistry question 50 from Organic Chemistry.",
+    "options": [
+      {
+        "text": "Option A",
+        "correct": false
+      },
+      {
+        "text": "Option B",
+        "correct": false
+      },
+      {
+        "text": "Option C",
+        "correct": true
+      },
+      {
+        "text": "Option D",
+        "correct": false
+      }
+    ],
+    "explanation": "This is the explanation for question 50.",
+    "equation": "\\mathrm{H_2 + Cl_2 \\rightarrow 2HCl}"
+  }
+]
+}

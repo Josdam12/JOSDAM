@@ -1,0 +1,886 @@
+{
+  "questions": [
+    {
+      "question": "An element X has two isotopes $^{20}_{10}X$ and $^{22}_{10}X$ present in the ratio 1:3. The relative atomic mass of X would be",
+      "options": [
+        {
+          "text": "20.5",
+          "correct": false
+        },
+        {
+          "text": "21.0",
+          "correct": false
+        },
+        {
+          "text": "21.5",
+          "correct": true
+        },
+        {
+          "text": "22.0",
+          "correct": false
+        }
+      ],
+      "explanation": "Relative atomic mass (Ar) is calculated as the weighted average of the isotopic masses. The ratio 1:3 means for every 1 part of $^{20}X$, there are 3 parts of $^{22}X$. So, the total parts are $1+3=4$. The percentage abundance of $^{20}X$ is $(1/4) \\times 100\\% = 25\\%$, and for $^{22}X$ is $(3/4) \\times 100\\% = 75\\%$.\n$Ar = (0.25 \\times 20) + (0.75 \\times 22)$\n$Ar = 5 + 16.5 = 21.5$"
+    },
+    {
+      "question": "200cm³ of oxygen diffuse through a porous plug in 50 seconds. How long will 80cm³ of methane ($CH₄$) take to diffuse through the same porous plug under the same conditions?",
+      "options": [
+        {
+          "text": "40 sec",
+          "correct": false
+        },
+        {
+          "text": "20 sec",
+          "correct": false
+        },
+        {
+          "text": "14 sec",
+          "correct": true
+        },
+        {
+          "text": "7 sec",
+          "correct": false
+        }
+      ],
+      "explanation": "This problem uses Graham's Law of Diffusion, which states that the rate of diffusion of a gas is inversely proportional to the square root of its molar mass ($R \\propto 1/\\sqrt{M}$). Rate is also Volume/Time ($R = V/t$).\n\nMolar mass of Oxygen ($O₂$) = $2 \\times 16 = 32 \\text{ g/mol}$.\nMolar mass of Methane ($CH₄$) = $12 + (4 \\times 1) = 16 \\text{ g/mol}$.\n\n$(R_{CH₄} / R_{O₂}) = \\sqrt{M_{O₂} / M_{CH₄}}$\n$(\\text{Volume}_{CH₄} / \\text{Time}_{CH₄}) / (\\text{Volume}_{O₂} / \\text{Time}_{O₂}) = \\sqrt{32 / 16}$\n$(80 / t_{CH₄}) / (200 / 50) = \\sqrt{2}$\n$(80 / t_{CH₄}) / 4 = 1.414$\n$80 / t_{CH₄} = 4 \\times 1.414 = 5.656$\n$t_{CH₄} = 80 / 5.656 \\approx 14.14 \\text{ seconds}$. \nRounding to the nearest whole number gives **14 sec**."
+    },
+    {
+      "question": "Which of the following terms indicates the number of bonds that can be formed by an atom?",
+      "options": [
+        {
+          "text": "oxidation number",
+          "correct": false
+        },
+        {
+          "text": "Valence",
+          "correct": true
+        },
+        {
+          "text": "Atomic number",
+          "correct": false
+        },
+        {
+          "text": "Electronegativity",
+          "correct": false
+        }
+      ],
+      "explanation": "**Valence** (or valency) refers to the combining power of an element, typically measured by the number of bonds an atom can form. Oxidation number indicates the charge an atom would have if electrons were completely transferred. Atomic number is the number of protons. Electronegativity is the ability of an atom to attract electrons in a chemical bond."
+    },
+    {
+      "question": "The diagram above represents an atom of",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q4.jpg",
+      "options": [
+        {
+          "text": "magnesium",
+          "correct": true
+        },
+        {
+          "text": "helium",
+          "correct": false
+        },
+        {
+          "text": "chlorine",
+          "correct": false
+        },
+        {
+          "text": "neon",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a diagram depicting an atomic structure (electron shells/orbitals). Without the visual, this explanation is general. If the diagram shows 12 protons in the nucleus and 12 electrons arranged as 2, 8, 2 (i.e., 2 electrons in the first shell, 8 in the second, and 2 in the outermost shell), then it represents **Magnesium (Mg)**. Magnesium has an atomic number of 12."
+    },
+    {
+      "question": "Which of the following gases is the most dangerous pollutant?",
+      "options": [
+        {
+          "text": "Hydrogen sulphide.",
+          "correct": false
+        },
+        {
+          "text": "Carbon Monoxide",
+          "correct": true
+        },
+        {
+          "text": "Sulphur(iv)oxide",
+          "correct": false
+        },
+        {
+          "text": "Carbon Dioxide",
+          "correct": false
+        }
+      ],
+      "explanation": "**Carbon Monoxide (CO)** is the most dangerous pollutant among the options because it is a colorless, odorless, and tasteless gas that binds to hemoglobin in blood with a much higher affinity than oxygen. This prevents oxygen transport to the body's tissues, leading to suffocation and death even at low concentrations. Other gases listed are also pollutants but typically less acutely lethal in the short term."
+    },
+    {
+      "question": "A side effect of Soft water is that.",
+      "options": [
+        {
+          "text": "It gives offensive taste",
+          "correct": false
+        },
+        {
+          "text": "excess calcium is precipitated",
+          "correct": false
+        },
+        {
+          "text": "it attacks lead contained in pipes",
+          "correct": true
+        },
+        {
+          "text": "it encourages the growth of bacteria.",
+          "correct": false
+        }
+      ],
+      "explanation": "**Soft water**, particularly naturally soft water with very low mineral content and often slightly acidic pH, can be corrosive. It tends to **leach metals like lead from older plumbing pipes**, which can be a serious health hazard. Hard water, conversely, forms a protective scale that prevents this."
+    },
+    {
+      "question": "Farmlands affected by crude oil spillage can be decontaminated by",
+      "options": [
+        {
+          "text": "adding acidic solutions",
+          "correct": false
+        },
+        {
+          "text": "using aerobic bacteria",
+          "correct": true
+        },
+        {
+          "text": "pouring water on the affected area",
+          "correct": false
+        },
+        {
+          "text": "burning off the oil from the area",
+          "correct": false
+        }
+      ],
+      "explanation": "One of the most effective and environmentally friendly methods for decontaminating land affected by crude oil spillage is **bioremediation**, which involves **using aerobic bacteria** (and other microorganisms). These microbes naturally break down the complex hydrocarbons in crude oil into simpler, less harmful substances. Burning releases more pollutants, and water only spreads the oil."
+    },
+    {
+      "question": "Which of the following functional groups will give gas bubbles when treated with a saturated solution of sodium hydrogentrioxocarbonate(IV)?",
+      "options": [
+        {
+          "text": "—NH₃",
+          "correct": false
+        },
+        {
+          "text": "—COOH",
+          "correct": true
+        },
+        {
+          "text": "—OH",
+          "correct": false
+        },
+        {
+          "text": ">C=O",
+          "correct": false
+        }
+      ],
+      "explanation": "A saturated solution of sodium hydrogentrioxocarbonate(IV) ($NaHCO₃$), also known as sodium bicarbonate, is a weak base. It reacts with acids to produce carbon dioxide gas ($CO₂$), which is observed as gas bubbles. Among the given functional groups, only the **carboxyl group (—COOH)**, characteristic of carboxylic acids, is acidic enough to react with sodium bicarbonate to produce $CO₂$ gas.\nReaction: $R-COOH + NaHCO₃ \\rightarrow R-COONa + H₂O + CO₂$"
+    },
+    {
+      "question": "The oxidation state of Cr in $K₂Cr₂O₇$ is",
+      "options": [
+        {
+          "text": "+7",
+          "correct": false
+        },
+        {
+          "text": "+6",
+          "correct": true
+        },
+        {
+          "text": "+5",
+          "correct": false
+        },
+        {
+          "text": "4",
+          "correct": false
+        }
+      ],
+      "explanation": "To determine the oxidation state of Cr in $K₂Cr₂O₇$: \n* Potassium (K) is in Group 1, so its oxidation state is +1. There are 2 K atoms: $2 \\times (+1) = +2$.\n* Oxygen (O) usually has an oxidation state of -2. There are 7 O atoms: $7 \\times (-2) = -14$.\n* Let the oxidation state of Cr be 'x'. There are 2 Cr atoms: $2x$.\n* The sum of oxidation states in a neutral compound is 0.\n$2 + 2x + (-14) = 0$\n$2x - 12 = 0$\n$2x = 12$\n$x = +6$\nTherefore, the oxidation state of Cr in $K₂Cr₂O₇$ is **+6**."
+    },
+    {
+      "question": "$2Na₂O₂(s)+2H₂O(l)→4NaOH(s) + O₂(g)$ \nThe substance that is oxidized in the reaction above is",
+      "options": [
+        {
+          "text": "$2Na₂O₂(s)$",
+          "correct": true
+        },
+        {
+          "text": "$NaOH(aq)$",
+          "correct": false
+        },
+        {
+          "text": "$H₂O(l)$",
+          "correct": false
+        },
+        {
+          "text": "$O₂(g)$",
+          "correct": false
+        }
+      ],
+      "explanation": "Oxidation means an increase in oxidation number. Let's assign oxidation states:\n* In $Na₂O₂$ (sodium peroxide), Na is +1. Since there are two Na, the total positive charge is +2. For the compound to be neutral, the two oxygen atoms must have a total charge of -2, so each oxygen atom has an oxidation state of **-1**.\n* In $H₂O$, H is +1, O is -2.\n* In $NaOH$, Na is +1, O is -2, H is +1.\n* In $O₂$ (elemental oxygen), the oxidation state is **0**.\n\nComparing oxidation states:\n* Na: +1 on both sides (not oxidized or reduced).\n* H: +1 on both sides (not oxidized or reduced).\n* **O**: In $Na₂O₂$, O is -1. In $NaOH$, O is -2 (reduced). In $O₂$, O is 0 (**oxidized**).\nSince the oxidation state of oxygen changes from -1 in $Na₂O₂$ to 0 in $O₂$ (an increase), $Na₂O₂$ is the substance that is oxidized (and also reduced in the $NaOH$). Therefore, $2Na₂O₂(s)$ is the substance undergoing oxidation."
+    },
+    {
+      "question": "The diagram above represents",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q11.jpg",
+      "options": [
+        {
+          "text": "heat of reaction",
+          "correct": true
+        },
+        {
+          "text": "activation energy",
+          "correct": false
+        },
+        {
+          "text": "free energy",
+          "correct": false
+        },
+        {
+          "text": "entropy of reaction",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to an energy profile diagram for a chemical reaction. The overall energy difference between the reactants and the products on such a diagram represents the **heat of reaction** (or enthalpy change, $ΔH$). Activation energy is the energy barrier to start the reaction."
+    },
+    {
+      "question": "The nucleus of an atom contains",
+      "options": [
+        {
+          "text": "protons only",
+          "correct": false
+        },
+        {
+          "text": "neutrons only",
+          "correct": false
+        },
+        {
+          "text": "protons and electrons",
+          "correct": false
+        },
+        {
+          "text": "protons and neutrons",
+          "correct": true
+        }
+      ],
+      "explanation": "The central part of an atom, the **nucleus**, is composed of positively charged **protons** and neutral **neutrons**. Electrons orbit the nucleus."
+    },
+    {
+      "question": "Which of the following does NOT happen when a Zinc rod is introduced into a solution of Copper(II)sulphate?",
+      "options": [
+        {
+          "text": "Electrons flow towards the zinc rod",
+          "correct": true
+        },
+        {
+          "text": "The Zinc rod dissolves",
+          "correct": false
+        },
+        {
+          "text": "The temperature of the solution changes",
+          "correct": false
+        },
+        {
+          "text": "The blue colour of the solution gradually disappears.",
+          "correct": false
+        }
+      ],
+      "explanation": "When a zinc rod is placed in $CuSO₄$ solution, a redox reaction occurs because zinc is more reactive than copper ($Zn(s) + Cu²⁺(aq) \\rightarrow Zn²⁺(aq) + Cu(s)$):\n* **The Zinc rod dissolves**: Zn metal is oxidized to $Zn²⁺$ ions ($Zn \\rightarrow Zn²⁺ + 2e⁻$). This means the zinc rod loses mass and dissolves. (Happens)\n* **The blue color of the solution gradually disappears**: $CuSO₄$ solution is blue due to $Cu²⁺$ ions. As $Cu²⁺$ ions are reduced to solid copper ($Cu²⁺ + 2e⁻ \\rightarrow Cu$), the blue color fades. (Happens)\n* **The temperature of the solution changes**: This reaction is exothermic, so the temperature of the solution will increase. (Happens)\n* **Electrons flow towards the zinc rod**: This is incorrect. Electrons are *released* from the zinc rod (oxidation) and *flow away from* the zinc rod (through an external circuit if a galvanic cell, or directly to the copper ions in direct contact) to be gained by $Cu²⁺$ ions. Electrons would not flow towards the zinc rod."
+    },
+    {
+      "question": "Which of the following statements is correct during the electrolysis of a caustic soda solution using platinum electrodes?",
+      "options": [
+        {
+          "text": "Oxygen gas is given off at the cathode",
+          "correct": false
+        },
+        {
+          "text": "Hydrogen gas is given off at the anode",
+          "correct": false
+        },
+        {
+          "text": "Sodium metal is deposited at the cathode",
+          "correct": false
+        },
+        {
+          "text": "Alkalinity at the cathode increases.",
+          "correct": true
+        }
+      ],
+      "explanation": "Caustic soda solution is $NaOH(aq)$, meaning $Na⁺$, $OH⁻$, $H⁺$ (from water), and $H₂O$ are present. Using platinum electrodes (inert):\n* **At the cathode (reduction)**: Possible species to be reduced are $Na⁺$ and $H₂O$. Water is more easily reduced than $Na⁺$. \n    $2H₂O(l) + 2e⁻ \\rightarrow H₂(g) + 2OH⁻(aq)$\n    So, **hydrogen gas** is given off at the cathode, and **hydroxide ions ($OH⁻$) are produced**, increasing alkalinity.\n* **At the anode (oxidation)**: Possible species to be oxidized are $OH⁻$ and $H₂O$. $OH⁻$ (from $NaOH$) or water is oxidized to produce oxygen gas.\n    $4OH⁻(aq) \\rightarrow O₂(g) + 2H₂O(l) + 4e⁻$ or $2H₂O(l) \\rightarrow O₂(g) + 4H⁺(aq) + 4e⁻$\n\nBased on this, **alkalinity at the cathode increases** due to the formation of $OH⁻$ ions."
+    },
+    {
+      "question": "Which of the following statements is INCORRECT?",
+      "options": [
+        {
+          "text": "Fractional distillation of crude petroleum will give the following hydrocarbon fuels in order of increasing boiling point. Butane<Petrol<Kerosene",
+          "correct": false
+        },
+        {
+          "text": "$H₂C=CH₂$ will serve as a monomer in the preparation of polythene",
+          "correct": false
+        },
+        {
+          "text": "both but-i-ene and but-i-yne will decolorize bromine readily",
+          "correct": false
+        },
+        {
+          "text": "Calcium carbide will react with water to form any alkyne",
+          "correct": true
+        }
+      ],
+      "explanation": "Let's analyze each statement:\n* **A. Fractional distillation order**: Butane (smallest alkane, gas at RT), Petrol (gasoline, C₅-C₁₂), Kerosene (C₁₂-C₁₆). This order of increasing boiling point is generally correct. (Correct statement)\n* **B. $H₂C=CH₂$ (ethene) as monomer for polythene**: Ethene polymerizes to form poly(ethene) or polythene. (Correct statement)\n* **C. But-1-ene and but-1-yne decolorize bromine readily**: Both are unsaturated hydrocarbons (alkene and alkyne) and undergo addition reactions with bromine, causing the decolorization of bromine water. (Correct statement)\n* **D. Calcium carbide reacts with water to form any alkyne**: Calcium carbide ($CaC₂$) reacts with water to specifically form **ethyne** (acetylene, $CH≡CH$), not 'any alkyne'. (Incorrect statement)\nTherefore, the incorrect statement is D."
+    },
+    {
+      "question": "The iron(III)oxide impurity in bauxite can be removed by",
+      "options": [
+        {
+          "text": "fractional crystallization in acid solution",
+          "correct": false
+        },
+        {
+          "text": "dissolution in sodium hydroxide and filtration",
+          "correct": true
+        },
+        {
+          "text": "extraction with concentrated ammonia and reprecipitation",
+          "correct": false
+        },
+        {
+          "text": "electrolysis of molten mixture",
+          "correct": false
+        }
+      ],
+      "explanation": "Bauxite is primarily impure aluminium oxide ($Al₂O₃$). Iron(III) oxide ($Fe₂O₃$) is a common impurity. The purification of bauxite (Bayer process) involves treating it with hot, concentrated **sodium hydroxide solution**. Aluminium oxide is amphoteric and dissolves to form sodium aluminate ($NaAlO₂$), while iron(III) oxide is basic and does **not** dissolve.\n$Al₂O₃(s) + 2NaOH(aq) \\rightarrow 2NaAlO₂(aq) + H₂O(l)$\n$Fe₂O₃(s) + NaOH(aq) \\rightarrow \\text{No reaction}$\nThis allows the insoluble iron(III) oxide to be removed by **filtration**."
+    },
+    {
+      "question": "Aluminium is extracted commercially from its ore by",
+      "options": [
+        {
+          "text": "heating aluminium oxide with coke in a furnace",
+          "correct": false
+        },
+        {
+          "text": "the electrolysis of fused aluminium oxide in cryolite",
+          "correct": true
+        },
+        {
+          "text": "treating cryolite with sodium hydroxide solution under pressure",
+          "correct": false
+        },
+        {
+          "text": "heating sodium aluminium silicate to a high temperature.",
+          "correct": false
+        }
+      ],
+      "explanation": "Aluminium is a very reactive metal and cannot be extracted by reduction with carbon. It is extracted commercially by the **Hall-Héroult process**, which involves the **electrolysis of pure aluminium oxide ($Al₂O₃$) dissolved in molten cryolite ($Na₃AlF₆$)**. Cryolite lowers the melting point of $Al₂O₃$ and improves its conductivity."
+    },
+    {
+      "question": "Which of the following compounds gives a yellow residue when heated and also reacts with aqueous sodium hydroxide to give a white gelatinous precipitate soluble in excess sodium hydroxide solution?",
+      "options": [
+        {
+          "text": "$(NH₄)₂CO₃$",
+          "correct": false
+        },
+        {
+          "text": "$ZnCO₃$",
+          "correct": true
+        },
+        {
+          "text": "$Al₂(SO₄)₃$",
+          "correct": false
+        },
+        {
+          "text": "$PbCO₃$",
+          "correct": false
+        }
+      ],
+      "explanation": "Let's analyze the properties:\n1.  **Gives a yellow residue when heated**: This points to a zinc or lead compound. $ZnCO₃$ upon heating decomposes to $ZnO$ (zinc oxide), which is yellow when hot and turns white on cooling. $PbCO₃$ decomposes to $PbO$ (lead(II) oxide), which is yellow when hot and remains yellow on cooling.\n2.  **Reacts with aqueous sodium hydroxide to give a white gelatinous precipitate soluble in excess solution**: This is a characteristic test for **zinc ions ($Zn²⁺$)** and aluminium ions ($Al³⁺$). Both form white, gelatinous hydroxides that are amphoteric and redissolve in excess strong base.\n\nCombining both properties: **Zinc carbonate ($ZnCO₃$)** fits both criteria. Upon heating, $ZnCO₃ \\rightarrow ZnO(s) + CO₂(g)$, and $ZnO$ is yellow when hot, white when cold. When $Zn²⁺$ ions (from dissolved $ZnCO₃$ or $ZnO$ reacting with acid) react with NaOH, $Zn^{2+}(aq) + 2OH^{-}(aq) \\rightarrow Zn(OH)₂(s)$ (white precipitate). $Zn(OH)₂(s) + 2OH^{-}(aq) \\rightarrow [Zn(OH)₄]^{2-}(aq)$ (soluble zincate complex)."
+    },
+    {
+      "question": "The least easily oxidized of the metals below is",
+      "options": [
+        {
+          "text": "Cu",
+          "correct": true
+        },
+        {
+          "text": "Na",
+          "correct": false
+        },
+        {
+          "text": "Zn",
+          "correct": false
+        },
+        {
+          "text": "Al",
+          "correct": false
+        }
+      ],
+      "explanation": "The ease of oxidation of a metal is related to its position in the electrochemical series (or reactivity series). The higher a metal is in the series, the more easily it is oxidized (more electropositive). Conversely, the lower it is, the less easily it is oxidized (less electropositive).\nOrder of reactivity (most to least reactive/easily oxidized) among these: Na > Al > Zn > Cu.\nTherefore, **Copper (Cu)** is the least easily oxidized among the given options."
+    },
+    {
+      "question": "Which of the following chlorides would exhibit the least ionic character?",
+      "options": [
+        {
+          "text": "$MgCl₂$",
+          "correct": false
+        },
+        {
+          "text": "$CaCl₂$",
+          "correct": false
+        },
+        {
+          "text": "$LiCl$",
+          "correct": false
+        },
+        {
+          "text": "$AlCl₃$",
+          "correct": true
+        }
+      ],
+      "explanation": "The ionic character of a bond generally decreases as the electronegativity difference between the bonded atoms decreases, or as the polarizing power of the cation increases (smaller size, higher charge). This is related to Fajans' rules.\nComparing the cations:\n* $Li⁺$ (Group 1, small)\n* $Mg²⁺$ (Group 2, smaller than Ca²⁺)\n* $Ca²⁺$ (Group 2, larger than Mg²⁺)\n* $Al³⁺$ (Group 13, smallest with highest charge for these options)\n\n$Al³⁺$ has the highest charge (+3) and relatively small size, giving it the strongest polarizing power. It will distort the electron cloud of the chloride ion ($Cl⁻$) most effectively, leading to the greatest covalent character and thus the **least ionic character** among these chlorides. In fact, $AlCl₃$ is known to have significant covalent character and can exist as a dimer ($Al₂Cl₆$) in the gas phase."
+    },
+    {
+      "question": "Which of the following CANNOT be obtained by fractional distillation of petroleum?",
+      "options": [
+        {
+          "text": "Ether",
+          "correct": true
+        },
+        {
+          "text": "Methane",
+          "correct": false
+        },
+        {
+          "text": "Butane",
+          "correct": false
+        },
+        {
+          "text": "Hydrogen",
+          "correct": false
+        }
+      ],
+      "explanation": "**Fractional distillation of petroleum** separates hydrocarbons based on their boiling points. It yields fractions like gasoline (petrol), kerosene, diesel, fuel oil, and residual products, which are primarily alkanes, cycloalkanes, and aromatic hydrocarbons. Methane (natural gas) and butane (LPG) are common components of petroleum that are separated.\n**Ether** is a class of organic compounds (R-O-R') and is not a direct product of crude oil distillation. **Hydrogen** is also not a direct product; it is produced through processes like steam reforming of natural gas."
+    },
+    {
+      "question": "Which of the following is used as an antiknock in automobile engines?",
+      "options": [
+        {
+          "text": "tetramethylsilane",
+          "correct": false
+        },
+        {
+          "text": "lead tetraethyl",
+          "correct": true
+        },
+        {
+          "text": "Glycerol",
+          "correct": false
+        },
+        {
+          "text": "n-heptane",
+          "correct": false
+        }
+      ],
+      "explanation": "**Lead tetraethyl (tetraethyllead, $TEL$, $(C₂H₅)₄Pb$)** was historically widely used as an **antiknock agent** in gasoline to increase its octane rating and prevent engine knocking. However, due to its toxicity and environmental pollution (lead emissions), its use has been largely phased out in most parts of the world. While other antiknock agents exist today, TEL is the classic example for this context."
+    },
+    {
+      "question": "The Avogadro number of 24g of magnesium is the same as that of",
+      "options": [
+        {
+          "text": "1g of hydrogen molecules",
+          "correct": false
+        },
+        {
+          "text": "16g of oxygen molecules",
+          "correct": false
+        },
+        {
+          "text": "32g of Oxygen molecules",
+          "correct": true
+        },
+        {
+          "text": "35.5g of chlorine molecules.",
+          "correct": false
+        }
+      ],
+      "explanation": "Avogadro's number ($6.022 \\times 10^{23}$) represents the number of particles (atoms, molecules, ions) in one mole of a substance. We need to find which option also represents one mole of molecules.\n* Molar mass of Magnesium (Mg) = 24 g/mol. So, 24g of Mg is 1 mole of Mg atoms. This means it contains Avogadro's number of Mg atoms.\n\nNow check the options for 1 mole of *molecules*:\n* A. Molar mass of hydrogen molecules ($H₂$) = $2 \\times 1 = 2 \\text{ g/mol}$. 1g of $H₂$ is $1/2 = 0.5$ moles of $H₂$ molecules.\n* B. Molar mass of oxygen molecules ($O₂$) = $2 \\times 16 = 32 \\text{ g/mol}$. 16g of $O₂$ is $16/32 = 0.5$ moles of $O₂$ molecules.\n* C. **32g of Oxygen molecules**: This is exactly 1 mole of $O₂$ molecules ($32g/mol$). Therefore, it contains Avogadro's number of $O₂$ molecules.\n* D. Molar mass of chlorine molecules ($Cl₂$) = $2 \\times 35.5 = 71 \\text{ g/mol}$. 35.5g of $Cl₂$ is $35.5/71 = 0.5$ moles of $Cl₂$ molecules.\n\nSo, 32g of Oxygen molecules contains the same number of molecules (Avogadro's number) as 24g of magnesium contains atoms (Avogadro's number)."
+    },
+    {
+      "question": "In an electrolyte set-up to protect iron from corrosion, the iron is",
+      "options": [
+        {
+          "text": "made the cathode",
+          "correct": true
+        },
+        {
+          "text": "made the anode",
+          "correct": false
+        },
+        {
+          "text": "used with a metal of lower electropositive potential",
+          "correct": false
+        },
+        {
+          "text": "initially coated with tin",
+          "correct": false
+        }
+      ],
+      "explanation": "To protect iron from corrosion (rusting) using electrochemical methods (like cathodic protection or sacrificial protection), the iron must be made the **cathode**. At the cathode, reduction occurs, preventing the iron from being oxidized (corroded). This is achieved by connecting it to a more electropositive (more reactive) metal, which acts as a sacrificial anode and corrodes instead of the iron."
+    },
+    {
+      "question": "The removal of rust from iron by treatment with tetraoxosulphate(VI) acid is based on the",
+      "options": [
+        {
+          "text": "hydrolysis of the iron",
+          "correct": false
+        },
+        {
+          "text": "reaction of acid with base",
+          "correct": true
+        },
+        {
+          "text": "oxidation of the rust",
+          "correct": false
+        },
+        {
+          "text": "dehydration of the iron.",
+          "correct": false
+        }
+      ],
+      "explanation": "Rust is hydrated iron(III) oxide ($Fe₂O₃·nH₂O$), which is basic in nature. Tetraoxosulphate(VI) acid ($H₂SO₄$) is an acid. The removal of rust by acid is a typical **acid-base reaction**, where the acid reacts with the basic iron oxide to form a soluble salt (iron(III) sulfate) and water, which can then be washed away.\n$Fe₂O₃(s) + 3H₂SO₄(aq) \\rightarrow Fe₂(SO₄)₃(aq) + 3H₂O(l)$"
+    },
+    {
+      "question": "The substance often used for vulcanization of rubber is",
+      "options": [
+        {
+          "text": "Chlorine",
+          "correct": false
+        },
+        {
+          "text": "hydrogen peroxide",
+          "correct": false
+        },
+        {
+          "text": "Sulphur",
+          "correct": true
+        },
+        {
+          "text": "tetraoxosulphate(vi)acid",
+          "correct": false
+        }
+      ],
+      "explanation": "**Vulcanization** is a chemical process for converting natural rubber or related polymers into more durable materials by adding **sulfur** (or other equivalent curatives). The sulfur forms cross-links between polymer chains, improving the rubber's elasticity, strength, and resistance to heat and solvents."
+    },
+    {
+      "question": "Metals of the first transition series have special properties which are different from those of groups I and II elements because they have partially filled.",
+      "options": [
+        {
+          "text": "s-orbitals",
+          "correct": false
+        },
+        {
+          "text": "p-orbitals",
+          "correct": false
+        },
+        {
+          "text": "d-orbitals",
+          "correct": true
+        },
+        {
+          "text": "f-orbitals",
+          "correct": false
+        }
+      ],
+      "explanation": "Transition metals are characterized by having **partially filled d-orbitals** in their atoms or common ions. This unique electronic configuration is responsible for their characteristic properties, such as forming colored compounds, exhibiting variable oxidation states, and acting as catalysts, which are not typically seen in Group I and II (s-block) elements."
+    },
+    {
+      "question": "A particle that contains 11 protons, 12 neutrons and 10 electrons is probably a",
+      "options": [
+        {
+          "text": "Neutral non-metal",
+          "correct": false
+        },
+        {
+          "text": "metal ion",
+          "correct": true
+        },
+        {
+          "text": "non-metal ion",
+          "correct": false
+        },
+        {
+          "text": "neutral metal.",
+          "correct": false
+        }
+      ],
+      "explanation": "Let's analyze the particle:\n* **Protons = 11**: This identifies the element as Sodium (Na), which is an alkali metal.\n* **Electrons = 10**: Since the number of electrons (10) is less than the number of protons (11), the particle has a net positive charge ($11-10 = +1$). It is an ion, specifically $Na⁺$.\n* **Metal Ion**: Sodium is a metal, and since it has lost an electron to become an ion, it is a **metal ion**."
+    },
+    {
+      "question": "A catalyst increases the rate of a chemical reaction by providing a path that",
+      "options": [
+        {
+          "text": "raises the activation energy",
+          "correct": false
+        },
+        {
+          "text": "increases the temperature",
+          "correct": false
+        },
+        {
+          "text": "lowers the activation energy",
+          "correct": true
+        },
+        {
+          "text": "increases the concentration",
+          "correct": false
+        }
+      ],
+      "explanation": "A catalyst functions by providing an alternative reaction pathway with a **lower activation energy**. By reducing the energy barrier that reactants need to overcome, it increases the proportion of successful collisions and thus speeds up the rate of reaction without being consumed itself."
+    },
+    {
+      "question": "A metal M displaces Zinc from $ZnCl₂$ solution. This shows that",
+      "options": [
+        {
+          "text": "electrons flow from Zinc to M",
+          "correct": false
+        },
+        {
+          "text": "M is more electropositive than Zinc",
+          "correct": true
+        },
+        {
+          "text": "M is more electronegative than Zinc",
+          "correct": false
+        },
+        {
+          "text": "Zinc is more electropositive than M.",
+          "correct": false
+        }
+      ],
+      "explanation": "If metal M displaces Zinc from $ZnCl₂$ solution, it means M is more reactive than Zinc. In the electrochemical series, a more reactive metal is more easily oxidized (loses electrons) and is considered more **electropositive**. Therefore, M is more electropositive than Zinc."
+    },
+    {
+      "question": "Calculate the quantity of electricity in coulombs required to liberate 10g of copper from a copper compound. [Cu=64, F=96500c]",
+      "options": [
+        {
+          "text": "32395.5",
+          "correct": false
+        },
+        {
+          "text": "30156.3",
+          "correct": true
+        },
+        {
+          "text": "60784.5",
+          "correct": false
+        },
+        {
+          "text": "15196.6",
+          "correct": false
+        }
+      ],
+      "explanation": "This question is identical to Question 24 from the 2010 JAMB Chemistry paper, so the calculation is the same.\nAssume the copper compound contains $Cu²⁺$ ions (most common).\nReaction: $Cu²⁺ + 2e⁻ \\rightarrow Cu(s)$\nThis means 2 moles of electrons (2F) are required to deposit 1 mole of Cu (64g).\n\nMoles of copper to be liberated = $10g / 64g/mol = 0.15625 mol$.\nMoles of electrons required = $0.15625 mol \\times 2 = 0.3125 mol$.\nQuantity of electricity (Q) = Moles of electrons $\\times$ Faraday's constant\n$Q = 0.3125 mol \\times 96500 C/mol = 30156.25 C$.\nRounding to one decimal place, $Q = 30156.3 C$."
+    },
+    {
+      "question": "The IUPAC names for the compounds $CH₃COOH$ and $CH₂=CH₂$ are respectively",
+      "options": [
+        {
+          "text": "acetic acid and ethane",
+          "correct": false
+        },
+        {
+          "text": "ethanoic-acid and ethene",
+          "correct": true
+        },
+        {
+          "text": "methanoic acid and ethylene",
+          "correct": false
+        },
+        {
+          "text": "ethanol and ethene.",
+          "correct": false
+        }
+      ],
+      "explanation": "$CH₃COOH$ is a carboxylic acid with two carbon atoms. Its IUPAC name is **ethanoic acid** (common name acetic acid).\n$CH₂=CH₂$ is an alkene with two carbon atoms and a double bond. Its IUPAC name is **ethene** (common name ethylene)."
+    },
+    {
+      "question": "The boiling point of water is higher than that of methanol because",
+      "options": [
+        {
+          "text": "water is an oxide while methanol is an alcohol",
+          "correct": false
+        },
+        {
+          "text": "inter-molecular forces in water are stronger than those in methanol",
+          "correct": true
+        },
+        {
+          "text": "Water is an inorganic compound while methanol is organic",
+          "correct": false
+        },
+        {
+          "text": "Water is a compound while methanol is a covalent compound",
+          "correct": false
+        }
+      ],
+      "explanation": "Both water ($H₂O$) and methanol ($CH₃OH$) can form hydrogen bonds. However, water has two hydrogen atoms directly bonded to oxygen (two O-H bonds per molecule), allowing it to form an average of two hydrogen bonds per molecule with other water molecules, creating a more extensive network of hydrogen bonding. Methanol, with only one O-H bond, can form fewer hydrogen bonds per molecule. Therefore, the **intermolecular forces (hydrogen bonds) in water are stronger and more extensive than in methanol**, requiring more energy to overcome, leading to a higher boiling point."
+    },
+    {
+      "question": "If an element X of atomic number Z and mass number Y is irradiated by an intense concentration of neutrons, the relevant nuclear equation is",
+      "options": [
+        {
+          "text": "$^{Y}_{Z}X + ^{1}_{0}n \\rightarrow ^{Y-1}_{Z+1}X$",
+          "correct": false
+        },
+        {
+          "text": "$^{Y}_{Z}X + ^{1}_{0}n \\rightarrow ^{Y+1}_{Z}X$",
+          "correct": true
+        },
+        {
+          "text": "$^{Y}_{Z}X + ^{1}_{0}n \\rightarrow ^{Y}_{Z+1}X$",
+          "correct": false
+        },
+        {
+          "text": "$^{Y}_{Z}X + ^{1}_{0}n \\rightarrow ^{Y+1}_{Z-1}X$",
+          "correct": false
+        }
+      ],
+      "explanation": "When an element X with atomic number Z and mass number Y is irradiated by a neutron ($^{1}_{0}n$), the neutron is absorbed by the nucleus. This increases the mass number by 1, but the atomic number (number of protons) remains unchanged, as a neutron has no charge. Thus, the product is a heavier isotope of the same element X.\nThe nuclear equation is: $^{Y}_{Z}X + ^{1}_{0}n \\rightarrow ^{Y+1}_{Z}X$"
+    },
+    {
+      "question": "Which combination of the following statements is correct?\n1. Lowering the activation energy\n2. conducting the reaction in a gaseous state.\n3. Increasing the temperature.\n4. removing the products as soon as they are formed.\n5. Powdering the reactant if solid",
+      "options": [
+        {
+          "text": "1, 2 and 3",
+          "correct": false
+        },
+        {
+          "text": "1, 3 and 5",
+          "correct": true
+        },
+        {
+          "text": "2, 3 and 5",
+          "correct": false
+        },
+        {
+          "text": "3 and 4",
+          "correct": false
+        }
+      ],
+      "explanation": "The question asks for conditions that increase the rate of a chemical reaction:\n1.  **Lowering the activation energy**: A catalyst does this, significantly increasing reaction rate. (Correct)\n2.  **Conducting the reaction in a gaseous state**: This is a state of matter, not a general rate-increasing condition in itself (unless compared to a slower state like solid). Not a universal 'increase' factor.\n3.  **Increasing the temperature**: Increases kinetic energy of particles, leading to more frequent and energetic collisions, thus increasing reaction rate. (Correct)\n4.  **Removing the products as soon as they are formed**: According to Le Chatelier's principle, this shifts equilibrium towards products, *increasing yield*, but doesn't necessarily *increase the rate* of the reaction.\n5.  **Powdering the reactant if solid**: Increases the surface area, leading to more contact points between reactants and increasing the reaction rate. (Correct)\n\nTherefore, the correct combination of factors that increase reaction rate is **1, 3, and 5**."
+    },
+    {
+      "question": "An element with atomic number twelve is likely to be",
+      "options": [
+        {
+          "text": "electrovalent with a valency of 1",
+          "correct": false
+        },
+        {
+          "text": "electrovalent with a valency of 2",
+          "correct": true
+        },
+        {
+          "text": "covalent with a valency of 2.",
+          "correct": false
+        },
+        {
+          "text": "covalent with valency of 4.",
+          "correct": false
+        }
+      ],
+      "explanation": "An element with atomic number 12 is Magnesium (Mg). Its electron configuration is $1s²2s²2p⁶3s²$. It has 2 valence electrons.\n* Being a metal with few valence electrons, it tends to **lose 2 electrons** to achieve a stable octet, forming a $Mg²⁺$ ion. This electron transfer characterizes an **electrovalent (ionic) bond**.\n* Its valency (combining power) is 2, as it loses 2 electrons.\nTherefore, it is likely to be **electrovalent with a valency of 2**."
+    },
+    {
+      "question": "Which of the following physical properties decreases across the periodic Table?",
+      "options": [
+        {
+          "text": "ionization potential",
+          "correct": false
+        },
+        {
+          "text": "Electron affinity",
+          "correct": false
+        },
+        {
+          "text": "Electronegativity",
+          "correct": false
+        },
+        {
+          "text": "Atomic radius.",
+          "correct": true
+        }
+      ],
+      "explanation": "As you move from left to right across a period in the Periodic Table:\n* **Ionization potential (energy)** generally increases.\n* **Electron affinity** generally increases (becomes more negative).\n* **Electronegativity** generally increases.\n* **Atomic radius** generally **decreases** (due to increasing nuclear charge pulling valence electrons closer to the nucleus)."
+    },
+    {
+      "question": "If a gas occupies a container of volume 146cm³ at 18⁰C and 0.971atm, its volume in cm³ at s.t.p is",
+      "options": [
+        {
+          "text": "133",
+          "correct": true
+        },
+        {
+          "text": "146",
+          "correct": false
+        },
+        {
+          "text": "266",
+          "correct": false
+        },
+        {
+          "text": "292",
+          "correct": false
+        }
+      ],
+      "explanation": "Use the Combined Gas Law: $(P₁V₁)/T₁ = (P₂V₂)/T₂$\nConvert temperatures to Kelvin ($K = °C + 273$).\n\n**Given conditions (1):**\n$P₁ = 0.971 \\text{ atm}$\n$V₁ = 146 \\text{ cm³}$\n$T₁ = 18°C + 273 = 291 K$\n\n**Standard Temperature and Pressure (s.t.p.) conditions (2):**\n$P₂ = 1 \\text{ atm}$\n$T₂ = 0°C + 273 = 273 K$\n$V₂ = ?$ (unknown volume at s.t.p.)\n\nSubstitute into the formula:\n$(0.971 \\times 146) / 291 = (1 \\times V₂) / 273$\n$141.766 / 291 = V₂ / 273$\n$0.48717 = V₂ / 273$\n$V₂ = 0.48717 \\times 273 \\approx 133.00 \\text{ cm³}$.\nRounding to the nearest whole number, the volume is **133 cm³**."
+    },
+    {
+      "question": "50cm³ of carbon(II)oxide was exploded with 150cm³ of air containing 20% oxygen by volume, which of the reactants was in excess?",
+      "options": [
+        {
+          "text": "Carbon(ii)oxide",
+          "correct": false
+        },
+        {
+          "text": "Carbon(iv)oxide",
+          "correct": false
+        },
+        {
+          "text": "Oxygen",
+          "correct": true
+        },
+        {
+          "text": "Nitrogen",
+          "correct": false
+        }
+      ],
+      "explanation": "First, find the volume of oxygen available from the air:\nVolume of air = 150 cm³\nOxygen in air = 20% of 150 cm³ = $0.20 \\times 150 = 30 \\text{ cm³}$.\n\nBalanced chemical equation for the explosion of carbon(II)oxide (CO) with oxygen ($O₂$):\n$2CO(g) + O₂(g) \\rightarrow 2CO₂(g)$\n\nFrom the stoichiometry, 2 volumes of CO react with 1 volume of $O₂$.\n\nIf 50 cm³ of CO reacts, it will require $(1/2) \\times 50 \\text{ cm³} = 25 \\text{ cm³}$ of $O₂$.\n\nAvailable oxygen = 30 cm³.\nOxygen required = 25 cm³.\nSince available oxygen ($30 \\text{ cm³}$) is greater than required oxygen ($25 \\text{ cm³}$), **Oxygen** is in excess.\nExcess oxygen = $30 - 25 = 5 \\text{ cm³}$.\nNitrogen is inert in this reaction and would also be in excess."
+    },
+    {
+      "question": "The formula $CH₂O$ for ethanoic acid is regarded as its",
+      "options": [
+        {
+          "text": "molecular formula",
+          "correct": false
+        },
+        {
+          "text": "general formula",
+          "correct": false
+        },
+        {
+          "text": "empirical formula",
+          "correct": true
+        },
+        {
+          "text": "Structural formula",
+          "correct": false
+        }
+      ],
+      "explanation": "Ethanoic acid has the molecular formula $C₂H₄O₂$. The **empirical formula** is the simplest whole-number ratio of atoms in a compound. If we divide the subscripts in $C₂H₄O₂$ by 2, we get $CH₂O$. Therefore, $CH₂O$ is the empirical formula for ethanoic acid."
+    }
+  ]
+}

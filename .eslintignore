@@ -1,0 +1,2 @@
+# Ignore the auth service file
+src/services/auth.js

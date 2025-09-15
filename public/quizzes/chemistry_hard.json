@@ -1,0 +1,18 @@
+{
+    "subject": "Chemistry",
+    "level": "hard",
+    "questions": [
+        {
+            "number": 1,
+            "question": "Which compound shows both ionic and covalent bonding?",
+            "options": [
+                "NaCl",
+                "NH3",
+                "CaCO3",
+                "CH4"
+            ],
+            "answer": "CaCO3",
+            "explanation": "Calcium carbonate contains ionic bonds between Ca2+ and CO3^2\u2212, and covalent bonds within CO3^2\u2212."
+        }
+    ]
+}

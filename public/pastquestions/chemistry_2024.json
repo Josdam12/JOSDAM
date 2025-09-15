@@ -1,0 +1,30 @@
+{
+    "subject": "Chemistry",
+    "year": "2024",
+    "questions": [
+        {
+            "number": 1,
+            "question": "What is the molecular formula of methane?",
+            "options": [
+                "CH2",
+                "CH3",
+                "CH4",
+                "C2H4"
+            ],
+            "answer": "CH4",
+            "explanation": "Methane has one carbon atom bonded to four hydrogen atoms."
+        },
+        {
+            "number": 2,
+            "question": "Which of these is a noble gas?",
+            "options": [
+                "Oxygen",
+                "Nitrogen",
+                "Neon",
+                "Hydrogen"
+            ],
+            "answer": "Neon",
+            "explanation": "Neon is a noble gas in Group 18."
+        }
+    ]
+}

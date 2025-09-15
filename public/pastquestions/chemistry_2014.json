@@ -1,0 +1,1108 @@
+{
+  "questions": [
+    {
+      "question": "Which Question Paper Type of Chemistry is given to you?",
+      "options": [
+        {
+          "text": "Type F",
+          "correct": false
+        },
+        {
+          "text": "Type E",
+          "correct": false
+        },
+        {
+          "text": "Type L",
+          "correct": false
+        },
+        {
+          "text": "Type S",
+          "correct": true
+        }
+      ],
+      "explanation": "This question typically refers to the specific paper type indicated on the examination paper itself. Based on the answer key provided, 'Type S' is the correct answer. Without the original paper, the answer is derived from the key."
+    },
+    {
+      "question": "A mixture is different from a compound because",
+      "options": [
+        {
+          "text": "the properties of a compound are those of its individual constituents while those of a mixture differ from its constituents",
+          "correct": false
+        },
+        {
+          "text": "a mixture is always homogeneous while a compound is not",
+          "correct": false
+        },
+        {
+          "text": "the constituent of a compound are chemically bound together while those of a mixture are not",
+          "correct": true
+        },
+        {
+          "text": "a mixture can be represented by a chemical formula while a compound cannot",
+          "correct": false
+        }
+      ],
+      "explanation": "A key distinction is that in a **compound**, elements are chemically bonded in fixed proportions, forming new substances with different properties. In a **mixture**, substances are physically combined and retain their individual properties, and their proportions can vary."
+    },
+    {
+      "question": "The percentage by mass of oxygen in magnesium oxide is",
+      "options": [
+        {
+          "text": "66%",
+          "correct": false
+        },
+        {
+          "text": "25%",
+          "correct": false
+        },
+        {
+          "text": "40%",
+          "correct": true
+        },
+        {
+          "text": "50%",
+          "correct": false
+        }
+      ],
+      "explanation": "The formula for magnesium oxide is MgO. Molar mass of Mg = 24, O = 16. Molar mass of MgO = 24 + 16 = 40 g/mol. Percentage of oxygen = (Mass of O / Molar mass of MgO) x 100% = (16 / 40) x 100% = 40%."
+    },
+    {
+      "question": "A gas X diffuses twice as fast as gas Y. If the relative molecular mass of X is 32, calculate the relative molecular mass of Y.",
+      "options": [
+        {
+          "text": "128",
+          "correct": true
+        },
+        {
+          "text": "8",
+          "correct": false
+        },
+        {
+          "text": "16",
+          "correct": false
+        },
+        {
+          "text": "64",
+          "correct": false
+        }
+      ],
+      "explanation": "According to Graham's Law of Diffusion, the rate of diffusion of a gas is inversely proportional to the square root of its molar mass ($R_x/R_y = \\sqrt{M_y/M_x}$). Given $R_x = 2R_y$, so $R_x/R_y = 2$. $2 = \\sqrt{M_y/32}$. Squaring both sides, $4 = M_y/32$. So, $M_y = 4 \\times 32 = 128$."
+    },
+    {
+      "question": "200 cm³ of a gas at 25⁰C exerts a pressure of 700 mmHg. Calculate its pressure if its volume increases to 350 cm³ at 75⁰C.",
+      "options": [
+        {
+          "text": "342.53 mmHg",
+          "correct": false
+        },
+        {
+          "text": "1430.54 mmHg",
+          "correct": false
+        },
+        {
+          "text": "467.11 mmHg",
+          "correct": true
+        },
+        {
+          "text": "400.00 mmHg",
+          "correct": false
+        }
+      ],
+      "explanation": "Use the combined gas law: $(P₁V₁)/T₁ = (P₂V₂)/T₂$. Remember to convert temperatures to Kelvin ($K = °C + 273$).\n$T₁ = 25°C + 273 = 298 K$\n$T₂ = 75°C + 273 = 348 K$\n$P₁ = 700 mmHg$\n$V₁ = 200 cm³$\n$V₂ = 350 cm³$\n$(700 \\times 200) / 298 = (P₂ \\times 350) / 348$\n$140000 / 298 = (P₂ \\times 350) / 348$\n$469.798... = (P₂ \\times 350) / 348$\n$P₂ = (469.798... \\times 348) / 350 = 163484.5 / 350 \\approx 467.10 mmHg$."
+    },
+    {
+      "question": "An element X has electron configuration 1s²2s²2p⁶3s²3p⁵. Which of the following statements is correct about the element?",
+      "options": [
+        {
+          "text": "It has a completely filled p-orbital",
+          "correct": false
+        },
+        {
+          "text": "It has 5 electrons in its outermost shell.",
+          "correct": false
+        },
+        {
+          "text": "It belongs to group II on the periodic table",
+          "correct": false
+        },
+        {
+          "text": "It is a halogen",
+          "correct": true
+        }
+      ],
+      "explanation": "The outermost shell (valence shell) is n=3, which contains 2 electrons in 3s and 5 electrons in 3p, totaling $2+5=7$ valence electrons. Elements with 7 valence electrons belong to Group 17, the halogens. A completely filled p-orbital would have 6 electrons (3p⁶), not 5. It belongs to Group 17 (VII), not Group II."
+    },
+    {
+      "question": "Beryllium and aluminium have similar properties because they",
+      "options": [
+        {
+          "text": "are both metals",
+          "correct": true
+        },
+        {
+          "text": "belong to the same group",
+          "correct": false
+        },
+        {
+          "text": "belong to the same period",
+          "correct": false
+        },
+        {
+          "text": "are positioned diagonally to each other",
+          "correct": false
+        }
+      ],
+      "explanation": "Both beryllium (Be, Group 2) and aluminium (Al, Group 13) are metals. While they don't belong to the same group or period, they exhibit a 'diagonal relationship' where elements diagonally adjacent in the periodic table (Be and Al, Li and Mg) show some similar properties due to comparable charge density. However, the most fundamental commonality from the given options is that they are both metals."
+    },
+    {
+      "question": "If the difference in electronegativity of elements P and Q is 3.0. The bond that will be formed between them is",
+      "options": [
+        {
+          "text": "metallic",
+          "correct": false
+        },
+        {
+          "text": "covalent",
+          "correct": false
+        },
+        {
+          "text": "co-ordinate",
+          "correct": false
+        },
+        {
+          "text": "ionic",
+          "correct": true
+        }
+      ],
+      "explanation": "A large difference in electronegativity (typically > 1.7-2.0) indicates that one atom will essentially 'take' electrons from the other, forming ions and resulting in an **ionic bond**. A difference of 3.0 is very high, strongly indicating an ionic bond."
+    },
+    {
+      "question": "How many protons, neutrons and electrons respectively are present in the element $^{60}_{27}Co$?",
+      "options": [
+        {
+          "text": "27, 33 and 33",
+          "correct": false
+        },
+        {
+          "text": "33, 27 and 27",
+          "correct": false
+        },
+        {
+          "text": "27, 33, and 27",
+          "correct": true
+        },
+        {
+          "text": "60, 33 and 60",
+          "correct": false
+        }
+      ],
+      "explanation": "For an atom: \n* **Atomic number (bottom number, 27)** = Number of protons = Number of electrons (in a neutral atom).\n* **Mass number (top number, 60)** = Number of protons + Number of neutrons.\nTherefore, protons = 27, electrons = 27. Neutrons = Mass number - protons = 60 - 27 = 33."
+    },
+    {
+      "question": "The radioactive radiation used in studying the arrangement of particles in giant organic molecules is",
+      "options": [
+        {
+          "text": "γ-rays",
+          "correct": false
+        },
+        {
+          "text": "α-particles",
+          "correct": false
+        },
+        {
+          "text": "X-rays",
+          "correct": true
+        },
+        {
+          "text": "β–particles",
+          "correct": false
+        }
+      ],
+      "explanation": "X-ray diffraction (XRD) is a well-established technique that uses X-rays to determine the atomic and molecular structure of a crystal. This includes complex organic molecules like proteins and DNA."
+    },
+    {
+      "question": "A silicon-containing ore has 92% $^{28}Si$, 5% $^{29}Si$ and 3% $^{30}Si$. Calculate the relative atomic mass of the silicon.",
+      "options": [
+        {
+          "text": "14.00",
+          "correct": false
+        },
+        {
+          "text": "29.00",
+          "correct": false
+        },
+        {
+          "text": "28.11",
+          "correct": true
+        },
+        {
+          "text": "28.00",
+          "correct": false
+        }
+      ],
+      "explanation": "Relative atomic mass = $(0.92 \\times 28) + (0.05 \\times 29) + (0.03 \\times 30)$\n$= 25.76 + 1.45 + 0.90$\n$= 28.11$"
+    },
+    {
+      "question": "The nitrogen obtained from air has a density higher than the one from nitrogen-containing compounds because the one from air is contaminated with",
+      "options": [
+        {
+          "text": "water vapour",
+          "correct": false
+        },
+        {
+          "text": "oxygen",
+          "correct": false
+        },
+        {
+          "text": "rare gases",
+          "correct": true
+        },
+        {
+          "text": "carbon(IV)oxide",
+          "correct": false
+        }
+      ],
+      "explanation": "Nitrogen obtained from air is a mixture. Air contains about 0.93% argon (Ar) and other heavier noble gases (like krypton, xenon), which have higher molar masses than nitrogen (N₂). This contamination makes the 'atmospheric nitrogen' denser than pure nitrogen obtained from compounds."
+    },
+    {
+      "question": "Water is said to be temporarily hard when it contains",
+      "options": [
+        {
+          "text": "$Ca(HCO₃)₂$ and $Mg(HCO₃)₂$ salts",
+          "correct": true
+        },
+        {
+          "text": "$Ca(HCO₃)₂$ and $CaCO₃$ salts",
+          "correct": false
+        },
+        {
+          "text": "$Mg(HCO₃)₂$ and $CaSO₄$ salts",
+          "correct": false
+        },
+        {
+          "text": "$CaSO₄$ and $Ca(HCO₃)₂$ salts",
+          "correct": false
+        }
+      ],
+      "explanation": "Temporary hardness in water is caused by the presence of dissolved hydrogen carbonates (bicarbonates) of calcium ($Ca(HCO₃)₂$) and magnesium ($Mg(HCO₃)₂$). This hardness can be removed by boiling, which precipitates these salts as carbonates."
+    },
+    {
+      "question": "On exposure to the atmosphere, a hydrated salt loses its water of crystallization to become anhydrous. This phenomenon is referred to as",
+      "options": [
+        {
+          "text": "efflorescence",
+          "correct": true
+        },
+        {
+          "text": "deliquescence",
+          "correct": false
+        },
+        {
+          "text": "hygroscopy",
+          "correct": false
+        },
+        {
+          "text": "hydrolysis",
+          "correct": false
+        }
+      ],
+      "explanation": "This phenomenon is called **efflorescence**. An efflorescent substance spontaneously loses water of hydration (water of crystallization) to the atmosphere when exposed to dry air."
+    },
+    {
+      "question": "16.55g of lead(II)trioxonitrate(V) was dissolved in 100g of distilled water at 20⁰C, calculate the solubility of the solute in mol dm⁻³ [Pb=207, N=14, O=16]",
+      "options": [
+        {
+          "text": "0.05 g",
+          "correct": false
+        },
+        {
+          "text": "2.00 g",
+          "correct": false
+        },
+        {
+          "text": "1.00 g",
+          "correct": false
+        },
+        {
+          "text": "0.50 g",
+          "correct": false
+        }
+      ],
+      "explanation": "The formula for lead(II) trioxonitrate(V) is $Pb(NO₃)₂$. \nMolar mass of $Pb(NO₃)₂$ = $207 + 2(14 + 3 \\times 16) = 207 + 2(14 + 48) = 207 + 2(62) = 207 + 124 = 331 g/mol$. \nMoles of solute = Mass / Molar mass = $16.55 g / 331 g/mol = 0.05 mol$. \nVolume of water = 100 g. Assuming density of water is 1 g/cm³, volume is 100 cm³ = 0.1 dm³. \nSolubility in mol/dm³ = Moles / Volume = $0.05 mol / 0.1 dm³ = 0.50 mol dm⁻³$. \nHowever, the options are in 'g' which is likely a typo in the question or options. Based on the calculation, $0.50 mol dm^{-3}$ is the correct value for solubility in molarity. None of the provided options match the numerical value of 0.50 and the unit 'g' is incorrect for solubility in mol/dm³."
+    },
+    {
+      "question": "The dispersion of a liquid in a liquid medium will give",
+      "options": [
+        {
+          "text": "an emulsion",
+          "correct": true
+        },
+        {
+          "text": "a fog",
+          "correct": false
+        },
+        {
+          "text": "a gel",
+          "correct": false
+        },
+        {
+          "text": "an aerosol",
+          "correct": false
+        }
+      ],
+      "explanation": "An **emulsion** is a colloid formed from the dispersion of one liquid in another immiscible liquid. Examples include milk (fat dispersed in water) and mayonnaise (oil dispersed in vinegar)."
+    },
+    {
+      "question": "The major and most effective way of controlling pollution is to",
+      "options": [
+        {
+          "text": "improve machinery so that the substances released from combustion are less harmful",
+          "correct": false
+        },
+        {
+          "text": "pass strict laws against it by individuals and companies",
+          "correct": false
+        },
+        {
+          "text": "educate people on the causes and effects of pollution",
+          "correct": true
+        },
+        {
+          "text": "convert chemical wastes to harmless substances before releasing them into the environment",
+          "correct": false
+        }
+      ],
+      "explanation": "While all options contribute to pollution control, **education** is foundational. By educating people on the causes and effects of pollution, it fosters awareness, encourages behavioral changes, and supports policies and technologies for effective pollution prevention and reduction at all levels."
+    },
+    {
+      "question": "The basicity of $CH₃COOH$ is",
+      "options": [
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "1",
+          "correct": true
+        },
+        {
+          "text": "2",
+          "correct": false
+        },
+        {
+          "text": "3",
+          "correct": false
+        }
+      ],
+      "explanation": "The basicity of an acid refers to the number of ionizable hydrogen atoms (protons) per molecule of the acid. Ethanoic acid ($CH₃COOH$) is a monobasic acid because it has only one ionizable hydrogen atom (the one in the carboxyl group, -COOH)."
+    },
+    {
+      "question": "The colour of litmus in a neutral medium is",
+      "options": [
+        {
+          "text": "purple",
+          "correct": true
+        },
+        {
+          "text": "pink",
+          "correct": false
+        },
+        {
+          "text": "yellow",
+          "correct": false
+        },
+        {
+          "text": "orange",
+          "correct": false
+        }
+      ],
+      "explanation": "Litmus paper or solution is an acid-base indicator. In an **acidic** medium, it turns **red**. In an **alkaline** (basic) medium, it turns **blue**. In a **neutral** medium, it appears **purple**."
+    },
+    {
+      "question": "The mathematical expression of pH is",
+      "options": [
+        {
+          "text": "$log_{10}[OH⁻]$",
+          "correct": false
+        },
+        {
+          "text": "$log_{10} (1/[H₃O⁺])$",
+          "correct": true
+        },
+        {
+          "text": "$log_{10}[H₃O⁺]$",
+          "correct": false
+        },
+        {
+          "text": "$log_{10} (1/[OH⁻])$",
+          "correct": false
+        }
+      ],
+      "explanation": "pH is defined as the negative base-10 logarithm of the hydrogen ion concentration (or hydronium ion concentration, $[H₃O⁺]$). So, $pH = -log_{10}[H₃O⁺]$. This can also be written as $pH = log_{10} (1/[H₃O⁺])$."
+    },
+    {
+      "question": "Which of the following salts will turn blue litmus red?",
+      "options": [
+        {
+          "text": "Sodium tetrahydroxozincate(II)",
+          "correct": false
+        },
+        {
+          "text": "Potassium hydrogentetraoxosulphate(IV)",
+          "correct": true
+        },
+        {
+          "text": "Sodium trioxocarbonate(IV)",
+          "correct": false
+        },
+        {
+          "text": "Zinc chloride hydroxide",
+          "correct": false
+        }
+      ],
+      "explanation": "A salt that turns blue litmus red is an acidic salt. This happens when a salt is formed from a strong acid and a weak base, or if it contains an acidic hydrogen ion. **Potassium hydrogentetraoxosulphate(IV)** ($KHSO₃$) is an acidic salt, which will dissociate to produce $H⁺$ ions in solution, making the solution acidic and turning blue litmus red."
+    },
+    {
+      "question": "$Zn(s)+CuSO₄(aq)→ZnSO₄(aq) + Cu(s)$ \nIn the reaction above, the oxidation number of the reducing agent changes from",
+      "options": [
+        {
+          "text": "0 to +4",
+          "correct": false
+        },
+        {
+          "text": "0 to +2",
+          "correct": true
+        },
+        {
+          "text": "+1 to +2",
+          "correct": false
+        },
+        {
+          "text": "+1 to +3",
+          "correct": false
+        }
+      ],
+      "explanation": "A **reducing agent** is a substance that is oxidized (loses electrons). In this reaction:\n* Zinc (Zn) starts with an oxidation state of 0 (as a pure element).\n* In $ZnSO₄$, Zinc has an oxidation state of +2 ($Zn²⁺$).\nSince Zinc's oxidation state increases from 0 to +2, Zn is the reducing agent, and its oxidation number changes from 0 to +2."
+    },
+    {
+      "question": "$H₂O(g)+C(s)→H₂(g)+CO(g)$ \nThe oxidizing agent in the reaction above is",
+      "options": [
+        {
+          "text": "$CO(g)$",
+          "correct": false
+        },
+        {
+          "text": "$C(s)$",
+          "correct": false
+        },
+        {
+          "text": "$H₂O(g)$",
+          "correct": true
+        },
+        {
+          "text": "$H₂(g)$",
+          "correct": false
+        }
+      ],
+      "explanation": "An **oxidizing agent** is a substance that gets reduced (gains electrons) and causes another substance to be oxidized. \n* In $H₂O$, hydrogen is +1. In $H₂$, hydrogen is 0 (reduced).\n* In C(s), carbon is 0. In CO(g), carbon is +2 (oxidized).\nSince $H₂O$ caused carbon to be oxidized and itself got reduced, $H₂O(g)$ is the oxidizing agent."
+    },
+    {
+      "question": "Calculate the quantity of electricity in coulombs required to liberate 10g of copper from a copper compound [Cu=64, F=96500 C mol⁻¹]",
+      "options": [
+        {
+          "text": "32395.5",
+          "correct": false
+        },
+        {
+          "text": "30156.3",
+          "correct": true
+        },
+        {
+          "text": "60784.5",
+          "correct": false
+        },
+        {
+          "text": "15196.5",
+          "correct": false
+        }
+      ],
+      "explanation": "First, determine the charge of the copper ion. In common copper compounds, copper is usually $Cu⁺$ or $Cu²⁺$. Assuming $Cu²⁺$ (as it's more common in general copper compounds unless specified): \nReaction: $Cu²⁺ + 2e⁻ → Cu(s)$ \nThis means 2 moles of electrons (2F) are required to deposit 1 mole of copper (64g). \nMoles of copper to be liberated = $10g / 64g/mol = 0.15625 mol$. \nQuantity of electricity (Q) = Moles of electrons required $\\times$ Faraday's constant \nFor 1 mole of Cu ($Cu²⁺$), 2 moles of electrons are needed. \nSo, for 0.15625 mol of Cu, moles of electrons = $0.15625 \\times 2 = 0.3125 mol$. \n$Q = 0.3125 mol \\times 96500 C/mol = 30156.25 C$."
+    },
+    {
+      "question": "How many faraday of electricity is required to produce 0.25 mole of copper?",
+      "options": [
+        {
+          "text": "1.00F",
+          "correct": false
+        },
+        {
+          "text": "0.01F",
+          "correct": false
+        },
+        {
+          "text": "0.05F",
+          "correct": false
+        },
+        {
+          "text": "0.50F",
+          "correct": true
+        }
+      ],
+      "explanation": "The question is ambiguous as it doesn't specify the oxidation state of copper. If copper is $Cu^{2+}$ (which is the most common state, requiring 2 electrons per atom), then 0.25 mole of copper would require $0.25 \\times 2 = 0.50$ moles of electrons. One Faraday (F) is the charge of one mole of electrons. Therefore, 0.50 Faraday of electricity is required. If it were $Cu^{+}$, then 0.25F would be needed. Given the options, 0.50F assumes $Cu^{2+}$."
+    },
+    {
+      "question": "The diagram below represents...",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q26.jpg",
+      "options": [
+        {
+          "text": "heat of reaction",
+          "correct": true
+        },
+        {
+          "text": "activation energy",
+          "correct": false
+        },
+        {
+          "text": "free energy",
+          "correct": false
+        },
+        {
+          "text": "entropy of reaction",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to an energy profile diagram. 'Heat of reaction' (or enthalpy change, $ΔH$) is typically represented by the difference in energy between the reactants and the products on such a diagram. If the diagram shows the overall energy difference between initial and final states, it represents the heat of reaction."
+    },
+    {
+      "question": "If the change in free energy of a system is -899 Jmol⁻¹ and the entropy change is 10 Jmol⁻¹k⁻¹ at 25°C, calculate the enthalpy change.",
+      "options": [
+        {
+          "text": "+2081 Jmol⁻¹",
+          "correct": true
+        },
+        {
+          "text": "-2081 Jmol⁻¹",
+          "correct": false
+        },
+        {
+          "text": "-649 Jmol⁻¹",
+          "correct": false
+        },
+        {
+          "text": "+649 Jmol⁻¹",
+          "correct": false
+        }
+      ],
+      "explanation": "Use the Gibbs Free Energy equation: $ΔG = ΔH - TΔS$\nGiven: \n$ΔG = -899 Jmol⁻¹$\n$ΔS = 10 Jmol⁻¹K⁻¹$\n$T = 25°C = 25 + 273 = 298 K$\nRearrange to solve for $ΔH$: $ΔH = ΔG + TΔS$\n$ΔH = -899 Jmol⁻¹ + (298 K \\times 10 Jmol⁻¹K⁻¹)$ \n$ΔH = -899 + 2980 = 2081 Jmol⁻¹$."
+    },
+    {
+      "question": "In an equilibrium reaction, which of the following conditions indicates that maximum yield of the product will be obtained?",
+      "options": [
+        {
+          "text": "Equilibrium constant is very large",
+          "correct": true
+        },
+        {
+          "text": "$ΔH-TΔS = 0$",
+          "correct": false
+        },
+        {
+          "text": "$ΔH > TΔS$",
+          "correct": false
+        },
+        {
+          "text": "Equilibrium constant is less than zero",
+          "correct": false
+        }
+      ],
+      "explanation": "A very large **equilibrium constant (K)** indicates that at equilibrium, the concentrations of products are significantly higher than the concentrations of reactants. This means the reaction strongly favors the formation of products, leading to a maximum yield."
+    },
+    {
+      "question": "In a chemical reaction, the change in concentration of a reactant with time is",
+      "options": [
+        {
+          "text": "entropy of reaction",
+          "correct": false
+        },
+        {
+          "text": "enthalpy of reaction",
+          "correct": false
+        },
+        {
+          "text": "rate of reaction",
+          "correct": true
+        },
+        {
+          "text": "order of reaction",
+          "correct": false
+        }
+      ],
+      "explanation": "The **rate of reaction** is defined as the change in concentration of reactants or products over a given period of time. It measures how fast a reaction proceeds."
+    },
+    {
+      "question": "$Cr₂O₇²⁻(aq) + H₂O(l) ⇌ 2CrO₄²⁻(aq) + 2H⁺(aq)$ \nWhat happens to the reaction above when the hydrogen ion concentration is increased?",
+      "options": [
+        {
+          "text": "more of the products will be formed",
+          "correct": false
+        },
+        {
+          "text": "the reaction will not proceed",
+          "correct": false
+        },
+        {
+          "text": "the equilibrium position will shift to the right",
+          "correct": false
+        },
+        {
+          "text": "the equilibrium position will shift to the left.",
+          "correct": true
+        }
+      ],
+      "explanation": "According to Le Chatelier's principle, if the concentration of a product ($H⁺$) is increased in an equilibrium system, the equilibrium will shift to the side that consumes the added substance to relieve the stress. In this reaction, increasing the $H⁺$ concentration (a product) will shift the equilibrium to the **left**, favoring the formation of reactants ($Cr₂O₇²⁻$ and $H₂O$)."
+    },
+    {
+      "question": "Which of the following will liberate hydrogen from dilute tetraoxosulphate(VI) acid?",
+      "options": [
+        {
+          "text": "Lead",
+          "correct": false
+        },
+        {
+          "text": "Magnesium",
+          "correct": true
+        },
+        {
+          "text": "Copper",
+          "correct": false
+        },
+        {
+          "text": "Gold",
+          "correct": false
+        }
+      ],
+      "explanation": "Metals that are more reactive than hydrogen (i.e., above hydrogen in the electrochemical series) will react with dilute acids to liberate hydrogen gas. Of the options provided, **Magnesium** is more reactive than hydrogen, while lead, copper, and gold are less reactive or react very slowly."
+    },
+    {
+      "question": "In the diagram, the function of the concentrated $H₂SO₄$ is to",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q32.jpg",
+      "options": [
+        {
+          "text": "purify the gas",
+          "correct": false
+        },
+        {
+          "text": "dry the gas",
+          "correct": true
+        },
+        {
+          "text": "liquefy the gas",
+          "correct": false
+        },
+        {
+          "text": "remove odour",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a diagram often showing the collection or preparation of gases. Concentrated sulfuric acid ($H₂SO₄$) is a strong **dehydrating agent** and is commonly used to dry gases (remove water vapor) in laboratory preparations."
+    },
+    {
+      "question": "The gas that is removed by the water in the flask is",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q33.jpg",
+      "options": [
+        {
+          "text": "$O₂$",
+          "correct": false
+        },
+        {
+          "text": "$SO₂$",
+          "correct": false
+        },
+        {
+          "text": "$HCl$",
+          "correct": true
+        },
+        {
+          "text": "$H₂$",
+          "correct": false
+        }
+      ],
+      "explanation": "This question likely refers to the laboratory preparation of chlorine gas. When chlorine is prepared from strong acids and oxidizing agents, the gas mixture often contains hydrogen chloride (HCl) as an impurity. HCl is highly soluble in water, so passing the gas through water (or a wash bottle containing water) removes the HCl impurity. Sulfur dioxide ($SO₂$) is also very soluble in water and could be an impurity if the reaction involved sulphites, but HCl is a more common impurity in the context of chlorine preparation from chloride salts and concentrated acids."
+    },
+    {
+      "question": "Fluorine does not occur in the free state in nature because",
+      "options": [
+        {
+          "text": "it is a poisonous gas",
+          "correct": false
+        },
+        {
+          "text": "it belongs to the halogen family",
+          "correct": false
+        },
+        {
+          "text": "it is inert",
+          "correct": false
+        },
+        {
+          "text": "of its high reactivity",
+          "correct": true
+        }
+      ],
+      "explanation": "Fluorine is the most electronegative and most reactive element. Due to its **extremely high reactivity**, it readily forms compounds with other elements and therefore does not exist as a free element in nature."
+    },
+    {
+      "question": "In the extraction of sodium from fused sodium chloride, the anode is made of platinum because",
+      "options": [
+        {
+          "text": "sodium is formed at the anode",
+          "correct": false
+        },
+        {
+          "text": "chlorine is formed at the anode",
+          "correct": false
+        },
+        {
+          "text": "sodium does not react with platinum",
+          "correct": true
+        },
+        {
+          "text": "chlorine does not react with platinum",
+          "correct": false
+        }
+      ],
+      "explanation": "In the electrolysis of fused NaCl, sodium metal is formed at the cathode and chlorine gas is formed at the anode. The anode is typically made of graphite. If platinum were to be used, it would be because **platinum is unreactive** and would not react with the products (chlorine gas) or participate in the reaction itself, providing an inert surface for the oxidation of chloride ions."
+    },
+    {
+      "question": "A compound that gives a brick-red colour to a non-luminous flame is likely to contain",
+      "options": [
+        {
+          "text": "copper ions",
+          "correct": false
+        },
+        {
+          "text": "sodium ions",
+          "correct": false
+        },
+        {
+          "text": "calcium ions",
+          "correct": true
+        },
+        {
+          "text": "aluminium ions",
+          "correct": false
+        }
+      ],
+      "explanation": "In a flame test, different metal ions produce characteristic colors. **Calcium ions ($Ca²⁺$)** produce a distinctive **orange-red (or brick-red)** flame color."
+    },
+    {
+      "question": "In the electrolytic extraction of calcium from calcium chloride, the cathode is",
+      "options": [
+        {
+          "text": "zinc",
+          "correct": false
+        },
+        {
+          "text": "graphite",
+          "correct": false
+        },
+        {
+          "text": "platinum",
+          "correct": false
+        },
+        {
+          "text": "iron",
+          "correct": true
+        }
+      ],
+      "explanation": "In the industrial electrolysis of fused calcium chloride for calcium extraction, the cathode is typically made of **iron**. Iron is cheaper than graphite or platinum and can withstand the high temperatures involved, and calcium will deposit on it."
+    },
+    {
+      "question": "A few drops of NaOH solution was added to an unknown salt forming a white precipitate which is insoluble in excess solution. The cation likely present is",
+      "options": [
+        {
+          "text": "$Zn²⁺$",
+          "correct": false
+        },
+        {
+          "text": "$Pb²⁺$",
+          "correct": false
+        },
+        {
+          "text": "$Ca²⁺$",
+          "correct": true
+        },
+        {
+          "text": "$Al³⁺$",
+          "correct": false
+        }
+      ],
+      "explanation": "When NaOH solution is added to solutions containing these cations: \n* $Zn²⁺$ forms white precipitate of $Zn(OH)₂$, which is soluble in excess NaOH (forming zincate complex). \n* $Pb²⁺$ forms white precipitate of $Pb(OH)₂$, which is soluble in excess NaOH (forming plumbate complex). \n* $Al³⁺$ forms white precipitate of $Al(OH)₃$, which is soluble in excess NaOH (forming aluminate complex). \n* $Ca²⁺$ forms a white precipitate of $Ca(OH)₂$, which is sparingly soluble and **insoluble in excess NaOH**."
+    },
+    {
+      "question": "The general formula of haloalkanes where X represents the halide is",
+      "options": [
+        {
+          "text": "$C_nH_{2n-1}X$",
+          "correct": false
+        },
+        {
+          "text": "$C_nH_{2n}X$",
+          "correct": false
+        },
+        {
+          "text": "$C_nH_{2n+2}X$",
+          "correct": false
+        },
+        {
+          "text": "$C_nH_{2n+1}X$",
+          "correct": true
+        }
+      ],
+      "explanation": "Alkanes have the general formula $C_nH_{2n+2}$. When one hydrogen atom is replaced by a halogen atom (X), the general formula becomes $C_nH_{2n+1}X$."
+    },
+    {
+      "question": "The IUPAC nomenclature of the compound above is",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q40.jpg",
+      "options": [
+        {
+          "text": "2-bromo-3-chlorobutanol",
+          "correct": false
+        },
+        {
+          "text": "3-bromo-2-chlorobutanol",
+          "correct": false
+        },
+        {
+          "text": "3-chloro-2-bromobutanol",
+          "correct": false
+        },
+        {
+          "text": "2-chloro-3-bromobutanol",
+          "correct": true
+        }
+      ],
+      "explanation": "This question requires a diagram of the chemical structure. Assuming the correct structure that leads to '2-chloro-3-bromobutanol': \n1.  Identify the longest carbon chain containing the -OH group (butanol, 4 carbons).\n2.  Number the carbon chain from the end closest to the -OH group, giving the lowest possible number to the -OH carbon (carbon 1). If the -OH is on carbon 1, it's 'butan-1-ol'. If it's on carbon 2, it's 'butan-2-ol'.\n3.  Identify and name the substituents (bromo, chloro) and their positions. \n4.  List substituents alphabetically. \nBased on the answer key, '2-chloro-3-bromobutanol' implies a structure where the -OH group is on carbon 1 or 2, and the chloro and bromo groups are on adjacent carbons. Without the diagram, this explanation is general. The presence of 'butanol' implies an alcohol with 4 carbons."
+    },
+    {
+      "question": "The alkanol obtained from the production of soap is",
+      "options": [
+        {
+          "text": "propanol",
+          "correct": false
+        },
+        {
+          "text": "ethanol",
+          "correct": false
+        },
+        {
+          "text": "glycerol",
+          "correct": true
+        },
+        {
+          "text": "methanol",
+          "correct": false
+        }
+      ],
+      "explanation": "Soap is produced through saponification, a reaction where fats or oils (triglycerides) are hydrolyzed with a strong alkali (like NaOH or KOH). This reaction yields soap (the salt of a fatty acid) and **glycerol** (propane-1,2,3-triol) as a by-product."
+    },
+    {
+      "question": "Ethyne is passed through a hot tube containing organo-nickel catalyst to produce",
+      "options": [
+        {
+          "text": "isoprene",
+          "correct": false
+        },
+        {
+          "text": "polythene",
+          "correct": false
+        },
+        {
+          "text": "ethanol",
+          "correct": false
+        },
+        {
+          "text": "benzene",
+          "correct": true
+        }
+      ],
+      "explanation": "When ethyne (acetylene, $C₂H₂$) is passed through a red-hot iron or nickel tube, it undergoes cyclization (trimerization) to form **benzene** ($C₆H₆$). This is a common method for synthesizing aromatic compounds from alkynes."
+    },
+    {
+      "question": "Due to the unstable nature of ethyne, it is stored by dissolving in",
+      "options": [
+        {
+          "text": "ethane-1,2-diol",
+          "correct": false
+        },
+        {
+          "text": "propanol",
+          "correct": false
+        },
+        {
+          "text": "ethanoic acid",
+          "correct": false
+        },
+        {
+          "text": "propanone",
+          "correct": true
+        }
+      ],
+      "explanation": "Ethyne (acetylene) is very unstable under pressure and can decompose explosively. Therefore, it is typically stored by dissolving it under pressure in **propanone** (acetone) within cylinders packed with a porous material."
+    },
+    {
+      "question": "The process of converting starch to ethanol is",
+      "options": [
+        {
+          "text": "cracking",
+          "correct": false
+        },
+        {
+          "text": "distillation",
+          "correct": false
+        },
+        {
+          "text": "fermentation",
+          "correct": true
+        },
+        {
+          "text": "oxidation",
+          "correct": false
+        }
+      ],
+      "explanation": "**Fermentation** is the biochemical process by which microorganisms (like yeast) convert carbohydrates (like starch or glucose) into alcohol (ethanol) and carbon dioxide in the absence of oxygen."
+    },
+    {
+      "question": "The polymer used in making car rear lights is",
+      "options": [
+        {
+          "text": "Perspex",
+          "correct": false
+        },
+        {
+          "text": "Bakelite",
+          "correct": false
+        },
+        {
+          "text": "polystyrene",
+          "correct": false
+        },
+        {
+          "text": "polyacrylonitrile",
+          "correct": true
+        }
+      ],
+      "explanation": "While acrylics (like Perspex/PMMA) are commonly used for car lights due to their transparency and impact resistance, the provided answer key specifies **Polyacrylonitrile (PAN)**. PAN is more commonly associated with fibers (like acrylic fibers) but can also be processed into various forms. Given that this is a multiple-choice question from a specific exam, and without further context on the specific polymer blend for car lights, PAN is the answer indicated by your key. However, PMMA (Perspex) is a very strong contender in real-world applications for car lenses."
+    },
+    {
+      "question": "$CH₃COOC₂H₅(l) + H₂O(l) ⇌ CH₃COOH(aq)+C₂H₅OH(aq)$ \nThe purpose of $H⁺$ in the reaction above is to",
+      "options": [
+        {
+          "text": "increase the yield of products",
+          "correct": true
+        },
+        {
+          "text": "maintain the solution at a constant pH",
+          "correct": false
+        },
+        {
+          "text": "increase the rate of the hydrolysis",
+          "correct": false
+        },
+        {
+          "text": "decrease the rate of the reverse reaction",
+          "correct": false
+        }
+      ],
+      "explanation": "The reaction shown is the hydrolysis of an ester. The $H⁺$ ions act as a **catalyst**, increasing the rate of both the forward (hydrolysis) and reverse (esterification) reactions. However, in the context of reversible reactions, catalysts help reach equilibrium faster. If the question implies achieving 'products' as the desired outcome, a catalyst enables a faster achievement of the equilibrium yield. The answer key states 'increase the yield of products' which a catalyst doesn't directly do (it only affects rate), but it can help reach the maximum *equilibrium yield* faster. More accurately, it *increases the rate of hydrolysis* (forward reaction), thus increasing the rate at which products are formed until equilibrium is reached."
+    },
+    {
+      "question": "A hydrocarbon has an empirical formula CH and a vapour density of 39. Determine its molecular formula. [C=12, H=1]",
+      "options": [
+        {
+          "text": "$C₂H₆$",
+          "correct": false
+        },
+        {
+          "text": "$C₃H₈$",
+          "correct": false
+        },
+        {
+          "text": "$C₃H₄$",
+          "correct": false
+        },
+        {
+          "text": "$C₆H₆$",
+          "correct": true
+        }
+      ],
+      "explanation": "1.  **Calculate Empirical Formula Mass (EFM):** For CH, EFM = 12 (C) + 1 (H) = 13.\n2.  **Calculate Molecular Mass (MM) from Vapour Density:** MM = 2 × Vapour Density = 2 × 39 = 78.\n3.  **Find 'n' (the ratio of Molecular Mass to EFM):** n = MM / EFM = 78 / 13 = 6.\n4.  **Determine Molecular Formula:** Multiply the subscripts in the empirical formula by 'n': $(CH)₆ = C₆H₆$."
+    },
+    {
+      "question": "Polystyrene is widely used as packaging materials for fragile objects during transportation because of its",
+      "options": [
+        {
+          "text": "lightness",
+          "correct": false
+        },
+        {
+          "text": "low density",
+          "correct": true
+        },
+        {
+          "text": "high density",
+          "correct": false
+        },
+        {
+          "text": "high compressibility",
+          "correct": false
+        }
+      ],
+      "explanation": "Expanded polystyrene (Styrofoam) is an excellent packaging material because of its **very low density**, which means it's lightweight. Its cellular structure also provides good cushioning, but its primary advantage for packaging is its low density coupled with its ability to absorb shock."
+    },
+    {
+      "question": "The process of converting linear alkanes to branched chain and cyclic hydrocarbons by heating in the presence of a catalyst to improve the quality of petrol is referred to as",
+      "options": [
+        {
+          "text": "refining",
+          "correct": false
+        },
+        {
+          "text": "cracking",
+          "correct": false
+        },
+        {
+          "text": "reforming",
+          "correct": true
+        },
+        {
+          "text": "blending",
+          "correct": false
+        }
+      ],
+      "explanation": "**Reforming** (or catalytic reforming) is a petroleum refining process used to convert straight-chain alkanes into branched-chain alkanes and cyclic hydrocarbons (aromatics) in the presence of a catalyst and heat. This process increases the octane rating of gasoline (petrol)."
+    },
+    {
+      "question": "The petroleum fraction that is used in heating furnaces in industries is",
+      "options": [
+        {
+          "text": "diesel oil",
+          "correct": true
+        },
+        {
+          "text": "gasoline",
+          "correct": false
+        },
+        {
+          "text": "kerosene",
+          "correct": false
+        },
+        {
+          "text": "lubricating oil",
+          "correct": false
+        }
+      ],
+      "explanation": "**Diesel oil** (also known as fuel oil or heating oil) is a heavier fraction of petroleum that is commonly used as fuel for industrial furnaces, power generators, and diesel engines. Gasoline is for cars, kerosene for lamps and jet fuel, and lubricating oil for machinery."
+    }
+  ]
+}

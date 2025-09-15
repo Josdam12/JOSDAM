@@ -1,0 +1,906 @@
+{
+  "questions": [
+    {
+      "question": "What is the coefficient of x in the expression $5x^2 - 3x + 7$?",
+      "options": [
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "-3",
+          "correct": true
+        },
+        {
+          "text": "7",
+          "correct": false
+        },
+        {
+          "text": "3",
+          "correct": false
+        }
+      ],
+      "explanation": "The coefficient is the numerical factor of a term. In the term -3x, the number is -3."
+    },
+    {
+      "question": "Simplify the expression $4a + 2b - a + 5b$.",
+      "options": [
+        {
+          "text": "3a + 7b",
+          "correct": true
+        },
+        {
+          "text": "5a + 7b",
+          "correct": false
+        },
+        {
+          "text": "3a + 3b",
+          "correct": false
+        },
+        {
+          "text": "7a + 3b",
+          "correct": false
+        }
+      ],
+      "explanation": "Collect the like terms: (4a - a) + (2b + 5b) = 3a + 7b."
+    },
+    {
+      "question": "Expand and simplify $3(x + 4) + 2(x - 1)$.",
+      "options": [
+        {
+          "text": "5x + 11",
+          "correct": false
+        },
+        {
+          "text": "5x + 10",
+          "correct": true
+        },
+        {
+          "text": "5x + 13",
+          "correct": false
+        },
+        {
+          "text": "6x + 10",
+          "correct": false
+        }
+      ],
+      "explanation": "First, expand the brackets: 3(x + 4) = 3x + 12 and 2(x - 1) = 2x - 2. Then, simplify: (3x + 2x) + (12 - 2) = 5x + 10."
+    },
+   {
+  "question": "Expand and simplify $(x + 2)(x + 3)$.",
+  "options": [
+    {
+      "text": "$x^2 + 6$",
+      "correct": false
+    },
+    {
+      "text": "$x^2 + 5x + 6$",
+      "correct": true
+    },
+    {
+      "text": "$x^2 + 6x + 5$",
+      "correct": false
+    },
+    {
+      "text": "$x^2 + 5x + 5$",
+      "correct": false
+    }
+  ],
+  "explanation": "Use the FOIL method (First, Outer, Inner, Last): $x \\cdot x + x \\cdot 3 + 2 \\cdot x + 2 \\cdot 3 = x^2 + 3x + 2x + 6 = x^2 + 5x + 6$."
+},
+    {
+      "question": "Factor the expression $4y - 8$.",
+      "options": [
+        {
+          "text": "$4(y - 2)$",
+          "correct": true
+        },
+        {
+          "text": "$2(2y - 4)$",
+          "correct": false
+        },
+        {
+          "text": "$4y - 8$",
+          "correct": false
+        },
+        {
+          "text": "$4(y - 8)$",
+          "correct": false
+        }
+      ],
+      "explanation": "The greatest common factor of 4y and 8 is 4. Factor out 4 to get $4(y - 2)$."
+    },
+    {
+      "question": "If $a = 3$ and $b = 4$, what is the value of $2a + b$?",
+      "options": [
+        {
+          "text": "10",
+          "correct": true
+        },
+        {
+          "text": "11",
+          "correct": false
+        },
+        {
+          "text": "12",
+          "correct": false
+        },
+        {
+          "text": "14",
+          "correct": false
+        }
+      ],
+      "explanation": "Substitute the values of a and b into the expression: $2(3) + 4 = 6 + 4 = 10$."
+    },
+    {
+      "question": "Simplify the expression $3x^2 + 5x - x^2 - 2x$.",
+      "options": [
+        {
+          "text": "$2x^2 + 3x$",
+          "correct": true
+        },
+        {
+          "text": "$4x^2 + 3x$",
+          "correct": false
+        },
+        {
+          "text": "$2x^2 + 7x$",
+          "correct": false
+        },
+        {
+          "text": "$2x^4 + 3x^2$",
+          "correct": false
+        }
+      ],
+      "explanation": "Group like terms: $(3x^2 - x^2) + (5x - 2x) = 2x^2 + 3x$."
+    },
+    {
+      "question": "Expand $5(2p + 3q)$.",
+      "options": [
+        {
+          "text": "10p + 3q",
+          "correct": false
+        },
+        {
+          "text": "10p + 15q",
+          "correct": true
+        },
+        {
+          "text": "7p + 8q",
+          "correct": false
+        },
+        {
+          "text": "10p + 8q",
+          "correct": false
+        }
+      ],
+      "explanation": "Multiply the term outside the bracket by each term inside: $5 \times 2p = 10p$ and $5 \times 3q = 15q$. The result is $10p + 15q$."
+    },
+    {
+      "question": "Expand and simplify $(y - 4)(y + 1)$.",
+      "options": [
+        {
+          "text": "$y^2 - 3y - 4$",
+          "correct": true
+        },
+        {
+          "text": "$y^2 - 4y - 4$",
+          "correct": false
+        },
+        {
+          "text": "$y^2 - 5y - 4$",
+          "correct": false
+        },
+        {
+          "text": "$y^2 + 3y - 4$",
+          "correct": false
+        }
+      ],
+      "explanation": "Use the FOIL method: $y \\cdot y + y \\cdot 1 - 4 \\cdot y - 4 \\cdot 1 = y^2 + y - 4y - 4 = y^2 - 3y - 4$."
+    },
+    {
+      "question": "Factor the expression $6x^2 + 9x$.",
+      "options": [
+        {
+          "text": "$3x(2x + 3)$",
+          "correct": true
+        },
+        {
+          "text": "$3(2x^2 + 3x)$",
+          "correct": false
+        },
+        {
+          "text": "$3x(2x + 9)$",
+          "correct": false
+        },
+        {
+          "text": "$6x(x + 1.5)$",
+          "correct": false
+        }
+      ],
+      "explanation": "The greatest common factor of $6x^2$ and $9x$ is $3x$. Factoring out $3x$ gives $3x(2x + 3)$."
+    },
+    {
+      "question": "A rectangle has a length of $(3x + 2)$ and a width of $(x - 1)$. What is its area?",
+      "options": [
+        {
+          "text": "$3x^2 - x - 2$",
+          "correct": true
+        },
+        {
+          "text": "$3x^2 + x - 2$",
+          "correct": false
+        },
+        {
+          "text": "$3x^2 + 5x - 2$",
+          "correct": false
+        },
+        {
+          "text": "$4x + 1$",
+          "correct": false
+        }
+      ],
+      "explanation": "Area = length x width = $(3x + 2)(x - 1)$. Expanding gives $3x^2 - 3x + 2x - 2 = 3x^2 - x - 2$."
+    },
+    {
+      "question": "What is the result of $(x - 5)^2$?",
+      "options": [
+        {
+          "text": "$x^2 - 25$",
+          "correct": false
+        },
+        {
+          "text": "$x^2 + 25$",
+          "correct": false
+        },
+        {
+          "text": "$x^2 - 10x + 25$",
+          "correct": true
+        },
+        {
+          "text": "$x^2 - 5x + 25$",
+          "correct": false
+        }
+      ],
+      "explanation": "Expanding $(x - 5)(x - 5)$ gives $x^2 - 5x - 5x + 25 = x^2 - 10x + 25$."
+    },
+    {
+      "question": "Simplify the expression $\\frac{12a^3b^2}{4ab}$.",
+      "options": [
+        {
+          "text": "$3a^2b$",
+          "correct": true
+        },
+        {
+          "text": "$3a^3b$",
+          "correct": false
+        },
+        {
+          "text": "$8a^2b$",
+          "correct": false
+        },
+        {
+          "text": "$3a^2b^2$",
+          "correct": false
+        }
+      ],
+      "explanation": "Divide the coefficients: $12 \\div 4 = 3$. Use the laws of indices for the variables: $a^{3-1} = a^2$ and $b^{2-1} = b$. The result is $3a^2b$."
+    },
+    {
+      "question": "What is the constant term in the expression $2(y + 3) - 5$?",
+      "options": [
+        {
+          "text": "1",
+          "correct": true
+        },
+        {
+          "text": "-2",
+          "correct": false
+        },
+        {
+          "text": "3",
+          "correct": false
+        },
+        {
+          "text": "6",
+          "correct": false
+        }
+      ],
+      "explanation": "Expand the expression: $2y + 6 - 5 = 2y + 1$. The constant term is the term without a variable, which is 1."
+    },
+    {
+      "question": "Factor the expression $x^2 - 16$.",
+      "options": [
+        {
+          "text": "$(x - 4)(x + 4)$",
+          "correct": true
+        },
+        {
+          "text": "$(x - 8)(x + 8)$",
+          "correct": false
+        },
+        {
+          "text": "$(x - 4)^2$",
+          "correct": false
+        },
+        {
+          "text": "$(x + 4)^2$",
+          "correct": false
+        }
+      ],
+      "explanation": "This is a difference of two squares, which factors into $(x - 4)(x + 4)$."
+    },
+    {
+      "question": "If $x = 2$, what is the value of $x^3 - 4x + 1$?",
+      "options": [
+        {
+          "text": "1",
+          "correct": true
+        },
+        {
+          "text": "8",
+          "correct": false
+        },
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "6",
+          "correct": false
+        }
+      ],
+      "explanation": "Substitute x = 2 into the expression: $(2)^3 - 4(2) + 1 = 8 - 8 + 1 = 1$."
+    },
+    {
+      "question": "Expand and simplify $(2x - 3)(x + 4)$.",
+      "options": [
+        {
+          "text": "$2x^2 + 5x - 12$",
+          "correct": true
+        },
+        {
+          "text": "$2x^2 + 11x - 12$",
+          "correct": false
+        },
+        {
+          "text": "$2x^2 - 5x - 12$",
+          "correct": false
+        },
+        {
+          "text": "$2x^2 - 11x - 12$",
+          "correct": false
+        }
+      ],
+      "explanation": "Using the FOIL method: $(2x)(x) + (2x)(4) + (-3)(x) + (-3)(4) = 2x^2 + 8x - 3x - 12 = 2x^2 + 5x - 12$."
+    },
+    {
+      "question": "Simplify the expression $7m + 4n - 3m - 2n$.",
+      "options": [
+        {
+          "text": "4m + 2n",
+          "correct": true
+        },
+        {
+          "text": "10m + 6n",
+          "correct": false
+        },
+        {
+          "text": "4m - 2n",
+          "correct": false
+        },
+        {
+          "text": "4m + 6n",
+          "correct": false
+        }
+      ],
+      "explanation": "Group like terms: $(7m - 3m) + (4n - 2n) = 4m + 2n$."
+    },
+    {
+      "question": "Expand and simplify $x(x + 5) - 2(x + 5)$.",
+      "options": [
+        {
+          "text": "$x^2 + 3x - 10$",
+          "correct": true
+        },
+        {
+          "text": "$x^2 + 7x - 10$",
+          "correct": false
+        },
+        {
+          "text": "$x^2 + 3x + 10$",
+          "correct": false
+        },
+        {
+          "text": "$x^2 - 10$",
+          "correct": false
+        }
+      ],
+      "explanation": "Expand the first part: $x(x + 5) = x^2 + 5x$. Expand the second part: $-2(x + 5) = -2x - 10$. Combine: $x^2 + 5x - 2x - 10 = x^2 + 3x - 10$."
+    },
+    {
+      "question": "Factor the expression $5a^2b + 10ab^2$.",
+      "options": [
+        {
+          "text": "$5ab(a + 2b)$",
+          "correct": true
+        },
+        {
+          "text": "$5a(ab + 2b^2)$",
+          "correct": false
+        },
+        {
+          "text": "$5b(a^2 + 2ab)$",
+          "correct": false
+        },
+        {
+          "text": "$5ab(a + b)$",
+          "correct": false
+        }
+      ],
+      "explanation": "The greatest common factor is $5ab$. Factoring it out gives $5ab(a + 2b)$."
+    },
+    {
+      "question": "What is the result of $(3x + 1)^2$?",
+      "options": [
+        {
+          "text": "$9x^2 + 1$",
+          "correct": false
+        },
+        {
+          "text": "$9x^2 + 6x + 1$",
+          "correct": true
+        },
+        {
+          "text": "$6x^2 + 6x + 1$",
+          "correct": false
+        },
+        {
+          "text": "$9x^2 + 3x + 1$",
+          "correct": false
+        }
+      ],
+      "explanation": "Expanding $(3x + 1)(3x + 1)$ gives $9x^2 + 3x + 3x + 1 = 9x^2 + 6x + 1$."
+    },
+    {
+      "question": "Simplify the expression $\\frac{10x^4y^3}{2x^2y}$.",
+      "options": [
+        {
+          "text": "$5x^2y^2$",
+          "correct": true
+        },
+        {
+          "text": "$5x^6y^4$",
+          "correct": false
+        },
+        {
+          "text": "$8x^2y^2$",
+          "correct": false
+        },
+        {
+          "text": "$5x^2y$",
+          "correct": false
+        }
+      ],
+      "explanation": "Divide the coefficients: $10 \\div 2 = 5$. Use the laws of indices for the variables: $x^{4-2} = x^2$ and $y^{3-1} = y^2$. The result is $5x^2y^2$."
+    },
+    {
+      "question": "What is the perimeter of a rectangle with length $(2w + 5)$ and width $(w - 2)$?",
+      "options": [
+        {
+          "text": "$3w + 3$",
+          "correct": false
+        },
+        {
+          "text": "$6w + 6$",
+          "correct": true
+        },
+        {
+          "text": "$2w + 3$",
+          "correct": false
+        },
+        {
+          "text": "$6w + 3$",
+          "correct": false
+        }
+      ],
+      "explanation": "Perimeter = $2(\text{length} + \text{width}) = 2((2w + 5) + (w - 2)) = 2(3w + 3) = 6w + 6$."
+    },
+    {
+      "question": "If $x = -2$, what is the value of $x^2 + 3x + 5$?",
+      "options": [
+        {
+          "text": "3",
+          "correct": true
+        },
+        {
+          "text": "-5",
+          "correct": false
+        },
+        {
+          "text": "15",
+          "correct": false
+        },
+        {
+          "text": "-1",
+          "correct": false
+        }
+      ],
+      "explanation": "Substitute x = -2: $(-2)^2 + 3(-2) + 5 = 4 - 6 + 5 = -2 + 5 = 3$."
+    },
+    {
+      "question": "Expand and simplify $(a + b)(a - b)$.",
+      "options": [
+        {
+          "text": "$a^2 - b^2$",
+          "correct": true
+        },
+        {
+          "text": "$a^2 + b^2$",
+          "correct": false
+        },
+        {
+          "text": "$a^2 - 2ab + b^2$",
+          "correct": false
+        },
+        {
+          "text": "$a^2 + 2ab + b^2$",
+          "correct": false
+        }
+      ],
+      "explanation": "This is a difference of two squares. Using the FOIL method: $a^2 - ab + ab - b^2 = a^2 - b^2$."
+    },
+    {
+      "question": "Simplify the expression $2(x + 5) - 3(x + 2)$.",
+      "options": [
+        {
+          "text": "-x + 4",
+          "correct": true
+        },
+        {
+          "text": "-x + 16",
+          "correct": false
+        },
+        {
+          "text": "5x + 16",
+          "correct": false
+        },
+        {
+          "text": "5x + 4",
+          "correct": false
+        }
+      ],
+      "explanation": "Expand the first part: $2(x + 5) = 2x + 10$. Expand the second part: $-3(x + 2) = -3x - 6$. Combine: $2x + 10 - 3x - 6 = (2x - 3x) + (10 - 6) = -x + 4$."
+    },
+    {
+      "question": "Factor the expression $x^2 + 7x + 10$.",
+      "options": [
+        {
+          "text": "$(x + 5)(x + 2)$",
+          "correct": true
+        },
+        {
+          "text": "$(x + 10)(x + 1)$",
+          "correct": false
+        },
+        {
+          "text": "$(x - 5)(x - 2)$",
+          "correct": false
+        },
+        {
+          "text": "$(x + 5)(x - 2)$",
+          "correct": false
+        }
+      ],
+      "explanation": "We need two numbers that multiply to 10 and add up to 7. These numbers are 5 and 2."
+    },
+    {
+      "question": "What is the result of $(p + 3q)(p - 3q)$?",
+      "options": [
+        {
+          "text": "$p^2 - 9q^2$",
+          "correct": true
+        },
+        {
+          "text": "$p^2 + 9q^2$",
+          "correct": false
+        },
+        {
+          "text": "$p^2 - 6pq - 9q^2$",
+          "correct": false
+        },
+        {
+          "text": "$p^2 + 6pq - 9q^2$",
+          "correct": false
+        }
+      ],
+      "explanation": "This is a difference of two squares. Expanding gives $p^2 - 3pq + 3pq - 9q^2 = p^2 - 9q^2$."
+    },
+    {
+      "question": "Simplify the expression $3ab + 4a - 2ab + 5a$.",
+      "options": [
+        {
+          "text": "$ab + 9a$",
+          "correct": true
+        },
+        {
+          "text": "$5ab + 9a$",
+          "correct": false
+        },
+        {
+          "text": "$ab + a$",
+          "correct": false
+        },
+        {
+          "text": "$10ab$",
+          "correct": false
+        }
+      ],
+      "explanation": "Group like terms: $(3ab - 2ab) + (4a + 5a) = ab + 9a$."
+    },
+    {
+      "question": "If $x = 4$ and $y = -1$, what is the value of $2x - 3y$?",
+      "options": [
+        {
+          "text": "11",
+          "correct": true
+        },
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "-1",
+          "correct": false
+        },
+        {
+          "text": "9",
+          "correct": false
+        }
+      ],
+      "explanation": "Substitute the values: $2(4) - 3(-1) = 8 - (-3) = 8 + 3 = 11$."
+    },
+    {
+      "question": "Expand and simplify $5(x - 2) - 4(x - 1)$.",
+      "options": [
+        {
+          "text": "x - 6",
+          "correct": true
+        },
+        {
+          "text": "x - 14",
+          "correct": false
+        },
+        {
+          "text": "9x - 14",
+          "correct": false
+        },
+        {
+          "text": "9x - 6",
+          "correct": false
+        }
+      ],
+      "explanation": "Expand the first part: $5(x - 2) = 5x - 10$. Expand the second part: $-4(x - 1) = -4x + 4$. Combine: $5x - 10 - 4x + 4 = x - 6$."
+    },
+    {
+      "question": "Simplify the expression $x^2 - y^2 + 2x^2 + 3y^2$.",
+      "options": [
+        {
+          "text": "$3x^2 + 2y^2$",
+          "correct": true
+        },
+        {
+          "text": "$3x^2 + 4y^2$",
+          "correct": false
+        },
+        {
+          "text": "$2x^2 + 2y^2$",
+          "correct": false
+        },
+        {
+          "text": "$3x^2 - 2y^2$",
+          "correct": false
+        }
+      ],
+      "explanation": "Group like terms: $(x^2 + 2x^2) + (-y^2 + 3y^2) = 3x^2 + 2y^2$."
+    },
+    {
+      "question": "Factor the expression $2x^2 - 8$.",
+      "options": [
+        {
+          "text": "$2(x - 2)(x + 2)$",
+          "correct": true
+        },
+        {
+          "text": "$2(x^2 - 4)$",
+          "correct": false
+        },
+        {
+          "text": "$2(x - 4)(x + 4)$",
+          "correct": false
+        },
+        {
+          "text": "$(x - 2)(2x + 4)$",
+          "correct": false
+        }
+      ],
+      "explanation": "First, factor out the common factor of 2 to get $2(x^2 - 4)$. Then, factor the difference of two squares to get $2(x - 2)(x + 2)$."
+    },
+    {
+      "question": "A person has 'x' dollars. They spend 'y' dollars on groceries and 'z' dollars on gas. How much money do they have left?",
+      "options": [
+        {
+          "text": "$x - y - z$",
+          "correct": true
+        },
+        {
+          "text": "$x + y + z$",
+          "correct": false
+        },
+        {
+          "text": "$x - (y + z)$",
+          "correct": false
+        },
+        {
+          "text": "$x + y - z$",
+          "correct": false
+        }
+      ],
+      "explanation": "To find the remaining amount, you subtract the total spending from the initial amount. The total spending is the sum of y and z, which is y + z. The expression is $x - (y + z)$, which is the same as $x - y - z$."
+    },
+    {
+      "question": "What is the product of $(x + 4)$ and $(x - 4)$?",
+      "options": [
+        {
+          "text": "$x^2 - 8x - 16$",
+          "correct": false
+        },
+        {
+          "text": "$x^2 + 16$",
+          "correct": false
+        },
+        {
+          "text": "$x^2 - 16$",
+          "correct": true
+        },
+        {
+          "text": "$x^2 + 8x + 16$",
+          "correct": false
+        }
+      ],
+      "explanation": "This is a difference of two squares, where the middle terms cancel out. $(x + 4)(x - 4) = x^2 - 4x + 4x - 16 = x^2 - 16$."
+    },
+    {
+      "question": "If $a = -2$ and $b = 3$, what is the value of $a^2b$?",
+      "options": [
+        {
+          "text": "-12",
+          "correct": false
+        },
+        {
+          "text": "12",
+          "correct": true
+        },
+        {
+          "text": "-6",
+          "correct": false
+        },
+        {
+          "text": "36",
+          "correct": false
+        }
+      ],
+      "explanation": "Substitute the values: $(-2)^2 \times 3 = 4 \times 3 = 12$."
+    },
+    {
+      "question": "Expand and simplify $(2a - 5)(2a - 5)$.",
+      "options": [
+        {
+          "text": "$4a^2 - 25$",
+          "correct": false
+        },
+        {
+          "text": "$4a^2 - 10a + 25$",
+          "correct": false
+        },
+        {
+          "text": "$4a^2 + 25$",
+          "correct": false
+        },
+        {
+          "text": "$4a^2 - 20a + 25$",
+          "correct": true
+        }
+      ],
+      "explanation": "Expand the expression as $(2a - 5)(2a - 5) = 4a^2 - 10a - 10a + 25 = 4a^2 - 20a + 25$."
+    },
+    {
+      "question": "What is the value of the expression $3(y + 2)$ if $y = 5$?",
+      "options": [
+        {
+          "text": "17",
+          "correct": false
+        },
+        {
+          "text": "21",
+          "correct": true
+        },
+        {
+          "text": "15",
+          "correct": false
+        },
+        {
+          "text": "36",
+          "correct": false
+        }
+      ],
+      "explanation": "Substitute y = 5: $3(5 + 2) = 3(7) = 21$."
+    },
+    {
+      "question": "Simplify the expression $3m^2 + 4mn - 2m^2 - mn$.",
+      "options": [
+        {
+          "text": "$m^2 + 3mn$",
+          "correct": true
+        },
+        {
+          "text": "$5m^2 + 5mn$",
+          "correct": false
+        },
+        {
+          "text": "$m^2 + 5mn$",
+          "correct": false
+        },
+        {
+          "text": "$5m^2 + 3mn$",
+          "correct": false
+        }
+      ],
+      "explanation": "Group like terms: $(3m^2 - 2m^2) + (4mn - mn) = m^2 + 3mn$."
+    },
+    {
+      "question": "Factor the expression $12xy - 18y^2$.",
+      "options": [
+        {
+          "text": "$6y(2x - 3y)$",
+          "correct": true
+        },
+        {
+          "text": "$6(2xy - 3y^2)$",
+          "correct": false
+        },
+        {
+          "text": "$3y(4x - 6y)$",
+          "correct": false
+        },
+        {
+          "text": "$6xy(2 - 3y)$",
+          "correct": false
+        }
+      ],
+      "explanation": "The greatest common factor of $12xy$ and $18y^2$ is $6y$. Factoring it out gives $6y(2x - 3y)$."
+    },
+    {
+      "question": "Expand and simplify $(x + 1)(x - 2)(x + 3)$.",
+      "options": [
+        {
+          "text": "$x^3 + 2x^2 - 5x - 6$",
+          "correct": true
+        },
+        {
+          "text": "$x^3 - 2x^2 + 5x - 6$",
+          "correct": false
+        },
+        {
+          "text": "$x^3 - 5x - 6$",
+          "correct": false
+        },
+        {
+          "text": "$x^3 + 2x^2 + 5x - 6$",
+          "correct": false
+        }
+      ],
+      "explanation": "First, expand the first two binomials: $(x + 1)(x - 2) = x^2 - 2x + x - 2 = x^2 - x - 2$. Then, multiply the result by the third binomial: $(x^2 - x - 2)(x + 3) = x^3 + 3x^2 - x^2 - 3x - 2x - 6 = x^3 + 2x^2 - 5x - 6$."
+    }
+  ]
+}

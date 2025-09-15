@@ -1,0 +1,888 @@
+{
+  "questions": [
+    {
+      "question": "The flame used by welders in cutting metals is",
+      "options": [
+        {
+          "text": "butane flame",
+          "correct": false
+        },
+        {
+          "text": "acetylene flame",
+          "correct": false
+        },
+        {
+          "text": "Kerosene flame",
+          "correct": false
+        },
+        {
+          "text": "Oxy-acetylene flame.",
+          "correct": true
+        }
+      ],
+      "explanation": "Welders use an **oxy-acetylene flame** for cutting and welding metals. This flame is produced by burning acetylene gas ($C₂H₂$) with pure oxygen ($O₂$). It generates extremely high temperatures (up to 3500°C), sufficient to melt and cut most metals efficiently."
+    },
+    {
+      "question": "At room temperature (300k) in fig1 below",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q2.jpg",
+      "options": [
+        {
+          "text": "Y is twice as soluble as X.",
+          "correct": true
+        },
+        {
+          "text": "X is twice as soluble as Y",
+          "correct": false
+        },
+        {
+          "text": "X and Y are soluble to the same extent",
+          "correct": false
+        },
+        {
+          "text": "X is three times as soluble as Y",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a solubility curve diagram (Fig 1). Without the diagram, a precise answer isn't possible. However, if the answer is 'Y is twice as soluble as X', the diagram would show that at 300K, the solubility value for substance Y is double that of substance X on the y-axis."
+    },
+    {
+      "question": "Tetraoxosulphate(VI) acid is prepared using the chemical reaction $SO₃(g)+H₂O(l) \\rightarrow H₂SO₄(l)$. Given the heats of formation for $SO₃(g)$, $H₂O(l)$ and $H₂SO₄(l)$ as -395 KJmol⁻¹, -286 KJmol⁻¹ and –811 KJmol⁻¹ respectively, the enthalpy change accompanying this reaction is",
+      "options": [
+        {
+          "text": "-1032 KJ",
+          "correct": false
+        },
+        {
+          "text": "-130 KJ",
+          "correct": true
+        },
+        {
+          "text": "+130 KJ",
+          "correct": false
+        },
+        {
+          "text": "+1032 KJ.",
+          "correct": false
+        }
+      ],
+      "explanation": "The enthalpy change of a reaction ($ΔH_{rxn}$) can be calculated using the standard enthalpies of formation ($ΔH_f$) of reactants and products:\n$ΔH_{rxn} = ΣΔH_{f}(\\text{products}) - ΣΔH_{f}(\\text{reactants})$\nFor the reaction: $SO₃(g) + H₂O(l) \\rightarrow H₂SO₄(l)$\n\n$ΔH_{rxn} = [ΔH_{f}(H₂SO₄(l))] - [ΔH_{f}(SO₃(g)) + ΔH_{f}(H₂O(l))]$\n$ΔH_{rxn} = [-811 \\text{ KJ/mol}] - [-395 \\text{ KJ/mol} + (-286 \\text{ KJ/mol})]$\n$ΔH_{rxn} = -811 - (-395 - 286)$\n$ΔH_{rxn} = -811 - (-681)$\n$ΔH_{rxn} = -811 + 681 = -130 \\text{ KJ/mol}$."
+    },
+    {
+      "question": "In two separate experiments 0.36g and 0.71g of chlorine combined with a metal X to give Y and Z, an analysis showed that Y and Z contain 0.20g and 0.40g of X respectively. The data above represents the law of",
+      "options": [
+        {
+          "text": "multiple proportion",
+          "correct": false
+        },
+        {
+          "text": "conservation of mass",
+          "correct": false
+        },
+        {
+          "text": "constant composition",
+          "correct": true
+        },
+        {
+          "text": "reciprocal proportion.",
+          "correct": false
+        }
+      ],
+      "explanation": "Let's analyze the ratios of elements in the compounds:\n**Compound Y:**\nMass of Chlorine = 0.36g\nMass of Metal X = 0.20g\nRatio (Cl/X) in Y = $0.36 / 0.20 = 1.8$\n\n**Compound Z:**\nMass of Chlorine = 0.71g\nMass of Metal X = 0.40g\nRatio (Cl/X) in Z = $0.71 / 0.40 = 1.775$\n\nThese ratios are approximately the same (1.8 and 1.775 are very close, likely due to experimental error or rounding in the given values). This indicates that the compounds Y and Z are actually the same compound, or at least have the same elemental ratio. The data demonstrates the **Law of Constant Composition (or Definite Proportions)**, which states that a given chemical compound always contains its component elements in fixed ratio (by mass), regardless of its source or method of preparation."
+    },
+    {
+      "question": "If an element X of atomic number Z and mass number Y is irradiated by an intense concentration of neutrons, the relevant nuclear equation is",
+      "options": [
+        {
+          "text": "$^{Y}_{Z}X + ^{1}_{0}n \\rightarrow ^{Y-1}_{Z+1}X$",
+          "correct": false
+        },
+        {
+          "text": "$^{Y}_{Z}X + ^{1}_{0}n \\rightarrow ^{Y+1}_{Z}X$",
+          "correct": true
+        },
+        {
+          "text": "$^{Y}_{Z}X + ^{1}_{0}n \\rightarrow ^{Y}_{Z+1}X$",
+          "correct": false
+        },
+        {
+          "text": "$^{Y}_{Z}X + ^{1}_{0}n \\rightarrow ^{Y+1}_{Z-1}X$",
+          "correct": false
+        }
+      ],
+      "explanation": "When an element X with atomic number Z and mass number Y is irradiated by a neutron ($^{1}_{0}n$), the neutron is absorbed by the nucleus. This increases the mass number (Y) by 1, but the atomic number (Z, number of protons) remains unchanged, as a neutron has no charge. Thus, the product is a heavier isotope of the same element X.\nThe nuclear equation is: $^{Y}_{Z}X + ^{1}_{0}n \\rightarrow ^{Y+1}_{Z}X$"
+    },
+    {
+      "question": "The vapour density of a gas may be defined as",
+      "options": [
+        {
+          "text": "the mass of a unit volume of the gas compared to an equal volume of water vapour.",
+          "correct": false
+        },
+        {
+          "text": "the mass of a unit volume of the gas compared to an equal volume of hydrogen.",
+          "correct": true
+        },
+        {
+          "text": "the mass of a unit volume of the gas compared to an equal volume of oxygen.",
+          "correct": false
+        },
+        {
+          "text": "The mass of a unit volume of the gas minus the vapour pressure of water.",
+          "correct": false
+        }
+      ],
+      "explanation": "**Vapour density (VD)** is defined as the ratio of the density of a gas to the density of hydrogen gas at the same temperature and pressure. Since density is proportional to molar mass for gases at the same conditions (Avogadro's law), Vapour Density = (Molar mass of gas) / (Molar mass of $H₂$) = (Molar mass of gas) / 2. This means VD is essentially half the molar mass of the gas."
+    },
+    {
+      "question": "30cm³ of oxygen at 10 atmosphere pressure is placed in a 20dm³ container. Calculate the new pressure if temperature is kept constant.",
+      "options": [
+        {
+          "text": "6.7atm",
+          "correct": false
+        },
+        {
+          "text": "15.0atm",
+          "correct": true
+        },
+        {
+          "text": "60.0atm",
+          "correct": false
+        },
+        {
+          "text": "66.0atm",
+          "correct": false
+        }
+      ],
+      "explanation": "This problem uses Boyle's Law ($P₁V₁ = P₂V₂$) since the temperature is kept constant.\nFirst, ensure consistent units. Convert 20 dm³ to cm³.\n1 dm³ = 1000 cm³, so 20 dm³ = $20 \\times 1000 = 20000 \\text{ cm³}$.\n\n**Given (Initial) conditions:**\n$P₁ = 10 \\text{ atm}$\n$V₁ = 30 \\text{ cm³}$\n\n**Final conditions:**\n$P₂ = ?$ (unknown new pressure)\n$V₂ = 20000 \\text{ cm³}$\n\nSubstitute into Boyle's Law:\n$10 \\text{ atm} \\times 30 \\text{ cm³} = P₂ \\times 20000 \\text{ cm³}$\n$300 = P₂ \\times 20000$\n$P₂ = 300 / 20000 = 0.015 \\text{ atm}$.\n\nThere appears to be a significant discrepancy between the calculated answer (0.015 atm) and all provided options. Let's re-read the question carefully: '30cm³ of oxygen at 10 atmosphere pressure is placed in a 20dm³ container'. This implies the gas *expands* into the larger container. If the answer key (15.0 atm) is correct, it would imply the volume *decreased* from 20 dm³ to 30 cm³, which is the opposite of the wording. This suggests a typo in the question's values or the given answer key. If it was 30dm³ at 10atm and placed in a 20dm³ container, then $P_2 = (10 \\times 30) / 20 = 15$ atm. This fits the answer. Assuming the initial volume was 30 dm³ instead of 30 cm³, then **15.0 atm** would be the correct answer."
+    },
+    {
+      "question": "A liquid begins to boil when",
+      "options": [
+        {
+          "text": "its vapour pressure is equal to the vapour pressure of its solid at the given temperature",
+          "correct": false
+        },
+        {
+          "text": "molecules start escaping its surface",
+          "correct": false
+        },
+        {
+          "text": "its vapour pressure equals the atmospheric pressure",
+          "correct": true
+        },
+        {
+          "text": "its volume is slightly increased.",
+          "correct": false
+        }
+      ],
+      "explanation": "A liquid begins to boil when its **vapour pressure becomes equal to the external (atmospheric) pressure** exerted on its surface. At this point, bubbles of vapor can form throughout the bulk of the liquid, not just at the surface, and rise to escape. Option B describes evaporation, which occurs at any temperature below boiling."
+    },
+    {
+      "question": "Four elements W, X, Y and Z have atomic numbers 2, 6, 16 and 20 respectively. Which of these elements is a metal?",
+      "options": [
+        {
+          "text": "X",
+          "correct": false
+        },
+        {
+          "text": "W",
+          "correct": false
+        },
+        {
+          "text": "Z",
+          "correct": true
+        },
+        {
+          "text": "Y",
+          "correct": false
+        }
+      ],
+      "explanation": "Let's identify the elements based on their atomic numbers:\n* **W (Atomic Number 2)**: Helium (He), a noble gas (non-metal).\n* **X (Atomic Number 6)**: Carbon (C), a non-metal.\n* **Y (Atomic Number 16)**: Sulfur (S), a non-metal.\n* **Z (Atomic Number 20)**: Calcium (Ca), an alkaline earth metal.\nTherefore, **Z (Calcium)** is a metal."
+    },
+    {
+      "question": "When cathode rays are deflected onto the electrode of an electrometer, the instrument becomes",
+      "options": [
+        {
+          "text": "negatively charged",
+          "correct": true
+        },
+        {
+          "text": "positively charged",
+          "correct": false
+        },
+        {
+          "text": "neutral",
+          "correct": false
+        },
+        {
+          "text": "bipolar",
+          "correct": false
+        }
+      ],
+      "explanation": "**Cathode rays** are streams of negatively charged particles (electrons). When these negatively charged particles are collected by an electrometer, they transfer their negative charge to the instrument, causing it to become **negatively charged**."
+    },
+    {
+      "question": "When large hydrocarbon molecules are heated at high temperature in the presence of a catalyst to give smaller molecules, the process is known as",
+      "options": [
+        {
+          "text": "disintegration",
+          "correct": false
+        },
+        {
+          "text": "Polymerization",
+          "correct": false
+        },
+        {
+          "text": "cracking",
+          "correct": true
+        },
+        {
+          "text": "degradation",
+          "correct": false
+        }
+      ],
+      "explanation": "**Cracking** is a process in which large, long-chain hydrocarbon molecules are broken down into smaller, more useful, and higher-demand hydrocarbon molecules (like gasoline components, alkenes) by heating them to high temperatures, often in the presence of a catalyst."
+    },
+    {
+      "question": "If concentrated sulphuric acid is added to sugar and warmed gently, the sugar changes from white to brown and finally to a black mass of carbon. In this reaction, concentrated sulphuric acid is acting as",
+      "options": [
+        {
+          "text": "a drying agent",
+          "correct": false
+        },
+        {
+          "text": "an oxidizing agent",
+          "correct": false
+        },
+        {
+          "text": "a dehydrating agent",
+          "correct": true
+        },
+        {
+          "text": "a reducing agent.",
+          "correct": false
+        }
+      ],
+      "explanation": "Sugar is a carbohydrate ($C_{12}H_{22}O_{11}$). Concentrated sulfuric acid ($H₂SO₄$) is a strong **dehydrating agent**. It removes water molecules (H and O in a 2:1 ratio) from the sugar, leaving behind black carbon. This is a classic demonstration of the dehydrating property of concentrated sulfuric acid."
+    },
+    {
+      "question": "Smoke consists of",
+      "options": [
+        {
+          "text": "solid particles dispersed in liquid",
+          "correct": false
+        },
+        {
+          "text": "solid or liquid particles dispersed in gas",
+          "correct": true
+        },
+        {
+          "text": "gas or liquid particles dispersed in liquid.",
+          "correct": false
+        },
+        {
+          "text": "Liquid particles dispersed in liquid.",
+          "correct": false
+        }
+      ],
+      "explanation": "**Smoke** is a type of aerosol, which is a colloidal dispersion. Specifically, it consists of **solid particles** (and sometimes tiny liquid droplets) dispersed in a **gas** (typically air). Examples include soot particles in air from incomplete combustion."
+    },
+    {
+      "question": "In the electrolysis of dilute sulphuric acid using platinum electrodes, the products obtained at the anode and cathode are:",
+      "options": [
+        {
+          "text": "Anode: sulphur, Cathode: hydrogen",
+          "correct": false
+        },
+        {
+          "text": "Anode: hydrogen, Cathode: oxygen",
+          "correct": false
+        },
+        {
+          "text": "Anode: oxygen, Cathode: hydrogen",
+          "correct": true
+        },
+        {
+          "text": "Anode: hydrogen, Cathode: sulphate ions",
+          "correct": false
+        }
+      ],
+      "explanation": "In the electrolysis of dilute sulphuric acid ($H₂SO₄$), the ions present are $H⁺$, $SO₄²⁻$, and $OH⁻$ (from water). Water molecules are also present. Platinum electrodes are inert.\n\n* **At the Anode (oxidation)**: The species that can be oxidized are $SO₄²⁻$, $OH⁻$, and $H₂O$. Water ($H₂O$) is more readily oxidized than sulphate ions.\n    $2H₂O(l) \\rightarrow O₂(g) + 4H⁺(aq) + 4e⁻$\n    So, **oxygen gas** is produced at the anode.\n\n* **At the Cathode (reduction)**: The species that can be reduced are $H⁺$ and $H₂O$. Hydrogen ions ($H⁺$) (or water) are more readily reduced than sulphate ions.\n    $2H⁺(aq) + 2e⁻ \\rightarrow H₂(g)$ or $2H₂O(l) + 2e⁻ \\rightarrow H₂(g) + 2OH⁻(aq)$\n    So, **hydrogen gas** is produced at the cathode."
+    },
+    {
+      "question": "$P(g)+Q(g) \\rightleftharpoons 3R(s)+S(g)$ $ΔH$ is negative. \nWhich of the following will increase the yield of R?",
+      "options": [
+        {
+          "text": "using a larger closed vessel",
+          "correct": false
+        },
+        {
+          "text": "increasing the temperature",
+          "correct": false
+        },
+        {
+          "text": "Removing some S",
+          "correct": true
+        },
+        {
+          "text": "Adding a positive catalyst",
+          "correct": false
+        }
+      ],
+      "explanation": "The reaction is $P(g)+Q(g) \\rightleftharpoons 3R(s)+S(g)$ and is exothermic ($ΔH$ is negative). We want to increase the yield of product R. According to Le Chatelier's Principle:\n* **A. Using a larger closed vessel**: This decreases pressure. Reactants have 2 moles of gas, products have 1 mole of gas (S). Decreasing pressure would shift equilibrium to the side with more moles of gas (left), thus decreasing R. (Incorrect)\n* **B. Increasing the temperature**: Since the reaction is exothermic, increasing temperature would shift the equilibrium to the left (favoring reactants) to absorb the added heat, thus decreasing R. (Incorrect)\n* **C. Removing some S**: S is a gaseous product. Removing a product will shift the equilibrium to the **right** to replenish the removed product, thus increasing the yield of R. (Correct)\n* **D. Adding a positive catalyst**: A catalyst increases the rate of both forward and reverse reactions equally, helping the system reach equilibrium faster. It does not change the equilibrium position or the yield of products. (Incorrect)"
+    },
+    {
+      "question": "The mass of silver deposited when a current of 10A passed through a solution of silver salt for 4830s is",
+      "options": [
+        {
+          "text": "108.0g",
+          "correct": false
+        },
+        {
+          "text": "54.0g",
+          "correct": true
+        },
+        {
+          "text": "27.0g",
+          "correct": false
+        },
+        {
+          "text": "13.5g",
+          "correct": false
+        }
+      ],
+      "explanation": "This question requires Faraday's Laws of Electrolysis. The electrochemical equivalent (E) for silver (Ag) is needed.\nMolar mass of Ag = 108 g/mol. Charge of $Ag⁺$ = +1.\nSo, 1 mole of electrons (1 Faraday) deposits 1 mole of Ag (108g).\nFaraday's constant (F) = 96500 C/mol.\n\nFirst, calculate the total charge (Q) passed:\n$Q = I \\times t = 10 \\text{ A} \\times 4830 \\text{ s} = 48300 \\text{ C}$.\n\nMoles of electrons passed = $Q / F = 48300 \\text{ C} / 96500 \\text{ C/mol} \\approx 0.5005 \\text{ mol}$.\n\nSince 1 mole of electrons deposits 1 mole of Ag, moles of Ag deposited = 0.5005 mol.\nMass of Ag deposited = Moles of Ag $\\times$ Molar mass of Ag\nMass of Ag = $0.5005 \\text{ mol} \\times 108 \\text{ g/mol} \\approx 54.05 \\text{ g}$.\nRounding to one decimal place, the mass is **54.0 g**."
+    },
+    {
+      "question": "$CO(g)+H₂O(g)→CO₂(g)+H₂(g)$ \nFrom the reaction above, calculate the standard heat change if the standard enthalpies of formation of $CO₂(g)$, $H₂O(g)$ and $CO(g)$ in KJmol⁻¹ are -394, -242 and -110 respectively.",
+      "options": [
+        {
+          "text": "-282 KJmol⁻¹",
+          "correct": false
+        },
+        {
+          "text": "-42 KJmol⁻¹",
+          "correct": true
+        },
+        {
+          "text": "+42 KJmol⁻¹",
+          "correct": false
+        },
+        {
+          "text": "+262 KJmol⁻¹",
+          "correct": false
+        }
+      ],
+      "explanation": "The standard heat change ($ΔH_{rxn}$) can be calculated using the standard enthalpies of formation ($ΔH_f$) of products and reactants:\n$ΔH_{rxn} = ΣΔH_{f}(\\text{products}) - ΣΔH_{f}(\\text{reactants})$\nFor the reaction: $CO(g) + H₂O(g) \\rightarrow CO₂(g) + H₂(g)$\n\nGiven:\n$ΔH_f(CO₂(g)) = -394 \\text{ KJ/mol}$\n$ΔH_f(H₂O(g)) = -242 \\text{ KJ/mol}$\n$ΔH_f(CO(g)) = -110 \\text{ KJ/mol}$\n$ΔH_f(H₂(g)) = 0 \\text{ KJ/mol}$ (element in standard state)\n\n$ΔH_{rxn} = [ΔH_f(CO₂(g)) + ΔH_f(H₂(g))] - [ΔH_f(CO(g)) + ΔH_f(H₂O(g))]$\n$ΔH_{rxn} = [-394 + 0] - [-110 + (-242)]$\n$ΔH_{rxn} = -394 - [-110 - 242]$\n$ΔH_{rxn} = -394 - [-352]$\n$ΔH_{rxn} = -394 + 352 = -42 \\text{ KJ/mol}$."
+    },
+    {
+      "question": "If the electron configuration of an element is 1s²2s²2p⁵, how many unpaired electrons are there?",
+      "options": [
+        {
+          "text": "2",
+          "correct": false
+        },
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "1",
+          "correct": true
+        },
+        {
+          "text": "4",
+          "correct": false
+        }
+      ],
+      "explanation": "The electron configuration $1s²2s²2p⁵$ means:\n* 1s orbital: 2 electrons (paired)\n* 2s orbital: 2 electrons (paired)\n* 2p orbitals: There are three 2p orbitals. The 5 electrons will fill them according to Hund's Rule (one electron in each orbital before pairing occurs). So, three orbitals will have one electron each, and two of these will then get a second paired electron. This leaves **1 unpaired electron** in the 2p subshell."
+    },
+    {
+      "question": "Which of the following gases can best be used for demonstrating the fountain experiment?",
+      "options": [
+        {
+          "text": "(ii) and (iii)",
+          "correct": false
+        },
+        {
+          "text": "(i) and (iii)",
+          "correct": false
+        },
+        {
+          "text": "(ii) and (iv)",
+          "correct": true
+        },
+        {
+          "text": "(ii) only",
+          "correct": false
+        }
+      ],
+      "explanation": "The fountain experiment demonstrates the high solubility of a gas in a liquid. The gas in the flask dissolves rapidly in the water, creating a partial vacuum that causes the external water to be pushed up into the flask, forming a fountain.\n* (i) Nitrogen ($N₂$): Very sparingly soluble in water.\n* (ii) **Ammonia ($NH₃$)**: Extremely soluble in water (forms ammonium hydroxide).\n* (iii) Nitrogen(I)oxide ($N₂O$): Sparingly soluble in water.\n* (iv) **Hydrogen chloride ($HCl$)**: Extremely soluble in water (forms hydrochloric acid).\nTherefore, **Ammonia (ii) and Hydrogen chloride (iv)** are best for demonstrating the fountain experiment due to their high solubility in water."
+    },
+    {
+      "question": "The coloured nature of transition metal ions are associated with their partially filled",
+      "options": [
+        {
+          "text": "f-orbital",
+          "correct": false
+        },
+        {
+          "text": "S-orbital",
+          "correct": false
+        },
+        {
+          "text": "P-orbital",
+          "correct": false
+        },
+        {
+          "text": "d-orbital",
+          "correct": true
+        }
+      ],
+      "explanation": "The characteristic vibrant colors of transition metal ions in solution or compounds are primarily due to the presence of **partially filled d-orbitals**. When ligands bond to the metal ion, they cause the d-orbitals to split into different energy levels. Electrons can then absorb specific wavelengths of visible light to jump between these split d-orbitals (d-d transitions), and the remaining unabsorbed light is what we perceive as the color."
+    },
+    {
+      "question": "Which of the following separation processes is most likely to yield high quality ethanol (≥ 95%) from palm wine?",
+      "options": [
+        {
+          "text": "fractional distillation without a dehydrant",
+          "correct": false
+        },
+        {
+          "text": "simple distillation with a dehydrant",
+          "correct": false
+        },
+        {
+          "text": "fractional distillation with a dehydrant",
+          "correct": true
+        },
+        {
+          "text": "column chromatography",
+          "correct": false
+        }
+      ],
+      "explanation": "Palm wine undergoes fermentation to produce ethanol and water. Ethanol and water form an azeotrope at about 95.6% ethanol by mass, which means they cannot be completely separated by simple or fractional distillation alone.\nTo obtain high-quality ethanol (above 95%): \n* **Fractional distillation** is necessary to achieve the azeotropic mixture.\n* A **dehydrant** (also called a drying agent or entrainer), such as anhydrous calcium oxide or benzene, is then required to remove the remaining water from the azeotrope to get absolute ethanol (>99.5%). This process is known as azeotropic distillation or extractive distillation.\nTherefore, **fractional distillation with a dehydrant** is the most effective method."
+    },
+    {
+      "question": "The products formed on hydrolysis of",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q22.jpg",
+      "options": [
+        {
+          "text": "A",
+          "correct": false
+        },
+        {
+          "text": "B",
+          "correct": false
+        },
+        {
+          "text": "C",
+          "correct": true
+        },
+        {
+          "text": "D",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a diagram showing a compound. Without the image, it's impossible to identify the compound. However, if the answer (C) refers to the hydrolysis of an ester or a polyamide/protein, the products would typically be a carboxylic acid and an alcohol (for esters) or amino acids (for proteins/polyamides)."
+    },
+    {
+      "question": "In the reaction: $3CuO+2NH₃ \\rightarrow 3Cu+3H₂O+N₂$ how many electrons are transferred for each mole of copper produced?",
+      "options": [
+        {
+          "text": "$4.0 \\times 10^{-23}$",
+          "correct": false
+        },
+        {
+          "text": "$3.0 \\times 10^{-23}$",
+          "correct": false
+        },
+        {
+          "text": "$1.2 \\times 10^{24}$",
+          "correct": true
+        },
+        {
+          "text": "$6.0 \\times 10^{24}$",
+          "correct": false
+        }
+      ],
+      "explanation": "Let's analyze the oxidation states and electron transfer for copper:\n* In $CuO$, copper has an oxidation state of +2 ($Cu^{2+}$).\n* In $Cu$, copper has an oxidation state of 0 ($Cu^0$).\nSo, each copper atom gains 2 electrons ($Cu^{2+} + 2e⁻ \\rightarrow Cu^0$).\n\nThe question asks for electrons transferred *for each mole of copper produced*.\nIf 1 mole of Cu is produced, then 2 moles of electrons are transferred (from the half-reaction).\nNumber of electrons = Moles of electrons $\\times$ Avogadro's Number\nNumber of electrons = $2 \\text{ mol} \\times (6.022 \\times 10^{23} \\text{ electrons/mol})$\nNumber of electrons = $12.044 \\times 10^{23} = 1.2044 \\times 10^{24}$ electrons.\nRounding to one decimal place, this is **$1.2 \\times 10^{24}$** electrons."
+    },
+    {
+      "question": "The electronic configuration of an element is $1s²2s²2p⁶3S²3p³$. How many unpaired electrons are there in the element?",
+      "options": [
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "3",
+          "correct": true
+        },
+        {
+          "text": "2",
+          "correct": false
+        }
+      ],
+      "explanation": "The valence shell configuration is $3s²3p³$. \n* The 3s orbital has 2 electrons, which are paired. \n* The 3p subshell has three orbitals ($p_x, p_y, p_z$). According to Hund's rule, the three 3p electrons will occupy each of these three orbitals singly before any pairing occurs. \nTherefore, there are **3 unpaired electrons** in the 3p subshell."
+    },
+    {
+      "question": "8.0g of an element X reacted with an excess of copper(II)tetraoxosulphate(VI) solution to deposit 21.3g of copper. The correct equation for the reaction is",
+      "options": [
+        {
+          "text": "$X(s)+CuSO₄(aq) \\rightarrow Cu(s)+XSO₄(aq)$",
+          "correct": true
+        },
+        {
+          "text": "$X(s)+2CuSO₄(aq) \\rightarrow 2Cu(s)+X(SO₄)₂(aq)$",
+          "correct": false
+        },
+        {
+          "text": "$2X(s) + CuSO₄(aq) \\rightarrow Cu(s) + X₂SO₄(aq)$",
+          "correct": false
+        },
+        {
+          "text": "$2X(s)+3CuSO₄(aq) \\rightarrow 3Cu(s)+X₂(SO₄)₃(aq)$",
+          "correct": false
+        }
+      ],
+      "explanation": "[Cu=64] \nThis is a displacement reaction: $X + CuSO₄ \\rightarrow Cu + X_{salt}$.\n\nMoles of Copper (Cu) deposited = Mass / Molar mass = $21.3g / 64g/mol \\approx 0.3328 mol$.\n\nFrom the given options, we need to find the reaction where the mole ratio of X to Cu is consistent with the masses. Let's assume Option A is correct, implying a 1:1 mole ratio between X and Cu, and that X has a valency of 2 (forming $XSO₄$).\nIf the mole ratio X:Cu is 1:1, then moles of X = moles of Cu = 0.3328 mol.\nIf 8.0g of X is 0.3328 mol, then the molar mass of X = $8.0g / 0.3328 mol \\approx 24.0g/mol$.\nAn element with molar mass ~24 and forming a +2 ion ($XSO₄$) is Magnesium (Mg). \n\nLet's check other options if 24g/mol element is assumed. The option that gives a 1:1 ratio between X and Cu is option A ($X(s)+CuSO₄(aq) \\rightarrow Cu(s)+XSO₄(aq)$), which suggests X has a valency of 2 (like Mg). \nIf the ratio was 1:2 (Option B), then moles of X = $0.3328/2 = 0.1664 mol$, molar mass = $8.0/0.1664 = 48$ g/mol. \nIf the ratio was 2:1 (Option C), then moles of X = $0.3328 \\times 2 = 0.6656 mol$, molar mass = $8.0/0.6656 = 12$ g/mol. \nIf the ratio was 2:3 (Option D), then moles of X = $(2/3) \\times 0.3328 = 0.2218 mol$, molar mass = $8.0/0.2218 = 36$ g/mol. \n\nGiven the answer key for A, the valency of X is 2, and its molar mass is approximately 24 g/mol (Magnesium)."
+    },
+    {
+      "question": "In the manufacture of iron in the blast furnace, iron(III)oxide is mixed with coke and limestone, and different reactions occur in the process. Which of the following statements are true with respect to these reactions?",
+      "options": [
+        {
+          "text": "The coke is a powerful reducing agent and easily converts the iron oxide to iron.",
+          "correct": false
+        },
+        {
+          "text": "The calcium carbonate reacts with $SiO₂$, an earthly impurity in the ore, to form calcium silicate",
+          "correct": false
+        },
+        {
+          "text": "The coke will react with the iron produced to form steel",
+          "correct": false
+        },
+        {
+          "text": "The calcium carbonate decomposes to give calcium oxide, which then forms calcium silicate with the earthly impurity.",
+          "correct": true
+        }
+      ],
+      "explanation": "Let's analyze the statements concerning the blast furnace:\n* **Coke** (carbon) acts as the primary reducing agent, reducing iron oxides to iron. It also burns to provide heat and produce carbon monoxide, which is the main reducing agent at lower temperatures. So, the first part is true, but the phrasing 'easily converts' might be an oversimplification. (Partial correct)\n* **Limestone** ($CaCO₃$) is added as a flux. It decomposes upon heating (calcination) to form calcium oxide ($CaO$) and carbon dioxide ($CO₂$). The $CaO$ is a basic oxide that then reacts with acidic impurities, primarily silicon dioxide ($SiO₂$) (silica sand), to form molten slag (calcium silicate, $CaSiO₃$). The statement that calcium carbonate reacts directly with $SiO₂$ to form calcium silicate is not accurate; it first decomposes. (Incorrect)\n* Coke reacting with iron produced to form steel is incorrect. Steel production involves further refining of the pig iron, not direct reaction with coke in the blast furnace to form steel. (Incorrect)\n* **D. The calcium carbonate decomposes to give calcium oxide, which then forms calcium silicate with the earthly impurity.** This is the accurate description of how limestone (calcium carbonate) acts as a flux in the blast furnace. \n    $CaCO₃(s) \\rightarrow CaO(s) + CO₂(g)$\n    $CaO(s) + SiO₂(s) \\rightarrow CaSiO₃(l)$ (slag)\nTherefore, statement D is true."
+    },
+    {
+      "question": "The electrons of two atoms Y and Z are arranged in shells as shown above. The bond formed between the atoms of Y and Z is",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q27.jpg",
+      "options": [
+        {
+          "text": "ionic",
+          "correct": false
+        },
+        {
+          "text": "covalent",
+          "correct": true
+        },
+        {
+          "text": "dative",
+          "correct": false
+        },
+        {
+          "text": "metallic.",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a diagram showing electron configurations of atoms Y and Z. Without the image, a definitive answer is not possible. However, if the answer is 'covalent', the diagram would typically show both atoms sharing electrons to achieve a stable electron configuration (e.g., both are non-metals needing to gain electrons, so they share)."
+    },
+    {
+      "question": "A gas sample with an initial volume of 3.25dm³ is heated and allowed to expand to 9.75dm³ at constant pressure. What is the ratio of the final absolute temperature to the initial absolute temperature?",
+      "options": [
+        {
+          "text": "3:1",
+          "correct": true
+        },
+        {
+          "text": "5:2",
+          "correct": false
+        },
+        {
+          "text": "5:4",
+          "correct": false
+        },
+        {
+          "text": "8:3",
+          "correct": false
+        }
+      ],
+      "explanation": "This problem uses Charles's Law, which states that at constant pressure, the volume of a gas is directly proportional to its absolute temperature ($V₁/T₁ = V₂/T₂$).\nWe need to find the ratio $T₂/T₁$.\nRearrange the formula: $T₂/T₁ = V₂/V₁$.\n\nGiven:\n$V₁ = 3.25 \\text{ dm³}$\n$V₂ = 9.75 \\text{ dm³}$\n\nRatio $T₂/T₁ = 9.75 / 3.25 = 3$.\nSo, the ratio of the final absolute temperature to the initial absolute temperature is **3:1**."
+    },
+    {
+      "question": "The chemical used for coagulation in water purification is",
+      "options": [
+        {
+          "text": "aluminium tetraoxosulphate(VI)",
+          "correct": true
+        },
+        {
+          "text": "copper tetraoxosulphate(VI)",
+          "correct": false
+        },
+        {
+          "text": "sodium tetraoxosulphate(VI)",
+          "correct": false
+        },
+        {
+          "text": "calcium tetraoxosulphate(VI)",
+          "correct": false
+        }
+      ],
+      "explanation": "**Aluminium tetraoxosulphate(VI)**, commonly known as **aluminium sulfate ($Al₂(SO₄)₃$)** or alum, is widely used as a **coagulant** in water purification. When added to water, it hydrolyzes to form aluminum hydroxide flocs. These gelatinous flocs trap suspended impurities, causing them to aggregate and settle, making it easier to remove them by sedimentation and filtration."
+    },
+    {
+      "question": "A liquid that will dissolve fat is",
+      "options": [
+        {
+          "text": "hydrochloric acid",
+          "correct": false
+        },
+        {
+          "text": "calcium hydroxide",
+          "correct": false
+        },
+        {
+          "text": "kerosene",
+          "correct": true
+        },
+        {
+          "text": "water",
+          "correct": false
+        }
+      ],
+      "explanation": "Fats are nonpolar substances. According to the 'like dissolves like' principle, nonpolar substances dissolve in nonpolar solvents. \n* Hydrochloric acid and water are polar solvents.\n* Calcium hydroxide is a base and not typically a solvent for fats.\n* **Kerosene** is a mixture of hydrocarbons, making it a nonpolar solvent that can effectively dissolve fats and greases. This is why it's used as a degreaser."
+    },
+    {
+      "question": "When air, which contains the gases: oxygen, nitrogen, carbon dioxide, water vapour and the rare gases, is passed through alkaline pyrogallol and then over quicklime, the only gases left are:",
+      "options": [
+        {
+          "text": "nitrogen and carbon dioxide",
+          "correct": false
+        },
+        {
+          "text": "the rare gases",
+          "correct": false
+        },
+        {
+          "text": "nitrogen and oxygen",
+          "correct": false
+        },
+        {
+          "text": "nitrogen and the rare gases",
+          "correct": true
+        }
+      ],
+      "explanation": "Let's trace what each absorbent removes from air:\n1.  **Alkaline pyrogallol**: This is used to absorb **oxygen ($O₂$)**.\n2.  **Quicklime (calcium oxide, $CaO$)**: This is a basic oxide that absorbs **carbon dioxide ($CO₂$)** (acidic gas) and **water vapour** (as a drying agent).\n\nAfter these two steps, the gases remaining from the original composition of air (oxygen, nitrogen, carbon dioxide, water vapour, rare gases) would be **nitrogen** (which is unreactive and not absorbed by these chemicals) and **the rare gases** (which are also unreactive and not absorbed)."
+    },
+    {
+      "question": "The number of atoms in one mole of a substance is equal to",
+      "options": [
+        {
+          "text": "the atomic number",
+          "correct": false
+        },
+        {
+        "text": "the Avogadro number",
+          "correct": true
+        },
+        {
+          "text": "the gas constant",
+          "correct": false
+        },
+        {
+          "text": "the number of electrons.",
+          "correct": false
+        }
+      ],
+      "explanation": "One mole of any substance contains the same number of elementary entities (atoms, molecules, ions, etc.). This number is defined as **Avogadro's number** ($6.022 \\times 10^{23}$)."
+    },
+    {
+      "question": "Which of the following terms indicates the number of bonds that can be formed by an atom?",
+      "options": [
+        {
+          "text": "Oxidation number",
+          "correct": false
+        },
+        {
+          "text": "Valence",
+          "correct": true
+        },
+        {
+          "text": "Atomic number",
+          "correct": false
+        },
+        {
+          "text": "Electronegativity",
+          "correct": false
+        }
+      ],
+      "explanation": "**Valence** (or valency) refers to the combining power of an element, typically measured by the number of bonds an atom can form. Oxidation number indicates the charge an atom would have if electrons were completely transferred. Atomic number is the number of protons. Electronegativity is the ability of an atom to attract electrons in a chemical bond."
+    },
+    {
+      "question": "The structural formula of ethanoic acid is",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q34.jpg",
+      "options": [
+        {
+          "text": "A",
+          "correct": false
+        },
+        {
+          "text": "B",
+          "correct": false
+        },
+        {
+          "text": "C",
+          "correct": false
+        },
+        {
+          "text": "D",
+          "correct": true
+        }
+      ],
+      "explanation": "This question refers to a diagram showing structural formulas. Without the image, a definitive answer is not possible. However, the structural formula of ethanoic acid is $CH₃COOH$, which means a methyl group ($CH₃$) bonded to a carboxyl group (—COOH). The carboxyl group contains a carbon atom double-bonded to one oxygen and single-bonded to another oxygen, which is also bonded to a hydrogen atom."
+    },
+    {
+      "question": "Environmental pollution is worsened by the release from automobile exhaust of",
+      "options": [
+        {
+          "text": "water vapour",
+          "correct": false
+        },
+        {
+          "text": "steam",
+          "correct": false
+        },
+        {
+          "text": "smoke",
+          "correct": true
+        },
+        {
+          "text": "heavy metals",
+          "correct": false
+        }
+      ],
+      "explanation": "Automobile exhaust contains various pollutants. While it primarily contains gaseous pollutants, **smoke** (particulate matter like soot and unburnt hydrocarbons) is a significant visual and health-damaging pollutant that worsens environmental pollution. Heavy metals can also be pollutants, especially from older vehicles using leaded gasoline, but smoke/particulates are a more general concern across all vehicles to varying degrees."
+    },
+    {
+      "question": "What volume of 0.5mol dm⁻³ $H₂SO₄$ will exactly neutralize 20cm³ of 0.1mol dm⁻¹ NaOH solution?",
+      "options": [
+        {
+          "text": "2.0cm³",
+          "correct": true
+        },
+        {
+          "text": "5.0cm³",
+          "correct": false
+        },
+        {
+          "text": "6.8cm³",
+          "correct": false
+        },
+        {
+          "text": "8.3cm³",
+          "correct": false
+        }
+      ],
+      "explanation": "Balanced neutralization reaction: $H₂SO₄(aq) + 2NaOH(aq) \\rightarrow Na₂SO₄(aq) + 2H₂O(l)$\nMole ratio of acid ($H₂SO₄$) : base ($NaOH$) is 1:2.\n\nUsing the titration formula: $(C_aV_a) / (C_bV_b) = n_a / n_b$\nWhere:\n$C_a = 0.5 \\text{ mol dm⁻³}$\n$V_a = ?$ (volume of acid)\n$C_b = 0.1 \\text{ mol dm⁻³}$\n$V_b = 20 \\text{ cm³}$\n$n_a = 1$\n$n_b = 2$\n\nSubstitute values:\n$(0.5 \\times V_a) / (0.1 \\times 20) = 1 / 2$\n$0.5 V_a = (0.1 \\times 20) / 2$\n$0.5 V_a = 2 / 2$\n$0.5 V_a = 1$\n$V_a = 1 / 0.5 = 2.0 \\text{ cm³}$."
+    },
+    {
+      "question": "Which of the following is an electrolyte?",
+      "options": [
+        {
+          "text": "Alcohol",
+          "correct": false
+        },
+        {
+          "text": "Sodium acetate solution",
+          "correct": true
+        },
+        {
+          "text": "Solid potassium hydroxide",
+          "correct": false
+        },
+        {
+          "text": "Mercury",
+          "correct": false
+        }
+      ],
+      "explanation": "An **electrolyte** is a substance that produces an electrically conducting solution when dissolved in a polar solvent, such as water. This is because it dissociates into ions.\n* Alcohol (like ethanol) is a molecular compound that does not dissociate into ions in solution and is a non-electrolyte.\n* **Sodium acetate solution** ($CH₃COONa(aq)$) dissolves in water to form $Na⁺(aq)$ and $CH₃COO⁻(aq)$ ions, which can conduct electricity, making it an electrolyte.\n* Solid potassium hydroxide ($KOH(s)$) is an ionic compound but does not conduct electricity in the solid state because its ions are fixed in a lattice. It becomes an electrolyte when molten or dissolved in water.\n* Mercury is a liquid metal and conducts electricity, but it does so via delocalized electrons, not through mobile ions in a solution, so it's not an electrolyte."
+    },
+    {
+      "question": "$Na₂S₂O₃(aq) + 2HCl(aq) \\rightarrow 2NaCl(aq)+H₂O(l)+SO₂(g)+S(s)$ \nWhich of the following would introduce the greatest increase in the rate of the chemical reaction above?",
+      "options": [
+        {
+          "text": "An increase in temperature and a decrease in the concentration of the reactants.",
+          "correct": false
+        },
+        {
+          "text": "A decrease in volume and an increase in the pressure of the reactants.",
+          "correct": false
+        },
+        {
+          "text": "A decrease in temperature and an increase in the concentration of the reactants.",
+          "correct": false
+        },
+        {
+          "text": "An increase in temperature and an increase in the concentration of the reactants.",
+          "correct": true
+        }
+      ],
+      "explanation": "The rate of a chemical reaction generally increases with:\n* **Increase in temperature**: Increases the kinetic energy of reacting particles, leading to more frequent and energetic collisions.\n* **Increase in concentration (or pressure for gases)**: Increases the number of reactant particles per unit volume, leading to more frequent collisions.\n\nLooking at the options:\n* A involves conflicting factors (increase T, decrease conc.).\n* B involves pressure change, but the main reactants are aqueous. While it implies increased concentration for gases if any, it's not universally the 'greatest increase' for this reaction type.\n* C involves conflicting factors (decrease T, increase conc.).\n* **D. An increase in temperature and an increase in the concentration of the reactants.** Both factors individually increase the reaction rate, and together they would provide the greatest combined increase."
+    },
+    {
+      "question": "Which of the following substances has the lowest vapour density?",
+      "options": [
+        {
+          "text": "Ethanoic acid",
+          "correct": false
+        },
+        {
+          "text": "Propanol",
+          "correct": false
+        },
+        {
+          "text": "Dichloromethane",
+          "correct": false
+        },
+        {
+          "text": "Ethanal.",
+          "correct": true
+        }
+      ],
+      "explanation": "[O=16, Cl=35.5, H=1, C=12]\nVapour density (VD) is half the molar mass (VD = Molar Mass / 2). So, the substance with the lowest molar mass will have the lowest vapour density.\n\nLet's calculate the molar mass for each compound:\n* **A. Ethanoic acid ($CH₃COOH$)**: $C₂H₄O₂ = (2 \\times 12) + (4 \\times 1) + (2 \\times 16) = 24 + 4 + 32 = 60 \\text{ g/mol}$. VD = 30.\n* **B. Propanol ($CH₃CH₂CH₂OH$ or $C₃H₈O$)**: $(3 \\times 12) + (8 \\times 1) + 16 = 36 + 8 + 16 = 60 \\text{ g/mol}$. VD = 30.\n* **C. Dichloromethane ($CH₂Cl₂$)**: $12 + (2 \\times 1) + (2 \\times 35.5) = 12 + 2 + 71 = 85 \\text{ g/mol}$. VD = 42.5.\n* **D. Ethanal ($CH₃CHO$ or $C₂H₄O$)**: $(2 \\times 12) + (4 \\times 1) + 16 = 24 + 4 + 16 = 44 \\text{ g/mol}$. VD = 22.\n\nComparing the molar masses/vapour densities, **Ethanal** has the lowest molar mass (44 g/mol) and thus the lowest vapour density (22)."
+    },
+    {
+      "question": "The presence of an impurity in a substance will cause the melting point to",
+      "options": [
+        {
+          "text": "be zero",
+          "correct": false
+        },
+        {
+          "text": "reduce",
+          "correct": true
+        },
+        {
+          "text": "increase",
+          "correct": false
+        },
+        {
+          "text": "be stable",
+          "correct": false
+        }
+      ],
+      "explanation": "The presence of an impurity in a crystalline substance generally **reduces** its melting point and broadens the melting point range. This phenomenon is known as melting point depression. Impurities disrupt the ordered crystal lattice, requiring less energy to break the intermolecular forces and transition to the liquid state."
+    }
+  ]
+}

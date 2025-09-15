@@ -1,0 +1,1107 @@
+{
+  "questions": [
+    {
+      "question": "Which Question Paper Type of Chemistry is given to you?",
+      "options": [
+        {
+          "text": "TypeGreen",
+          "correct": false
+        },
+        {
+          "text": "TypePurple",
+          "correct": false
+        },
+        {
+          "text": "TypeRed",
+          "correct": true
+        },
+        {
+          "text": "TypeYellow",
+          "correct": false
+        }
+      ],
+      "explanation": "The paper type is explicitly stated as 'PAPERTYPE:RED' at the beginning of the document."
+    },
+    {
+      "question": "Which of the following methods can be used to obtain pure water from a mixture of sand, water and methanoic acid?",
+      "options": [
+        {
+          "text": "neutralization with NaOH followedbyfiltration",
+          "correct": false
+        },
+        {
+          "text": "neutralization with NaOH followedbydistillation",
+          "correct": false
+        },
+        {
+          "text": "fractionaldistillation",
+          "correct": false
+        },
+        {
+          "text": "filtrationfollowedbydistillation",
+          "correct": true
+        }
+      ],
+      "explanation": "To obtain pure water from a mixture of sand, water, and methanoic acid: first, filter to remove insoluble sand. Then, distill the filtrate. Distillation separates water from methanoic acid (which is soluble in water) due to their different boiling points. Neutralization with NaOH would form a salt, not pure water."
+    },
+    {
+      "question": "How many atoms are present in 6.0g of magnesium? [Mg=24, NA=6.02x10²³mol⁻¹]",
+      "options": [
+        {
+          "text": "1.20x10²²",
+          "correct": false
+        },
+        {
+          "text": "2.41x10²²",
+          "correct": false
+        },
+        {
+          "text": "1.51x10²³",
+          "correct": true
+        },
+        {
+          "text": "3.02x10²³",
+          "correct": false
+        }
+      ],
+      "explanation": "Moles of magnesium = Mass / Molar mass = $6.0 g / 24 g/mol = 0.25 mol$. Number of atoms = Moles × Avogadro's number = $0.25 mol × 6.02 × 10^{23} mol^{-1} = 1.505 × 10^{23}$ atoms. This rounds to $1.51 × 10^{23}$."
+    },
+    {
+      "question": "50cm³ of gas was collected over water at 10°C and 765mmHg. Calculate the volume of the gas at S.T.P. if the saturated vapour pressure of water at 10°C is 5mmHg",
+      "options": [
+        {
+          "text": "49.19cm³",
+          "correct": false
+        },
+        {
+          "text": "48.87cm³",
+          "correct": false
+        },
+        {
+          "text": "48.55cm³",
+          "correct": false
+        },
+        {
+          "text": "48.23cm³",
+          "correct": true
+        }
+      ],
+      "explanation": "Using the combined gas law: $(P₁V₁)/T₁ = (P₂V₂)/T₂$. Corrected pressure $P₁ = 765 - 5 = 760 mmHg$. $V₁ = 50 cm³$. $T₁ = 10 + 273 = 283 K$. At STP, $P₂ = 760 mmHg$, $T₂ = 273 K$. So, $(760 × 50) / 283 = (760 × V₂) / 273$. $V₂ = (50 × 273) / 283 = 48.23 cm³$."
+    },
+    {
+      "question": "An increase in the pressure exerted on gas at a constant temperature result in",
+      "options": [
+        {
+          "text": "adecreaseinthenumberof effectivecollisions",
+          "correct": false
+        },
+        {
+          "text": "adecreaseinvolume",
+          "correct": true
+        },
+        {
+          "text": "an increase in the average intermoleculardistance",
+          "correct": false
+        },
+        {
+          "text": "anincreaseinvolume",
+          "correct": false
+        }
+      ],
+      "explanation": "According to Boyle's Law, for a fixed mass of gas at constant temperature, pressure is inversely proportional to volume. Therefore, an increase in pressure results in a decrease in volume."
+    },
+    {
+      "question": "2H2(g)+O2(g)→2H2O(g) In the reaction above, what volume of hydrogen would be left over when 300cm³ of oxygen and 1000cm³ of hydrogen are exploded in a sealed tube?",
+      "options": [
+        {
+          "text": "200cm3",
+          "correct": false
+        },
+        {
+          "text": "400cm3",
+          "correct": true
+        },
+        {
+          "text": "600cm3",
+          "correct": false
+        },
+        {
+          "text": "700cm3",
+          "correct": false
+        }
+      ],
+      "explanation": "The reaction is 2H₂(g) + O₂(g) → 2H₂O(g). From the stoichiometry, 2 volumes of hydrogen react with 1 volume of oxygen. If $300 cm³$ of oxygen react, it will consume $2 × 300 cm³ = 600 cm³$ of hydrogen. Initial hydrogen = $1000 cm³$. Hydrogen left over = $1000 cm³ - 600 cm³ = 400 cm³$."
+    },
+    {
+      "question": "I.Evaporation. lI.Sublimation.IlI.Diffusion. IV.Brownianmotion. Which of the above can correctly be listed as evidences for the particulate nature of matter?",
+      "options": [
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "II and IV only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II, III and IV",
+          "correct": true
+        }
+      ],
+      "explanation": "Evaporation, sublimation, diffusion, and Brownian motion are all phenomena that provide evidence for the particulate nature of matter. Evaporation and sublimation show particles escaping from liquid/solid. Diffusion shows particles moving and mixing. Brownian motion shows random movement of particles due to collisions with other particles."
+    },
+    {
+      "question": "If the elements X and Y have atomic numbers 11 and 17 respectively, what type of bond can they form?",
+      "options": [
+        {
+          "text": "Dative",
+          "correct": false
+        },
+        {
+          "text": "Covalent",
+          "correct": false
+        },
+        {
+          "text": "Ionic",
+          "correct": true
+        },
+        {
+          "text": "Metallic",
+          "correct": false
+        }
+      ],
+      "explanation": "Element X has atomic number 11 (Sodium, Na), electron configuration 2,8,1. Element Y has atomic number 17 (Chlorine, Cl), electron configuration 2,8,7. Sodium is a metal and tends to lose 1 electron to form $Na⁺$. Chlorine is a non-metal and tends to gain 1 electron to form $Cl⁻$. The electrostatic attraction between $Na⁺$ and $Cl⁻$ forms an ionic bond."
+    },
+    {
+      "question": "A hydrogen atom which has lost an electron contains",
+      "options": [
+        {
+          "text": "oneprotononly",
+          "correct": false
+        },
+        {
+          "text": "oneneutrononly",
+          "correct": false
+        },
+        {
+          "text": "oneprotonandoneneutron",
+          "correct": true
+        },
+        {
+          "text": "oneproton,oneelectronandoneneutron",
+          "correct": false
+        }
+      ],
+      "explanation": "A hydrogen atom ($¹H$) typically has one proton and one electron. If it loses an electron, it becomes a proton ($H⁺$). However, if the question implicitly refers to the deuterium isotope of hydrogen ($²H$), which has one proton and one neutron, then losing an electron would leave behind one proton and one neutron. Given the answer key, this interpretation is implied."
+    },
+    {
+      "question": "The electronic configuration of $\\mathrm{Mg}^{2+}$ is",
+      "options": [
+        {
+          "text": "1s22s22P63s23P2",
+          "correct": false
+        },
+        {
+          "text": "1s22s22P63s2",
+          "correct": false
+        },
+        {
+          "text": "1s22s22p6",
+          "correct": true
+        },
+        {
+          "text": "1s22s22P4",
+          "correct": false
+        }
+      ],
+      "explanation": "Magnesium (Mg) has atomic number 12, so its electron configuration is $1s²2s²2p⁶3s²$. When it forms a $Mg²⁺$ ion, it loses two electrons from its outermost shell ($3s²$). Therefore, the electron configuration of $Mg²⁺$ is $1s²2s²2p⁶$, which is isoelectronic with Neon."
+    },
+    {
+      "question": "Group VII elements are",
+      "options": [
+        {
+          "text": "monoatomic",
+          "correct": false
+        },
+        {
+          "text": "goodoxidizingagents",
+          "correct": true
+        },
+        {
+          "text": "highlyelectropositive",
+          "correct": false
+        },
+        {
+          "text": "electrondonors",
+          "correct": false
+        }
+      ],
+      "explanation": "Group VII elements (halogens) like F, Cl, Br, I are highly electronegative and readily gain electrons to achieve a stable octet. This tendency to gain electrons makes them strong oxidizing agents."
+    },
+    {
+      "question": "Which of the following is used to study the arrangement of particles in crystal lattices?",
+      "options": [
+        {
+          "text": "Alpha-particles",
+          "correct": false
+        },
+        {
+          "text": "Beta-particles",
+          "correct": false
+        },
+        {
+          "text": "Gamma-rays",
+          "correct": false
+        },
+        {
+          "text": "X-rays",
+          "correct": true
+        }
+      ],
+      "explanation": "X-rays are used in X-ray diffraction (XRD) to study the arrangement of atoms and molecules in crystalline solids. The diffraction patterns produced by X-rays provide information about the crystal lattice structure."
+    },
+    {
+      "question": "I. It has a varied composition from one place to another. II. Its constituents can be separated by physical means. III. It contains unreactive noble gases. Which of the above shows that air is a mixture?",
+      "options": [
+        {
+          "text": "I and II only",
+          "correct": true
+        },
+        {
+          "text": "II and III only",
+          "correct": false
+        },
+        {
+          "text": "I and III only",
+          "correct": false
+        },
+        {
+          "text": "I, II and III",
+          "correct": false
+        }
+      ],
+      "explanation": "Air is a mixture because: I. Its composition varies (e.g., humidity, pollutants). II. Its constituents (like nitrogen, oxygen, noble gases) can be separated by physical means (e.g., fractional distillation of liquid air). III. It contains unreactive noble gases, which do not chemically combine with other components, characteristic of a mixture."
+    },
+    {
+      "question": "The chemicals used to soften hard water involves the addition of",
+      "options": [
+        {
+          "text": "insoluble sodium compounds which form soluble solutions of calcium and magnesium",
+          "correct": false
+        },
+        {
+          "text": "soluble sodium compounds which form soluble solutions of calcium and magnesium ions",
+          "correct": false
+        },
+        {
+          "text": "soluble sodium compounds which form insoluble precipitates of calcium and magnesium ions",
+          "correct": true
+        },
+        {
+          "text": "insoluble precipitates of calcium and magnesium ions",
+          "correct": false
+        }
+      ],
+      "explanation": "Hard water contains dissolved calcium ($Ca²⁺$) and magnesium ($Mg²⁺$) ions. To soften it, soluble sodium compounds (like sodium carbonate or sodium hydroxide) are added. These react with the calcium and magnesium ions to form insoluble precipitates (e.g., $CaCO₃(s)$, $Mg(OH)₂(s)$), which can then be removed."
+    },
+    {
+      "question": "Chlorination of water for town supply is carried out to",
+      "options": [
+        {
+          "text": "make the water colourless",
+          "correct": false
+        },
+        {
+          "text": "remove germs from the water",
+          "correct": true
+        },
+        {
+          "text": "make the water tasteful",
+          "correct": false
+        },
+        {
+          "text": "remove odour from the water",
+          "correct": false
+        }
+      ],
+      "explanation": "Chlorination of water is a disinfection process. Chlorine is added to kill harmful microorganisms (germs) present in the water, making it safe for consumption."
+    },
+    {
+      "question": "The solubilities of different solutes in a given solvent can be compared by",
+      "options": [
+        {
+          "text": "plotting their solubility curves on separate axes",
+          "correct": false
+        },
+        {
+          "text": "plotting their solubility curves on the same axes",
+          "correct": true
+        },
+        {
+          "text": "plotting some of the solubility curves on the x-axis and others on the y-axis",
+          "correct": false
+        },
+        {
+          "text": "plotting their solubility curves on the x-axis only",
+          "correct": false
+        }
+      ],
+      "explanation": "The solubilities of different solutes in a given solvent are typically compared by plotting their solubility curves on the same axes. This allows for a direct visual comparison of how the solubility of each solute changes with temperature."
+    },
+    {
+      "question": "Potassium trioxochlorate(V) has a solubility of $1.5 mol dm⁻³$ at 45°C. On cooling this solution to a temperature of 20°C, the solubility was found to be $0.5 mol dm⁻³$. What mass of $KClO₃$ was crystallized out? [K=39, Cl=35.5, O=16]",
+      "options": [
+        {
+          "text": "1.00g",
+          "correct": false
+        },
+        {
+          "text": "10.00g",
+          "correct": false
+        },
+        {
+          "text": "12.25g",
+          "correct": false
+        },
+        {
+          "text": "122.50g",
+          "correct": true
+        }
+      ],
+      "explanation": "Molar mass of $KClO₃ = 39 + 35.5 + 3(16) = 39 + 35.5 + 48 = 122.5 g/mol$. Solubility at 45°C = $1.5 mol dm⁻³$. Solubility at 20°C = $0.5 mol dm⁻³$. Change in solubility = $1.5 - 0.5 = 1.0 mol dm⁻³$. This means 1.0 mole of $KClO₃$ crystallizes out per $dm³$ of solution. Mass crystallized out per $dm³ = 1.0 mol × 122.5 g/mol = 122.5 g$. The question doesn't specify the volume of the solution, but assuming 1 dm³ (as solubility is given in mol dm⁻³), the mass crystallized out is 122.5 g."
+    },
+    {
+      "question": "Which of the following pollutants is associated with brain damage?",
+      "options": [
+        {
+          "text": "Carbon(II) oxide",
+          "correct": false
+        },
+        {
+          "text": "Radioactive fallout",
+          "correct": true
+        },
+        {
+          "text": "Biodegradable waste",
+          "correct": false
+        },
+        {
+          "text": "Sulphur(IV) oxide",
+          "correct": false
+        }
+      ],
+      "explanation": "Radioactive fallout can cause various health issues, including brain damage, due to ionizing radiation damaging cells and DNA."
+    },
+    {
+      "question": "Which of the following will produce a solution with pH less than 7 at equivalent point?",
+      "options": [
+        {
+          "text": "$HNO₃+NaOH$",
+          "correct": false
+        },
+        {
+          "text": "$H₂SO₄+KOH$",
+          "correct": false
+        },
+        {
+          "text": "$HCl+Mg(OH)₂$",
+          "correct": true
+        },
+        {
+          "text": "$HNO₃+KOH$",
+          "correct": false
+        }
+      ],
+      "explanation": "The pH at the equivalence point depends on the strength of the acid and base. A solution with pH less than 7 at the equivalence point results from the titration of a strong acid with a weak base. Among the options: A, B, D are strong acid-strong base titrations (pH=7). C. HCl (strong acid) + Mg(OH)₂ (weak base) will result in an acidic solution at the equivalence point (pH < 7)."
+    },
+    {
+      "question": "The number of hydroxonium ions produced by one molecule of an acid in aqueous solution is its",
+      "options": [
+        {
+          "text": "basicity",
+          "correct": false
+        },
+        {
+          "text": "acid strength",
+          "correct": true
+        },
+        {
+          "text": "pH",
+          "correct": false
+        },
+        {
+          "text": "concentration",
+          "correct": false
+        }
+      ],
+      "explanation": "The basicity of an acid refers to the number of replaceable hydrogen ions (protons) per molecule of the acid, which in aqueous solution form hydroxonium ions ($H₃O⁺$). Acid strength refers to the extent of dissociation."
+    },
+    {
+      "question": "During a titration experiment, 0.05 moles of carbon(IV) oxide is liberated. What is the volume of gas liberated?",
+      "options": [
+        {
+          "text": "22.40dm3",
+          "correct": false
+        },
+        {
+          "text": "11.20dm3",
+          "correct": false
+        },
+        {
+          "text": "2.24dm3",
+          "correct": false
+        },
+        {
+          "text": "1.12dm3",
+          "correct": true
+        }
+      ],
+      "explanation": "At STP (Standard Temperature and Pressure), 1 mole of any gas occupies $22.4 dm³$. Volume of $CO₂$ liberated = $0.05 mol × 22.4 dm³/mol = 1.12 dm³$."
+    },
+    {
+      "question": "A major factor considered in selecting a suitable method for preparing a simple salt is its",
+      "options": [
+        {
+          "text": "Crystalline form",
+          "correct": false
+        },
+        {
+          "text": "melting point",
+          "correct": false
+        },
+        {
+          "text": "reactivity with dilute acids",
+          "correct": false
+        },
+        {
+          "text": "solubility in water",
+          "correct": true
+        }
+      ],
+      "explanation": "The solubility in water is a major factor in selecting a suitable method for preparing a simple salt. If the salt is soluble, precipitation methods are not suitable; titration or crystallization from solution would be used. If insoluble, precipitation is the method of choice."
+    },
+    {
+      "question": "The oxidation number of boron in $NaBH₄$ is",
+      "options": [
+        {
+          "text": "-3",
+          "correct": false
+        },
+        {
+          "text": "-1",
+          "correct": false
+        },
+        {
+          "text": "+1",
+          "correct": false
+        },
+        {
+          "text": "+3",
+          "correct": true
+        }
+      ],
+      "explanation": "In $NaBH₄$, Sodium (Na) has an oxidation state of +1. Hydrogen (H) usually has an oxidation state of +1, but in metal hydrides (like $BH₄⁻$), it has an oxidation state of -1. Let the oxidation state of Boron (B) be x. So, $+1 + x + 4(-1) = 0$. $1 + x - 4 = 0$. $x - 3 = 0$. $x = +3$. Therefore, the oxidation number of boron in $NaBH₄$ is +3."
+    },
+    {
+      "question": "2Na2O2(s) + 2H2O2(l) → 4NaOH(s)+O2(s) The substance that is oxidized in the reaction above is",
+      "options": [
+        {
+          "text": "2Na₂O₂(s)",
+          "correct": true
+        },
+        {
+          "text": "NaOH(aq)",
+          "correct": false
+        },
+        {
+          "text": "H2O(l)",
+          "correct": false
+        },
+        {
+          "text": "O2(g)",
+          "correct": false
+        }
+      ],
+      "explanation": "In the reaction $2Na₂O₂(s) + 2H₂O₂(l) → 4NaOH(s) + O₂(g)$: The oxidation state of oxygen in $Na₂O₂$ is -1. In $NaOH$, it is -2. In $O₂$, it is 0. For $Na₂O₂$ to be oxidized, its oxygen must go from -1 to 0 (forming $O₂$). This means some oxygen from $Na₂O₂$ is oxidized to $O₂$. (Note: This reaction is complex and involves disproportionation of peroxides. Given the answer key, the interpretation is that oxygen in $Na₂O₂$ is oxidized to $O₂$)."
+    },
+    {
+      "question": "What number of moles of $Cu^{2+}$ will be deposited by 360 coulombs of electricity? [F=96500 C mol⁻¹]",
+      "options": [
+        {
+          "text": "5.36x10⁻⁴mole",
+          "correct": false
+        },
+        {
+          "text": "1.87x10⁻³mole",
+          "correct": true
+        },
+        {
+          "text": "9.35x10⁻⁴mole",
+          "correct": false
+        },
+        {
+          "text": "3.73x10⁻³mole",
+          "correct": false
+        }
+      ],
+      "explanation": "The deposition of $Cu²⁺$ involves the reaction $Cu²⁺ + 2e⁻ → Cu$. This means 2 moles of electrons are required to deposit 1 mole of copper. Charge (Q) = 360 C. Number of moles of electrons = $Q / F = 360 C / 96500 C/mol = 0.00373 mol e⁻$. Moles of $Cu²⁺$ deposited = Moles of e⁻ / 2 = $0.00373 mol e⁻ / 2 = 0.001865 mol ≈ 1.87 × 10⁻³ mole$."
+    },
+    {
+      "question": "A metal M displaces zinc from $ZnCl₂$ solution. This shows that",
+      "options": [
+        {
+          "text": "electrons flow from zinc to M",
+          "correct": false
+        },
+        {
+          "text": "M is more electropositive than zinc",
+          "correct": true
+        },
+        {
+          "text": "M is more electronegative than zinc",
+          "correct": false
+        },
+        {
+          "text": "zinc is more electropositive than M",
+          "correct": false
+        }
+      ],
+      "explanation": "A metal M displaces zinc from $ZnCl₂$ solution ($M + ZnCl₂ → MClₓ + Zn$). This indicates that M is more reactive than zinc, meaning M has a greater tendency to lose electrons (get oxidized) than zinc. Therefore, M is more electropositive than zinc."
+    },
+    {
+      "question": "CO(g)+H2O(g)→CO2(g)+H2(g) Calculate the standard heat change of the reaction above, if the standard enthalpies of formation of $CO₂(g)$, $H₂O(g)$ and $CO(g)$ in $kJmol⁻¹$ are -394, -242 and -110 respectively.",
+      "options": [
+        {
+          "text": "+262 $kJmol⁻¹$",
+          "correct": false
+        },
+        {
+          "text": "-262 $kJmol⁻¹$",
+          "correct": false
+        },
+        {
+          "text": "+42 $kJmol⁻¹$",
+          "correct": true
+        },
+        {
+          "text": "-42 $kJmol⁻¹$",
+          "correct": false
+        }
+      ],
+      "explanation": "The standard heat change (enthalpy change) of a reaction (ΔHrxn) can be calculated using standard enthalpies of formation (ΔHf°): ΔHrxn = ΣΔHf°(products) - ΣΔHf°(reactants). For $CO(g) + H₂O(g) → CO₂(g) + H₂(g)$: ΔHf° values are $CO₂(g) = -394 kJmol⁻¹$, $H₂O(g) = -242 kJmol⁻¹$, $CO(g) = -110 kJmol⁻¹$. The ΔHf° of $H₂(g)$ is 0. ΔHrxn = [ΔHf°($CO₂$) + ΔHf°($H₂$)] - [ΔHf°(CO) + ΔHf°($H₂O$)]. ΔHrxn = $[(-394) + 0] - [(-110) + (-242)] = -394 - (-352) = -394 + 352 = -42 kJmol⁻¹$."
+    },
+    {
+      "question": "An increase in entropy can best be illustrated by",
+      "options": [
+        {
+          "text": "mixing of gases",
+          "correct": true
+        },
+        {
+          "text": "freezing of water",
+          "correct": false
+        },
+        {
+          "text": "the condensation of vapour",
+          "correct": false
+        },
+        {
+          "text": "solidifying candle wax",
+          "correct": false
+        }
+      ],
+      "explanation": "Entropy is a measure of disorder or randomness. Mixing of gases leads to a greater dispersion of particles and thus an increase in disorder (positive entropy change). Freezing of water, condensation of vapor, and solidifying candle wax all involve a transition from a less ordered state to a more ordered state, resulting in a decrease in entropy."
+    },
+    {
+      "question": "The highest rate of production of carbon(IV) oxide can be achieved using",
+      "options": [
+        {
+          "text": "0.05 $mol dm⁻³$ HCl and 5g powdered $CaCO₃$",
+          "correct": false
+        },
+        {
+          "text": "0.05 $mol dm⁻³$ HCl and 5g lump $CaCO₃$",
+          "correct": false
+        },
+        {
+          "text": "0.10 $mol dm⁻³$ HCl and 5g powdered $CaCO₃$",
+          "correct": true
+        },
+        {
+          "text": "0.025 $mol dm⁻³$ HCl and 5g powdered $CaCO₃$",
+          "correct": false
+        }
+      ],
+      "explanation": "The rate of reaction increases with higher concentration of reactants and larger surface area. Comparing the options: C. $0.10 mol dm⁻³ HCl$ and $5g$ powdered $CaCO₃$ offers both a higher concentration of acid and a larger surface area (powdered form) compared to other options, leading to the highest reaction rate."
+    },
+    {
+  "question": "From the reaction below, which of the curves represents the production of $CO_2$ gas as dilute HCl is added?",
+  "equation": "2HCl(aq) + CaCO₃(s) → CaCl₂(s) + CO₂(g) + H₂O(l)",
+  "image": "/pastquestions/images/chemistry/chemistry_2021_q30_curve.png",
+  "options": [
+    {
+      "text": "L",
+      "correct": false
+    },
+    {
+      "text": "M",
+      "correct": false
+    },
+    {
+      "text": "N",
+      "correct": true
+    },
+    {
+      "text": "P",
+      "correct": false
+    }
+  ],
+  "explanation": "check back for explanations"
+  },
+
+    {
+      "question": "2CO(g)+O2(g)⇋2CO2(g) In the reaction above, high pressure will favour the forward reaction because",
+      "options": [
+        {
+          "text": "high pressure favours gas formation",
+          "correct": false
+        },
+        {
+          "text": "the reaction is in dynamic equilibrium",
+          "correct": false
+        },
+        {
+          "text": "the reaction is exothermic",
+          "correct": false
+        },
+        {
+          "text": "the process occurs with a decrease in volume",
+          "correct": true
+        }
+      ],
+      "explanation": "For the reaction $2CO(g) + O₂(g) ⇌ 2CO₂(g)$: The reactants have 3 moles of gas (2 moles CO + 1 mole O₂), and the product has 2 moles of gas (2 moles CO₂). According to Le Chatelier's principle, increasing the pressure will favor the side with fewer moles of gas to relieve the stress. In this case, it favors the forward reaction (formation of $CO₂$) because the process occurs with a decrease in the total volume of gas."
+    },
+    {
+      "question": "A piece of filter paper moistened with lead(II) ethanoate solution turns black when the paper is dropped into a gas likely to be",
+      "options": [
+        {
+          "text": "sulphur(VI) oxide",
+          "correct": false
+        },
+        {
+          "text": "hydrogen chloride",
+          "correct": false
+        },
+        {
+          "text": "sulphur(VI) oxide",
+          "correct": false
+        },
+        {
+          "text": "hydrogen sulphide",
+          "correct": true
+        }
+      ],
+      "explanation": "A piece of filter paper moistened with lead(II) ethanoate solution ($Pb(CH₃COO)₂$) turns black in the presence of hydrogen sulphide ($H₂S$) gas. This is because lead(II) sulphide ($PbS$), which is black, is formed: $Pb(CH₃COO)₂(aq) + H₂S(g) → PbS(s) + 2CH₃COOH(aq)$."
+    },
+    {
+      "question": "Which of the following gases has a characteristic pungent smell, turns red litmus paper blue and forms dense white fumes with hydrogen chloride gas?",
+      "options": [
+        {
+          "text": "$N₂$",
+          "correct": false
+        },
+        {
+          "text": "$N₂O$",
+          "correct": false
+        },
+        {
+          "text": "$Cl₂$",
+          "correct": false
+        },
+        {
+          "text": "$NH₃$",
+          "correct": true
+        }
+      ],
+      "explanation": "Ammonia ($NH₃$) gas has a characteristic pungent smell, is alkaline (turns red litmus paper blue), and reacts with hydrogen chloride ($HCl$) gas to form dense white fumes of ammonium chloride ($NH₄Cl$): $NH₃(g) + HCl(g) → NH₄Cl(s)$."
+    },
+    {
+      "question": "Commercial bleaching can be carried out using",
+      "options": [
+        {
+          "text": "sulphur(IV) oxide and ammonia",
+          "correct": false
+        },
+        {
+          "text": "hydrogen sulphideandchlorine",
+          "correct": false
+        },
+        {
+          "text": "chlorine and sulphur(IV) oxide",
+          "correct": true
+        },
+        {
+          "text": "ammonia and chlorine",
+          "correct": false
+        }
+      ],
+      "explanation": "Commercial bleaching can be carried out using chlorine (e.g., in sodium hypochlorite) or sulphur(IV) oxide ($SO₂$). Chlorine acts as an oxidizing bleaching agent, while $SO₂$ acts as a reducing bleaching agent."
+    },
+    {
+      "question": "Mineral acids are usually added to commercial hydrogen peroxide to",
+      "options": [
+        {
+          "text": "oxidize it",
+          "correct": false
+        },
+        {
+          "text": "decompose it",
+          "correct": false
+        },
+        {
+          "text": "minimize its decomposition",
+          "correct": true
+        },
+        {
+          "text": "reduce it to water and oxygen",
+          "correct": false
+        }
+      ],
+      "explanation": "Hydrogen peroxide ($H₂O₂$) is unstable and decomposes into water and oxygen. Mineral acids are usually added to commercial hydrogen peroxide solutions to minimize its decomposition (stabilize it) by lowering the pH, which slows down the decomposition reaction."
+    },
+    {
+      "question": "Which of the following compounds will burn with a brick-red colour in a non-luminous Bunsen flame?",
+      "options": [
+        {
+          "text": "LiCl",
+          "correct": false
+        },
+        {
+          "text": "NaCl",
+          "correct": false
+        },
+        {
+          "text": "CaCl₂",
+          "correct": true
+        },
+        {
+          "text": "MgCl₂",
+          "correct": false
+        }
+      ],
+      "explanation": "In a flame test, different metal ions produce characteristic colors. Lithium ($Li⁺$) gives a crimson red flame. Sodium ($Na⁺$) gives an intense yellow flame. Calcium ($Ca²⁺$) gives a brick-red flame. Magnesium ($Mg²⁺$) does not produce a characteristic flame color in a non-luminous flame. Therefore, $CaCl₂$ (containing $Ca²⁺$) will burn with a brick-red color."
+    },
+    {
+      "question": "The purest form of iron which contains only about 0.1% carbon is",
+      "options": [
+        {
+          "text": "pig iron",
+          "correct": false
+        },
+        {
+          "text": "wrought iron",
+          "correct": true
+        },
+        {
+          "text": "cast iron",
+          "correct": false
+        },
+        {
+          "text": "iron pyrite",
+          "correct": false
+        }
+      ],
+      "explanation": "Wrought iron is the purest form of iron, containing very low carbon content (typically less than 0.1%). Pig iron and cast iron have higher carbon content."
+    },
+    {
+      "question": "A common characteristic between zinc and the other transition elements is the ability to",
+      "options": [
+        {
+          "text": "have variable oxidation states",
+          "correct": false
+        },
+        {
+          "text": "form complex ions",
+          "correct": true
+        },
+        {
+          "text": "act as a catalyst",
+          "correct": false
+        },
+        {
+          "text": "form coloured ions",
+          "correct": false
+        }
+      ],
+      "explanation": "A common characteristic between zinc and other transition elements is the ability to form complex ions. While zinc typically has a fixed oxidation state (+2), unlike most transition metals which show variable oxidation states and form colored ions, it does readily form complex ions (e.g., $[Zn(NH₃)₄]²⁺$)."
+    },
+    {
+      "question": "Which of the following metals is the least reactive?",
+      "options": [
+        {
+          "text": "Pb",
+          "correct": false
+        },
+        {
+          "text": "Sn",
+          "correct": false
+        },
+        {
+          "text": "Hg",
+          "correct": false
+        },
+        {
+          "text": "Au",
+          "correct": true
+        }
+      ],
+      "explanation": "Among the given metals (Pb, Sn, Hg, Au), Gold (Au) is the least reactive. It is a noble metal and is very resistant to corrosion and chemical attack."
+    },
+    {
+      "question": "Geometric isomerism can exist in",
+      "options": [
+        {
+          "text": "hex-3-ene",
+          "correct": true
+        },
+        {
+          "text": "hexane",
+          "correct": false
+        },
+        {
+          "text": "prop-1-ene",
+          "correct": false
+        },
+        {
+          "text": "3-methylbut-1-ene",
+          "correct": false
+        }
+      ],
+      "explanation": "Geometric isomerism (cis-trans isomerism) occurs in compounds with a restricted rotation around a double bond and different groups attached to each carbon atom of the double bond. Hex-3-ene ($CH₃CH₂CH=CHCH₂CH₃$) has two different groups ($CH₃CH₂$ and H) on each carbon of the double bond, allowing for cis and trans isomers. Hexane is an alkane (no double bond). Prop-1-ene ($CH₂=CHCH₃$) has two identical hydrogens on the first carbon. 3-methylbut-1-ene ($CH₂=C(CH₃)CH₂CH₃$) also has two identical hydrogens on the first carbon."
+    },
+    {
+      "question": "Alkanals can be distinguished from alkanones by the reaction with",
+      "options": [
+        {
+          "text": "Sudan III stain",
+          "correct": false
+        },
+        {
+          "text": "starch iodide paper",
+          "correct": false
+        },
+        {
+          "text": "lithium tetrahydridoaluminate(III)",
+          "correct": false
+        },
+        {
+          "text": "Fehling’s solution",
+          "correct": true
+        }
+      ],
+      "explanation": "Alkanals (aldehydes) and alkanones (ketones) can be distinguished by their reaction with mild oxidizing agents. Fehling's solution (or Tollens' reagent) is commonly used. Aldehydes (alkanals) are oxidized by Fehling's solution, causing a brick-red precipitate of $Cu₂O$ to form, while ketones (alkanones) generally do not react."
+    },
+    {
+      "question": "The isomers of $C₃H₈O$ are",
+      "options": [
+        {
+          "text": "1-propanol and 2-propanol",
+          "correct": true
+        },
+        {
+          "text": "1-propanol and 1-propanol",
+          "correct": false
+        },
+        {
+          "text": "2-propanol and 2-propanone",
+          "correct": false
+        },
+        {
+          "text": "2-propanol and 1-propanol",
+          "correct": false
+        }
+      ],
+      "explanation": "The molecular formula $C₃H₈O$ corresponds to propanol isomers. 1-propanol ($CH₃CH₂CH₂OH$) and 2-propanol ($CH₃CH(OH)CH₃$) are positional isomers, meaning they have the same molecular formula but different positions of the functional group (-OH)."
+    },
+    {
+      "question": "Carbohydrates are large molecules with the molecular formula $Cₓ(H₂O)y$. In which of the following pairs is x not equal to y?",
+      "options": [
+        {
+          "text": "glucose and starch",
+          "correct": true
+        },
+        {
+          "text": "maltose and starch",
+          "correct": false
+        },
+        {
+          "text": "sucrose and fructose",
+          "correct": false
+        },
+        {
+          "text": "maltose and starch",
+          "correct": false
+        }
+      ],
+      "explanation": "Carbohydrates have the general formula $Cₓ(H₂O)y$. For glucose ($C₆H₁₂O₆$), x=6, y=6 (x=y). For starch ($(C₆H₁₀O₅)n$), x=6n, y=5n (x≠y). The question asks for the pair where x is not equal to y. While glucose has x=y, starch has x≠y. Given the answer key, the option 'glucose and starch' is considered correct because starch satisfies the condition."
+    },
+    {
+      "question": "A compound contains 40.0% C, 6.7% H, 53.3% O. If the molecular mass of the compound is 180, its molecular formula is [C=12, H=1, O=16]",
+      "options": [
+        {
+          "text": "$CH₂O$",
+          "correct": false
+        },
+        {
+          "text": "$C₃H₆O₃$",
+          "correct": false
+        },
+        {
+          "text": "$C₆H₆O₃$",
+          "correct": false
+        },
+        {
+          "text": "$C₆H₁₂O₆$",
+          "correct": true
+        }
+      ],
+      "explanation": "Empirical formula calculation: C: $40.0/12 = 3.33$; H: $6.7/1 = 6.7$; O: $53.3/16 = 3.33$. Divide by smallest (3.33): C=1, H=2, O=1. Empirical formula is $CH₂O$. Empirical formula mass = $12+2+16 = 30$. Molecular mass = 180. Ratio = $180/30 = 6$. Molecular formula = $(CH₂O)₆ = C₆H₁₂O₆$."
+    },
+    {
+      "question": "The alkyne that will give a white precipitate with silver trioxonitrate(V) is",
+      "options": [
+        {
+          "text": "$CH₃CH₂C≡CCH₂CH₃$",
+          "correct": false
+        },
+        {
+          "text": "$CH₃C≡CCH₂CH₂CH₃$",
+          "correct": false
+        },
+        {
+          "text": "$CH₃CH₂CH₂CH₂C≡CH$",
+          "correct": true
+        },
+        {
+          "text": "$CH₃CH₂CH₂C≡CCH₂CH₃$",
+          "correct": false
+        }
+      ],
+      "explanation": "Terminal alkynes (those with a triple bond at the end of the chain, i.e., with a hydrogen atom directly attached to a sp-hybridized carbon) are acidic enough to react with ammoniacal silver trioxonitrate(V) (Tollens' reagent for alkynes) to form a white precipitate of silver acetylide. Option C, $CH₃CH₂CH₂CH₂C≡CH$, is a terminal alkyne (hex-1-yne). The others are internal alkynes."
+    },
+    {
+      "question": "The saponification of an alkanoate to produce soap and alkanol involves",
+      "options": [
+        {
+          "text": "dehydration",
+          "correct": false
+        },
+        {
+          "text": "esterification",
+          "correct": false
+        },
+        {
+          "text": "hydrolysis",
+          "correct": true
+        },
+        {
+          "text": "oxidation",
+          "correct": false
+        }
+      ],
+      "explanation": "Saponification is the hydrolysis of an ester (alkanoate) with a strong base (like NaOH) to produce a carboxylic acid salt (soap) and an alcohol (alkanol). It is a type of hydrolysis reaction."
+    },
+    {
+      "question": "2-methylpropan-2-ol is an example of a",
+      "options": [
+        {
+          "text": "primary alkanol",
+          "correct": false
+        },
+        {
+          "text": "secondary alkanol",
+          "correct": false
+        },
+        {
+          "text": "tertiary alkanol",
+          "correct": true
+        },
+        {
+          "text": "quaternary alkanol",
+          "correct": false
+        }
+      ],
+      "explanation": "2-methylpropan-2-ol ($CH₃C(CH₃)(OH)CH₃$) is an alcohol where the carbon atom bearing the hydroxyl group (-OH) is bonded to three other carbon atoms. This makes it a tertiary alkanol."
+    },
+    {
+      "question": "The final oxidation product of alkanol, alkanal and alkanoate is",
+      "options": [
+        {
+          "text": "alkanoic acid",
+          "correct": true
+        },
+        {
+          "text": "alkanoyl halide",
+          "correct": false
+        },
+        {
+          "text": "alkanoate",
+          "correct": false
+        },
+        {
+          "text": "alkanamide",
+          "correct": false
+        }
+      ],
+      "explanation": "The final oxidation product of primary alcohols (alkanols), aldehydes (alkanals), and some ketones (alkanones, though ketones are generally resistant to further oxidation without breaking C-C bonds) is a carboxylic acid (alkanoic acid). For example, ethanol (alkanol) oxidizes to ethanal (alkanal), which then oxidizes to ethanoic acid (alkanoic acid)."
+    },
+    {
+      "question": "Ethanol reacts with concentrated tetraoxosulphate(VI) acid at a temperature above 170°C to form",
+      "options": [
+        {
+          "text": "ethanone",
+          "correct": false
+        },
+        {
+          "text": "ethene",
+          "correct": true
+        },
+        {
+          "text": "ethyne",
+          "correct": false
+        },
+        {
+          "text": "ethanal",
+          "correct": false
+        }
+      ],
+      "explanation": "Ethanol ($CH₃CH₂OH$) reacts with concentrated tetraoxosulphate(VI) acid ($H₂SO₄$) at a temperature above 170°C (specifically around 170-180°C) to undergo dehydration, forming ethene ($CH₂=CH₂$) and water. $CH₃CH₂OH → CH₂=CH₂ + H₂O$."
+    },
+    {
+      "question": "An example of oxidation – reduction enzyme is",
+      "options": [
+        {
+          "text": "amylase",
+          "correct": false
+        },
+        {
+          "text": "protease",
+          "correct": false
+        },
+        {
+          "text": "lipase",
+          "correct": false
+        },
+        {
+          "text": "dehydrogenase",
+          "correct": true
+        }
+      ],
+      "explanation": "Oxidation-reduction enzymes, also known as oxidoreductases, catalyze redox reactions (transfer of electrons or hydrogen atoms). Dehydrogenases are a class of oxidoreductases that catalyze the removal of hydrogen atoms (and thus electrons) from a substrate. Amylase, protease, and lipase are hydrolytic enzymes."
+    }
+  ]
+}

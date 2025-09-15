@@ -1,0 +1,884 @@
+{
+  "questions": [
+    {
+      "question": "Simplify the fraction $$\\frac{18}{24}$$.",
+      "options": [
+        {
+          "text": "$$\\frac{3}{4}$$",
+          "correct": true
+        },
+        {
+          "text": "$$\\frac{2}{3}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{9}{12}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{6}{8}$$",
+          "correct": false
+        }
+      ],
+      "explanation": "The greatest common divisor of 18 and 24 is 6. Dividing both the numerator and the denominator by 6 gives $$\\frac{18 \\div 6}{24 \\div 6} = \\frac{3}{4}$$."
+    },
+    {
+      "question": "Calculate $$\\frac{2}{5} + \\frac{1}{4}$$.",
+      "options": [
+        {
+          "text": "$$\\frac{3}{9}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{3}{20}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{13}{20}$$",
+          "correct": true
+        },
+        {
+          "text": "$$\\frac{7}{10}$$",
+          "correct": false
+        }
+      ],
+      "explanation": "To add fractions, they must have a common denominator. The least common multiple of 5 and 4 is 20. The calculation is $$\\frac{2}{5} + \\frac{1}{4} = \\frac{8}{20} + \\frac{5}{20} = \\frac{13}{20}$$."
+    },
+    {
+      "question": "A ratio of boys to girls is 3:5. If there are 15 girls, how many boys are there?",
+      "options": [
+        {
+          "text": "9",
+          "correct": true
+        },
+        {
+          "text": "12",
+          "correct": false
+        },
+        {
+          "text": "25",
+          "correct": false
+        },
+        {
+          "text": "18",
+          "correct": false
+        }
+      ],
+      "explanation": "The ratio 3:5 means for every 5 girls, there are 3 boys. The number of girls has been multiplied by 3 (since $5 \\times 3 = 15$). Therefore, the number of boys must also be multiplied by 3, so $3 \\times 3 = 9$ boys."
+    },
+    {
+      "question": "What is 0.75 as a fraction in its simplest form?",
+      "options": [
+        {
+          "text": "$$\\frac{75}{100}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{3}{4}$$",
+          "correct": true
+        },
+        {
+          "text": "$$\\frac{1}{4}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{7}{5}$$",
+          "correct": false
+        }
+      ],
+      "explanation": "0.75 is equal to $$\\frac{75}{100}$$. Simplifying this fraction by dividing both the numerator and denominator by 25 gives $$\\frac{3}{4}$$."
+    },
+    {
+      "question": "A car travels 120 km in 2 hours. What is its average speed in km/h?",
+      "options": [
+        {
+          "text": "$$240 \\text{ km/h}$$",
+          "correct": false
+        },
+        {
+          "text": "$$60 \\text{ km/h}$$",
+          "correct": true
+        },
+        {
+          "text": "$$120 \\text{ km/h}$$",
+          "correct": false
+        },
+        {
+          "text": "$$2 \\text{ km/h}$$",
+          "correct": false
+        }
+      ],
+      "explanation": "Speed is calculated as distance divided by time. So, $$\\frac{120 \\text{ km}}{2 \\text{ hours}} = 60 \\text{ km/h}$$."
+    },
+    {
+      "question": "If 4 workers can build a wall in 6 hours, how long will it take 3 workers to build the same wall (assuming they work at the same rate)?",
+      "options": [
+        {
+          "text": "8 hours",
+          "correct": true
+        },
+        {
+          "text": "4.5 hours",
+          "correct": false
+        },
+        {
+          "text": "9 hours",
+          "correct": false
+        },
+        {
+          "text": "5 hours",
+          "correct": false
+        }
+      ],
+      "explanation": "This is an inverse proportion problem. The total amount of work is $4 \\text{ workers} \\times 6 \\text{ hours} = 24 \\text{ worker-hours}$. To find the time for 3 workers, we divide the total work by the number of workers: $$\\frac{24}{3} = 8$$ hours."
+    },
+    {
+      "question": "Calculate $$\\frac{3}{8} - \\frac{1}{4}$$.",
+      "options": [
+        {
+          "text": "$$\\frac{2}{4}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{1}{8}$$",
+          "correct": true
+        },
+        {
+          "text": "$$\\frac{2}{8}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{1}{4}$$",
+          "correct": false
+        }
+      ],
+      "explanation": "To subtract fractions, they must have a common denominator. The least common multiple of 8 and 4 is 8. The calculation is $$\\frac{3}{8} - \\frac{2}{8} = \\frac{1}{8}$$."
+    },
+    {
+      "question": "The ratio of apples to oranges is 5:2. If there are 28 fruits in total, how many apples are there?",
+      "options": [
+        {
+          "text": "20",
+          "correct": true
+        },
+        {
+          "text": "8",
+          "correct": false
+        },
+        {
+          "text": "10",
+          "correct": false
+        },
+        {
+          "text": "14",
+          "correct": false
+        }
+      ],
+      "explanation": "The total number of parts in the ratio is $5 + 2 = 7$ parts. Each part is worth $$\\frac{28}{7} = 4$$ fruits. The number of apples is $5 \\text{ parts} \\times 4 = 20$ apples."
+    },
+    {
+      "question": "Multiply $$\\frac{3}{4} \\times \\frac{8}{9}$$.",
+      "options": [
+        {
+          "text": "$$\\frac{24}{36}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{11}{13}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{2}{3}$$",
+          "correct": true
+        },
+        {
+          "text": "$$\\frac{1}{2}$$",
+          "correct": false
+        }
+      ],
+      "explanation": "Multiply the numerators and the denominators: $$\\frac{3 \\times 8}{4 \\times 9} = \\frac{24}{36}$$. Simplify the fraction by dividing both parts by their greatest common divisor, 12: $$\\frac{24 \\div 12}{36 \\div 12} = \\frac{2}{3}$$."
+    },
+    {
+      "question": "A recipe requires 3 cups of flour for every 2 cups of sugar. If you use 6 cups of flour, how much sugar do you need?",
+      "options": [
+        {
+          "text": "3 cups",
+          "correct": false
+        },
+        {
+          "text": "4 cups",
+          "correct": true
+        },
+        {
+          "text": "9 cups",
+          "correct": false
+        },
+        {
+          "text": "12 cups",
+          "correct": false
+        }
+      ],
+      "explanation": "The ratio of flour to sugar is 3:2. The amount of flour has been multiplied by 2 (since $3 \\times 2 = 6$). Therefore, the amount of sugar must also be multiplied by 2, so $2 \\times 2 = 4$ cups."
+    },
+    {
+      "question": "What is the ratio 15:25 in its simplest form?",
+      "options": [
+        {
+          "text": "3:5",
+          "correct": true
+        },
+        {
+          "text": "5:3",
+          "correct": false
+        },
+        {
+          "text": "1:2",
+          "correct": false
+        },
+        {
+          "text": "15:25",
+          "correct": false
+        }
+      ],
+      "explanation": "To simplify a ratio, you divide both parts by their greatest common divisor, which is 5. So, $15 \\div 5 = 3$ and $25 \\div 5 = 5$, giving the ratio 3:5."
+    },
+    {
+      "question": "Divide $$\\frac{5}{6} \\div \\frac{2}{3}$$.",
+      "options": [
+        {
+          "text": "$$\\frac{10}{18}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{7}{9}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{5}{4}$$",
+          "correct": true
+        },
+        {
+          "text": "$$\\frac{1}{3}$$",
+          "correct": false
+        }
+      ],
+      "explanation": "To divide by a fraction, you multiply by its reciprocal. So, $$\\frac{5}{6} \\div \\frac{2}{3} = \\frac{5}{6} \\times \\frac{3}{2} = \\frac{15}{12}$$. Simplifying this fraction by dividing both parts by 3 gives $$\\frac{5}{4}$$."
+    },
+    {
+      "question": "If 10 pens cost $12.00, how much would 15 pens cost?",
+      "options": [
+        {
+          "text": "$$16.00$$",
+          "correct": false
+        },
+        {
+          "text": "$$18.00$$",
+          "correct": true
+        },
+        {
+          "text": "$$15.00$$",
+          "correct": false
+        },
+        {
+          "text": "$$20.00$$",
+          "correct": false
+        }
+      ],
+      "explanation": "This is a direct proportion problem. First, find the unit rate (cost per pen): $$\\frac{12.00}{10} = 1.20$$ per pen. Then, multiply by the new quantity: $15 \\times 1.20 = 18.00$."
+    },
+    {
+      "question": "A mixture contains sand and cement in the ratio 4:1. If there are 20 kg of sand, what is the total mass of the mixture?",
+      "options": [
+        {
+          "text": "24 kg",
+          "correct": false
+        },
+        {
+          "text": "25 kg",
+          "correct": true
+        },
+        {
+          "text": "21 kg",
+          "correct": false
+        },
+        {
+          "text": "20 kg",
+          "correct": false
+        }
+      ],
+      "explanation": "The ratio 4:1 means that for every 4 parts of sand, there is 1 part of cement. Since there are 20 kg of sand, one part is equal to $20 \\div 4 = 5$ kg. The total number of parts is $4 + 1 = 5$. The total mass is $5 \\text{ parts} \\times 5 \\text{ kg/part} = 25$ kg."
+    },
+    {
+      "question": "What is 40% as a fraction in its simplest form?",
+      "options": [
+        {
+          "text": "$$\\frac{2}{5}$$",
+          "correct": true
+        },
+        {
+          "text": "$$\\frac{4}{10}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{1}{2}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{1}{4}$$",
+          "correct": false
+        }
+      ],
+      "explanation": "40% is equivalent to $$\\frac{40}{100}$$. Simplifying this fraction by dividing both the numerator and the denominator by 20 gives $$\\frac{2}{5}$$."
+    },
+    {
+      "question": "A train travels at a constant speed. It covers a distance of 300 km in 4 hours. How long will it take to travel 450 km?",
+      "options": [
+        {
+          "text": "6 hours",
+          "correct": true
+        },
+        {
+          "text": "5 hours",
+          "correct": false
+        },
+        {
+          "text": "7.5 hours",
+          "correct": false
+        },
+        {
+          "text": "4 hours",
+          "correct": false
+        }
+      ],
+      "explanation": "First, find the speed: $$\\frac{300 \\text{ km}}{4 \\text{ hours}} = 75 \\text{ km/h}$$. Then, use the speed to find the new time: $$\\frac{450 \\text{ km}}{75 \\text{ km/h}} = 6$$ hours."
+    },
+    {
+      "question": "If $x$ is directly proportional to $y$, and $x = 10$ when $y = 2$, what is the value of $x$ when $y = 5$?",
+      "options": [
+        {
+          "text": "20",
+          "correct": false
+        },
+        {
+          "text": "25",
+          "correct": true
+        },
+        {
+          "text": "15",
+          "correct": false
+        },
+        {
+          "text": "50",
+          "correct": false
+        }
+      ],
+      "explanation": "The relationship is $x = ky$. First, find the constant of proportionality, k: $$10 = k(2) \\implies k = 5$$. The equation is $$x = 5y$$. When $$y=5$$, $$x = 5(5) = 25$$."
+    },
+    {
+      "question": "What is 2.5 as a fraction in its simplest form?",
+      "options": [
+        {
+          "text": "$$\\frac{5}{2}$$",
+          "correct": true
+        },
+        {
+          "text": "$$\\frac{25}{10}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{1}{2.5}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{2}{5}$$",
+          "correct": false
+        }
+      ],
+      "explanation": "2.5 is equivalent to $$\\frac{25}{10}$$. Simplifying this mixed fraction gives $$\\frac{5}{2}$$."
+    },
+    {
+      "question": "A mixture of paint is made by mixing red and white paint in the ratio 3:7. If 12 litres of red paint are used, how much white paint is needed?",
+      "options": [
+        {
+          "text": "14 litres",
+          "correct": false
+        },
+        {
+          "text": "28 litres",
+          "correct": true
+        },
+        {
+          "text": "21 litres",
+          "correct": false
+        },
+        {
+          "text": "49 litres",
+          "correct": false
+        }
+      ],
+      "explanation": "The ratio is 3:7. The amount of red paint has been multiplied by 4 (since $3 \\times 4 = 12$). Therefore, the amount of white paint must also be multiplied by 4, so $7 \\times 4 = 28$ litres."
+    },
+    {
+      "question": "A tap fills a tank at a rate of 5 litres per minute. How long will it take to fill a 150-litre tank?",
+      "options": [
+        {
+          "text": "30 minutes",
+          "correct": true
+        },
+        {
+          "text": "20 minutes",
+          "correct": false
+        },
+        {
+          "text": "10 minutes",
+          "correct": false
+        },
+        {
+          "text": "3 minutes",
+          "correct": false
+        }
+      ],
+      "explanation": "To find the time, you divide the total volume by the rate of flow. The calculation is $$\\frac{150 \\text{ litres}}{5 \\text{ litres/minute}} = 30$$ minutes."
+    },
+    {
+      "question": "Share $600 in the ratio 2:3:5.",
+      "options": [
+        {
+          "text": "100, 150, 350",
+          "correct": false
+        },
+        {
+          "text": "120, 180, 300",
+          "correct": true
+        },
+        {
+          "text": "150, 200, 250",
+          "correct": false
+        },
+        {
+          "text": "200, 300, 100",
+          "correct": false
+        }
+      ],
+      "explanation": "The total number of parts is $2 + 3 + 5 = 10$. Each part is worth $$\\frac{600}{10} = 60$$. The shares are $2 \\times 60 = 120$, $3 \\times 60 = 180$, and $5 \\times 60 = 300$."
+    },
+    {
+      "question": "If $$x$$is inversely proportional to$$y$$, and$$x = 12$$when$$y = 3$$, what is the value of$$x$$when$$y = 2$$?",
+      "options": [
+        {
+          "text": "8",
+          "correct": false
+        },
+        {
+          "text": "18",
+          "correct": true
+        },
+        {
+          "text": "2",
+          "correct": false
+        },
+        {
+          "text": "4",
+          "correct": false
+        }
+      ],
+      "explanation": "The relationship is $x = \\frac{k}{y}$ or $xy = k$. First, find the constant of proportionality, k: $12 \\times 3 = k \\implies k = 36$. The equation is $x = \\frac{36}{y}$. When $y=2$, $x = \\frac{36}{2} = 18$."
+    },
+    {
+      "question": "What is $$\\frac{1}{3}$$ of $$\\frac{1}{2}$$?",
+      "options": [
+        {
+          "text": "$$\\frac{2}{5}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{1}{5}$$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{1}{6}$$",
+          "correct": true
+        },
+        {
+          "text": "$$\\frac{5}{6}$$",
+          "correct": false
+        }
+      ],
+      "explanation": "'Of' in mathematics means to multiply. So, $$\\frac{1}{3} \\times \\frac{1}{2} = \\frac{1 \\times 1}{3 \\times 2} = \\frac{1}{6}$$."
+    },
+    {
+      "question": "A map has a scale of 1:10,000. If a distance on the map is 5 cm, what is the actual distance in metres?",
+      "options": [
+        {
+          "text": "500 m",
+          "correct": true
+        },
+        {
+          "text": "5000 m",
+          "correct": false
+        },
+        {
+          "text": "50 m",
+          "correct": false
+        },
+        {
+          "text": "5 m",
+          "correct": false
+        }
+      ],
+      "explanation": "The scale means 1 cm on the map represents 10,000 cm in reality. So, 5 cm on the map represents $5 \\times 10,000 = 50,000$ cm. To convert to metres, divide by 100: $$\\frac{50,000}{100} = 500$$ metres."
+    },
+    {
+      "question": "What is the simplest ratio of 12 cm to 1.8 m?",
+      "options": [
+        {
+          "text": "2:3",
+          "correct": false
+        },
+        {
+          "text": "1:15",
+          "correct": true
+        },
+        {
+          "text": "12:180",
+          "correct": false
+        },
+        {
+          "text": "6:15",
+          "correct": false
+        }
+      ],
+      "explanation": "First, convert both measurements to the same unit. 1.8 m = $1.8 \\times 100 = 180$ cm. The ratio is 12:180. The greatest common divisor is 12. So, $12 \\div 12 = 1$ and $180 \\div 12 = 15$. The simplified ratio is 1:15."
+    },
+    {
+      "question": "If the price of a product is directly proportional to its size, and a 100g pack costs $2.50, how much will a 250g pack cost?",
+      "options": [
+        {
+          "text": "$$5.00$$",
+          "correct": false
+        },
+        {
+          "text": "$$6.25$$",
+          "correct": true
+        },
+        {
+          "text": "$$7.50$$",
+          "correct": false
+        },
+        {
+          "text": "$$10.00$$",
+          "correct": false
+        }
+      ],
+      "explanation": "First, find the unit rate (cost per gram): $$\\frac{2.50}{100} = 0.025$$ per gram. Then, multiply by the new quantity: $250 \\times 0.025 = 6.25$."
+    },
+    {
+      "question": "What is the ratio of the circumference of a circle to its diameter?",
+      "options": [
+        {
+          "text": "2:1",
+          "correct": false
+        },
+        {
+          "text": "$\\pi:1$",
+          "correct": true
+        },
+        {
+          "text": "$\\pi:2$",
+          "correct": false
+        },
+        {
+          "text": "1:2",
+          "correct": false
+        }
+      ],
+      "explanation": "The formula for the circumference (C) is $C = \\pi d$, where d is the diameter. The ratio of circumference to diameter is $C:d$, which is $\\pi d:d$, simplifying to $\\pi:1$."
+    },
+    {
+      "question": "A runner completes a 10 km race in 50 minutes. What is their average speed in km/min?",
+      "options": [
+        {
+          "text": "0.5 km/min",
+          "correct": false
+        },
+        {
+          "text": "5 km/min",
+          "correct": false
+        },
+        {
+          "text": "0.2 km/min",
+          "correct": true
+        },
+        {
+          "text": "2 km/min",
+          "correct": false
+        }
+      ],
+      "explanation": "Speed is distance divided by time. The calculation is $$\\frac{10 \\text{ km}}{50 \\text{ minutes}} = \\frac{1}{5} = 0.2$$ km/min."
+    },
+    {
+      "question": "If 5 machines can produce 200 items in 1 hour, how many items can 8 machines produce in 1 hour?",
+      "options": [
+        {
+          "text": "300",
+          "correct": false
+        },
+        {
+          "text": "320",
+          "correct": true
+        },
+        {
+          "text": "400",
+          "correct": false
+        },
+        {
+          "text": "280",
+          "correct": false
+        }
+      ],
+      "explanation": "This is a direct proportion. First, find the unit rate (items per machine): $$\\frac{200 \\text{ items}}{5 \\text{ machines}} = 40$$ items/machine. Then, multiply by the new quantity: $8 \\times 40 = 320$ items."
+    },
+    {
+      "question": "A container holds 18 litres of liquid, which is three-quarters full. What is the full capacity of the container?",
+      "options": [
+        {
+          "text": "12 litres",
+          "correct": false
+        },
+        {
+          "text": "24 litres",
+          "correct": true
+        },
+        {
+          "text": "21 litres",
+          "correct": false
+        },
+        {
+          "text": "16 litres",
+          "correct": false
+        }
+      ],
+      "explanation": "If $$\\frac{3}{4}$$ of the capacity is 18 litres, then $$\\frac{1}{4}$$ is $18 \\div 3 = 6$ litres. The full capacity is $4 \\times 6 = 24$ litres."
+    },
+    {
+      "question": "If 6 men can paint a house in 10 days, how many men would it take to paint the same house in 5 days?",
+      "options": [
+        {
+          "text": "3 men",
+          "correct": false
+        },
+        {
+          "text": "9 men",
+          "correct": false
+        },
+        {
+          "text": "12 men",
+          "correct": true
+        },
+        {
+          "text": "15 men",
+          "correct": false
+        }
+      ],
+      "explanation": "This is an inverse proportion problem. The total amount of work is $6 \\text{ men} \\times 10 \\text{ days} = 60 \\text{ man-days}$. To find the number of men for 5 days, we divide the total work by the number of days: $$\\frac{60}{5} = 12$$ men."
+    },
+    {
+      "question": "What is the ratio of the area of a circle with radius 2 to its circumference?",
+      "options": [
+        {
+          "text": "1:1",
+          "correct": false
+        },
+        {
+          "text": "$\\pi:1$",
+          "correct": false
+        },
+        {
+          "text": "1:$\\pi$",
+          "correct": false
+        },
+        {
+          "text": "$$\\frac{r}{2}:1$$",
+          "correct": true
+        }
+      ],
+      "explanation": "The area is $A = \\pi r^2 = \\pi (2^2) = 4\\pi$. The circumference is $C = 2\\pi r = 2\\pi (2) = 4\\pi$. The ratio of area to circumference is $4\\pi:4\\pi$, which simplifies to 1:1. **Correction:** The question asks for a general ratio, not a specific one. Area of a circle is $A = \\pi r^2$. Circumference is $C = 2\\pi r$. The ratio is $A:C = \\pi r^2:2\\pi r$, which simplifies to $r:2$ or $$\\frac{r}{2}:1$$."
+    },
+    {
+      "question": "Convert $$\\frac{3}{5}$$ to a percentage.",
+      "options": [
+        {
+          "text": "30%",
+          "correct": false
+        },
+        {
+          "text": "50%",
+          "correct": false
+        },
+        {
+          "text": "60%",
+          "correct": true
+        },
+        {
+          "text": "75%",
+          "correct": false
+        }
+      ],
+      "explanation": "To convert a fraction to a percentage, you multiply the fraction by 100. So, $$\\frac{3}{5} \\times 100\\% = 0.6 \\times 100\\% = 60\\%$$."
+    },
+    {
+      "question": "If a car travels at a rate of 80 km/h, how far will it travel in 45 minutes?",
+      "options": [
+        {
+          "text": "60 km",
+          "correct": true
+        },
+        {
+          "text": "40 km",
+          "correct": false
+        },
+        {
+          "text": "36 km",
+          "correct": false
+        },
+        {
+          "text": "80 km",
+          "correct": false
+        }
+      ],
+      "explanation": "First, convert the time to hours: 45 minutes = $$\\frac{45}{60}$$ hours = 0.75 hours. Then, use the formula distance = speed x time: $80 \\text{ km/h} \\times 0.75 \\text{ hours} = 60$ km."
+    },
+    {
+      "question": "A company's profits in two consecutive years were in the ratio 2:5. If the profit in the first year was $40,000, what was the profit in the second year?",
+      "options": [
+        {
+          "text": "$$80,000$$",
+          "correct": false
+        },
+        {
+          "text": "$$100,000$$",
+          "correct": true
+        },
+        {
+          "text": "$$20,000$$",
+          "correct": false
+        },
+        {
+          "text": "$$160,000$$",
+          "correct": false
+        }
+      ],
+      "explanation": "The ratio is 2:5. The profit in the first year has been multiplied by 20,000 (since $2 \\times 20,000 = 40,000$). Therefore, the profit in the second year must also be multiplied by 20,000, so $5 \\times 20,000 = 100,000$."
+    },
+    {
+      "question": "Simplify the ratio $$\\frac{1}{2}:\\frac{3}{4}$$.",
+      "options": [
+        {
+          "text": "1:3",
+          "correct": false
+        },
+        {
+          "text": "2:3",
+          "correct": true
+        },
+        {
+          "text": "3:2",
+          "correct": false
+        },
+        {
+          "text": "4:6",
+          "correct": false
+        }
+      ],
+      "explanation": "To simplify a ratio with fractions, find a common denominator (which is 4) and multiply both sides by it: $4 \\times \\frac{1}{2}:4 \\times \\frac{3}{4}$, which simplifies to 2:3."
+    },
+    {
+      "question": "If 1 US Dollar is equivalent to 1,200 Naira, how many Naira would you get for 2.5 US Dollars?",
+      "options": [
+        {
+          "text": "$$2,400$$",
+          "correct": false
+        },
+        {
+          "text": "$$3,000$$",
+          "correct": true
+        },
+        {
+          "text": "$$3,500$$",
+          "correct": false
+        },
+        {
+          "text": "$$2,500$$",
+          "correct": false
+        }
+      ],
+      "explanation": "This is a direct proportion problem. To find the amount in Naira, multiply the amount in Dollars by the exchange rate: $2.5 \\times 1,200 = 3,000$ Naira."
+    },
+    {
+      "question": "A swimmer can swim 50 meters in 25 seconds. What is their rate of swimming in m/s?",
+      "options": [
+        {
+          "text": "1 m/s",
+          "correct": false
+        },
+        {
+          "text": "2 m/s",
+          "correct": true
+        },
+        {
+          "text": "0.5 m/s",
+          "correct": false
+        },
+        {
+          "text": "25 m/s",
+          "correct": false
+        }
+      ],
+      "explanation": "Rate is a measure of a quantity divided by time. The calculation is $$\\frac{50 \\text{ meters}}{25 \\text{ seconds}} = 2$$ m/s."
+    },
+    {
+      "question": "If 15% of a number is 45, what is the number?",
+      "options": [
+        {
+          "text": "300",
+          "correct": true
+        },
+        {
+          "text": "150",
+          "correct": false
+        },
+        {
+          "text": "675",
+          "correct": false
+        },
+        {
+          "text": "30",
+          "correct": false
+        }
+      ],
+      "explanation": "If 15% is 45, then 1% is $45 \\div 15 = 3$. The full number (100%) is $3 \\times 100 = 300$."
+    },
+    {
+      "question": "What is the ratio of 30 minutes to 2 hours?",
+      "options": [
+        {
+          "text": "1:2",
+          "correct": false
+        },
+        {
+          "text": "1:4",
+          "correct": true
+        },
+        {
+          "text": "3:2",
+          "correct": false
+        },
+        {
+          "text": "30:2",
+          "correct": false
+        }
+      ],
+      "explanation": "First, convert both to the same unit. 2 hours = $2 \\times 60 = 120$ minutes. The ratio is 30:120. Dividing both parts by 30 gives 1:4."
+    }
+  ]
+}

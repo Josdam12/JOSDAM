@@ -1,0 +1,18 @@
+{
+    "subject": "Chemistry",
+    "level": "medium",
+    "questions": [
+        {
+            "number": 1,
+            "question": "What is the oxidation state of sulfur in H2SO4?",
+            "options": [
+                "+2",
+                "+4",
+                "+6",
+                "-2"
+            ],
+            "answer": "+6",
+            "explanation": "In H2SO4, sulfur has an oxidation state of +6."
+        }
+    ]
+}

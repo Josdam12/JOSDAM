@@ -1,0 +1,664 @@
+{
+  "questions": [
+    {
+      "question": "Which of the following numbers is the smallest?",
+      "options": [
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "0",
+          "correct": false
+        },
+        {
+          "text": "-7",
+          "correct": false
+        },
+        {
+          "text": "-12",
+          "correct": true
+        }
+      ],
+      "explanation": "On a number line, the number furthest to the left is the smallest. -12 is further left than all the other numbers listed."
+    },
+    {
+      "question": "Calculate: $-5 + 8$",
+      "options": [
+        {
+          "text": "-13",
+          "correct": false
+        },
+        {
+          "text": "3",
+          "correct": true
+        },
+        {
+          "text": "-3",
+          "correct": false
+        },
+        {
+          "text": "13",
+          "correct": false
+        }
+      ],
+      "explanation": "The difference between 8 and 5 is 3, and the sign of the larger number (8) is positive."
+    },
+    {
+      "question": "The temperature is $-4^{\\circ}C$ and it drops by $3^{\\circ}C$. What is the new temperature?",
+      "options": [
+        {
+          "text": "$1^{\\circ}C$",
+          "correct": false
+        },
+        {
+          "text": "$-7^{\\circ}C$",
+          "correct": true
+        },
+        {
+          "text": "$-1^{\\circ}C$",
+          "correct": false
+        },
+        {
+          "text": "$-12^{\\circ}C$",
+          "correct": false
+        }
+      ],
+      "explanation": "Dropping the temperature means subtracting: $-4 - 3 = -7$."
+    },
+    {
+      "question": "What is the value of $-6 \\times -3$?",
+      "options": [
+        {
+          "text": "-18",
+          "correct": false
+        },
+        {
+          "text": "9",
+          "correct": false
+        },
+        {
+          "text": "-9",
+          "correct": false
+        },
+        {
+          "text": "18",
+          "correct": true
+        }
+      ],
+      "explanation": "Multiplying two negative numbers gives a positive result: $6 \\times 3 = 18$."
+    },
+    {
+      "question": "Simplify: $10 - (-2)$",
+      "options": [
+        {
+          "text": "8",
+          "correct": false
+        },
+        {
+          "text": "12",
+          "correct": true
+        },
+        {
+          "text": "-12",
+          "correct": false
+        },
+        {
+          "text": "-8",
+          "correct": false
+        }
+      ],
+      "explanation": "Subtracting a negative is the same as adding: $10 - (-2) = 10 + 2 = 12$."
+    },
+    {
+      "question": "What is the result of $-24 \\div 6$?",
+      "options": [
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "-4",
+          "correct": true
+        },
+        {
+          "text": "-18",
+          "correct": false
+        },
+        {
+          "text": "18",
+          "correct": false
+        }
+      ],
+      "explanation": "A negative divided by a positive is negative: $-24 \\div 6 = -4$."
+    },
+    {
+      "question": "Arrange the following numbers in ascending order: $4, -2, -10, 1, -5$",
+      "options": [
+        {
+          "text": "4, 1, -2, -5, -10",
+          "correct": false
+        },
+        {
+          "text": "1, 4, -2, -5, -10",
+          "correct": false
+        },
+        {
+          "text": "-10, -5, -2, 1, 4",
+          "correct": true
+        },
+        {
+          "text": "-2, -5, -10, 1, 4",
+          "correct": false
+        }
+      ],
+      "explanation": "Ascending means from smallest to largest: -10 < -5 < -2 < 1 < 4."
+    },
+    {
+      "question": "A submarine is at a depth of $-300$ meters. It ascends $120$ meters. What is its new depth?",
+      "options": [
+        {
+          "text": "180 meters",
+          "correct": false
+        },
+        {
+          "text": "-420 meters",
+          "correct": false
+        },
+        {
+          "text": "-180 meters",
+          "correct": true
+        },
+        {
+          "text": "420 meters",
+          "correct": false
+        }
+      ],
+      "explanation": "New depth = $-300 + 120 = -180$."
+    },
+    {
+      "question": "What is the value of $(-2)^3$?",
+      "options": [
+        {
+          "text": "-8",
+          "correct": true
+        },
+        {
+          "text": "8",
+          "correct": false
+        },
+        {
+          "text": "-6",
+          "correct": false
+        },
+        {
+          "text": "6",
+          "correct": false
+        }
+      ],
+      "explanation": "$(-2) \\times (-2) \\times (-2) = -8$."
+    },
+    {
+      "question": "Simplify: $-10 - 5 + (-3)$",
+      "options": [
+        {
+          "text": "-18",
+          "correct": true
+        },
+        {
+          "text": "-12",
+          "correct": false
+        },
+        {
+          "text": "-2",
+          "correct": false
+        },
+        {
+          "text": "2",
+          "correct": false
+        }
+      ],
+      "explanation": "$-10 - 5 - 3 = -18$."
+    },
+    {
+      "question": "What is the difference between $-4$ and $7$?",
+      "options": [
+        {
+          "text": "3",
+          "correct": false
+        },
+        {
+          "text": "-3",
+          "correct": false
+        },
+        {
+          "text": "11",
+          "correct": true
+        },
+        {
+          "text": "-11",
+          "correct": false
+        }
+      ],
+      "explanation": "The distance between -4 and 7 is $11$."
+    },
+    {
+      "question": "Evaluate: $15 \\div (-3)$",
+      "options": [
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "-5",
+          "correct": true
+        },
+        {
+          "text": "12",
+          "correct": false
+        },
+        {
+          "text": "-12",
+          "correct": false
+        }
+      ],
+      "explanation": "A positive divided by a negative is negative: $15 \\div -3 = -5$."
+    },
+    {
+      "question": "Which of the following is the largest number?",
+      "options": [
+        {
+          "text": "-1",
+          "correct": false
+        },
+        {
+          "text": "-10",
+          "correct": false
+        },
+        {
+          "text": "0",
+          "correct": false
+        },
+        {
+          "text": "10",
+          "correct": true
+        }
+      ],
+      "explanation": "10 is greater than 0 and all negative numbers."
+    },
+    {
+      "question": "A bank account has a balance of $-15$. A deposit of $50$ is made. What is the new balance?",
+      "options": [
+        {
+          "text": "-35",
+          "correct": false
+        },
+        {
+          "text": "35",
+          "correct": true
+        },
+        {
+          "text": "65",
+          "correct": false
+        },
+        {
+          "text": "-65",
+          "correct": false
+        }
+      ],
+      "explanation": "$-15 + 50 = 35$."
+    },
+    {
+      "question": "Simplify: $5 + (-9)$",
+      "options": [
+        {
+          "text": "14",
+          "correct": false
+        },
+        {
+          "text": "-4",
+          "correct": true
+        },
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "-14",
+          "correct": false
+        }
+      ],
+      "explanation": "$5 - 9 = -4$."
+    },
+    {
+      "question": "What is the value of $(-12) \\div (-4)$?",
+      "options": [
+        {
+          "text": "3",
+          "correct": true
+        },
+        {
+          "text": "-3",
+          "correct": false
+        },
+        {
+          "text": "48",
+          "correct": false
+        },
+        {
+          "text": "-48",
+          "correct": false
+        }
+      ],
+      "explanation": "Negative divided by negative gives positive: $-12 \\div -4 = 3$."
+    },
+    {
+      "question": "The lowest point in a cave is $-80$ meters and a nearby hill is $150$ meters. What is the vertical distance?",
+      "options": [
+        {
+          "text": "70 meters",
+          "correct": false
+        },
+        {
+          "text": "230 meters",
+          "correct": true
+        },
+        {
+          "text": "-70 meters",
+          "correct": false
+        },
+        {
+          "text": "-230 meters",
+          "correct": false
+        }
+      ],
+      "explanation": "Vertical distance = $80 + 150 = 230$ meters."
+    },
+    {
+      "question": "A number is subtracted from $-10$ to get $5$. What is the number?",
+      "options": [
+        {
+          "text": "-15",
+          "correct": true
+        },
+        {
+          "text": "15",
+          "correct": false
+        },
+        {
+          "text": "-5",
+          "correct": false
+        },
+        {
+          "text": "5",
+          "correct": false
+        }
+      ],
+      "explanation": "Equation: $-10 - x = 5 \\Rightarrow x = -15$."
+    },
+    {
+      "question": "A number is added to $-6$ to get $-1$. What is the number?",
+      "options": [
+        {
+          "text": "-7",
+          "correct": false
+        },
+        {
+          "text": "5",
+          "correct": true
+        },
+        {
+          "text": "-5",
+          "correct": false
+        },
+        {
+          "text": "7",
+          "correct": false
+        }
+      ],
+      "explanation": "Equation: $-6 + x = -1 \\Rightarrow x = 5$."
+    },
+    {
+      "question": "Evaluate: $(-4) + (-7)$",
+      "options": [
+        {
+          "text": "3",
+          "correct": false
+        },
+        {
+          "text": "-3",
+          "correct": false
+        },
+        {
+          "text": "11",
+          "correct": false
+        },
+        {
+          "text": "-11",
+          "correct": true
+        }
+      ],
+      "explanation": "$-4 - 7 = -11$."
+    },
+    {
+      "question": "What is the value of $-5 + 2 \\times 3$?",
+      "options": [
+        {
+          "text": "-9",
+          "correct": false
+        },
+        {
+          "text": "1",
+          "correct": true
+        },
+        {
+          "text": "-1",
+          "correct": false
+        },
+        {
+          "text": "-15",
+          "correct": false
+        }
+      ],
+      "explanation": "Order of operations: $2 \\times 3 = 6$, then $-5 + 6 = 1$."
+    },
+    {
+      "question": "Calculate: $(-30) \\div 5 - 2$",
+      "options": [
+        {
+          "text": "-4",
+          "correct": false
+        },
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "-8",
+          "correct": true
+        },
+        {
+          "text": "8",
+          "correct": false
+        }
+      ],
+      "explanation": "$-30 \\div 5 = -6$, then $-6 - 2 = -8$."
+    },
+    {
+      "question": "Simplify: $1 - 2 + 3 - 4 + 5$",
+      "options": [
+        {
+          "text": "3",
+          "correct": true
+        },
+        {
+          "text": "15",
+          "correct": false
+        },
+        {
+          "text": "2",
+          "correct": false
+        },
+        {
+          "text": "-3",
+          "correct": false
+        }
+      ],
+      "explanation": "Step by step: $1 - 2 = -1$, $-1 + 3 = 2$, $2 - 4 = -2$, $-2 + 5 = 3$."
+    },
+    {
+      "question": "A town is $-25$ m below sea level. A mountain is $500$ m above. What is the elevation difference?",
+      "options": [
+        {
+          "text": "475 meters",
+          "correct": false
+        },
+        {
+          "text": " -475 meters",
+          "correct": false
+        },
+        {
+          "text": "-525 meters",
+          "correct": false
+        },
+        {
+          "text": "525 meters",
+          "correct": true
+        }
+      ],
+      "explanation": "Total difference = $25 + 500 = 525$."
+    },
+    {
+      "question": "What is the result of $(-2) \\times (-3) \\times (-4)$?",
+      "options": [
+        {
+          "text": "-24",
+          "correct": true
+        },
+        {
+          "text": "24",
+          "correct": false
+        },
+        {
+          "text": "-9",
+          "correct": false
+        },
+        {
+          "text": "9",
+          "correct": false
+        }
+      ],
+      "explanation": "$(-2) \\times (-3) = 6$, then $6 \\times (-4) = -24$."
+    },
+    {
+      "question": "Simplify: $-16 \\div 2 - (-4)$",
+      "options": [
+        {
+          "text": "-12",
+          "correct": false
+        },
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "-4",
+          "correct": true
+        },
+        {
+          "text": "12",
+          "correct": false
+        }
+      ],
+      "explanation": "$-16 \\div 2 = -8$, then $-8 - (-4) = -4$."
+    },
+    {
+      "question": "A business\u2019s profit in Jan was $-500$. In Feb it was $200$. What was the total?",
+      "options": [
+        {
+          "text": "700",
+          "correct": false
+        },
+        {
+          "text": "-300",
+          "correct": true
+        },
+        {
+          "text": "300",
+          "correct": false
+        },
+        {
+          "text": "-700",
+          "correct": false
+        }
+      ],
+      "explanation": "$-500 + 200 = -300$."
+    },
+    {
+      "question": "Which inequality is correct?",
+      "options": [
+        {
+          "text": "-5 > 2",
+          "correct": false
+        },
+        {
+          "text": "-10 < -15",
+          "correct": false
+        },
+        {
+          "text": "-8 > -3",
+          "correct": false
+        },
+        {
+          "text": "-4 > -6",
+          "correct": true
+        }
+      ],
+      "explanation": "On a number line, -4 is to the right of -6."
+    },
+    {
+      "question": "The temperature drops from $6^{\\circ}C$ to $-2^{\\circ}C$. What is the change?",
+      "options": [
+        {
+          "text": "$8^{\\circ}C$",
+          "correct": false
+        },
+        {
+          "text": "$-8^{\\circ}C$",
+          "correct": true
+        },
+        {
+          "text": "$4^{\\circ}C$",
+          "correct": false
+        },
+        {
+          "text": "$-4^{\\circ}C$",
+          "correct": false
+        }
+      ],
+      "explanation": "Change = final - initial = $-2 - 6 = -8$."
+    },
+    {
+      "question": "What is the value of $7 + (-3) - 5 - (-2)$?",
+      "options": [
+        {
+          "text": "1",
+          "correct": true
+        },
+        {
+          "text": "17",
+          "correct": false
+        },
+        {
+          "text": "3",
+          "correct": false
+        },
+        {
+          "text": "-9",
+          "correct": false
+        }
+      ],
+      "explanation": "$7 - 3 - 5 + 2 = 1$."
+    }
+  ]
+}

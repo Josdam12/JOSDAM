@@ -1,0 +1,1104 @@
+{
+  "questions": [
+    {
+      "question": "Which chemistry paper type is given to you?",
+      "options": [
+        {
+          "text": "Type A",
+          "correct": true
+        },
+        {
+          "text": "Type B",
+          "correct": false
+        },
+        {
+          "text": "Type C",
+          "correct": false
+        },
+        {
+          "text": "Type D",
+          "correct": false
+        }
+      ],
+      "explanation": "The question paper explicitly states 'PAPER TYPE: A' at the beginning of the section for the 2010 questions. "
+    },
+    {
+      "question": "Which of the following is an example of a mixture? ",
+      "options": [
+        {
+          "text": "Common salt",
+          "correct": false
+        },
+        {
+          "text": "Blood",
+          "correct": true
+        },
+        {
+          "text": "Sand",
+          "correct": false
+        },
+        {
+          "text": "Washing soda",
+          "correct": false
+        }
+      ],
+      "explanation": "Blood is a mixture composed of plasma, red blood cells, white blood cells, platelets, and other substances. Common salt (NaCl) and washing soda (Na₂CO₃·10H₂O) are compounds. "
+    },
+    {
+      "question": "Calculate the percentage by mass of nitrogen in calcium trioxonitrate (V). [Ca=40, N=14, O=16]",
+      "options": [
+        {
+          "text": "8.5%",
+          "correct": false
+        },
+        {
+          "text": "13.1%",
+          "correct": false
+        },
+        {
+          "text": "17.1%",
+          "correct": true
+        },
+        {
+          "text": "27.6%",
+          "correct": false
+        }
+      ],
+      "explanation": "The formula for calcium trioxonitrate(V) is Ca(NO₃)₂. The molar mass is 40 + 2(14 + 3×16) = 164 g/mol. The mass of nitrogen is 2 × 14 = 28. The percentage of nitrogen is (28/164) × 100% ≈ 17.1%. "
+    },
+    {
+      "question": "The droplets of water observed around a bottle of milk taken out of the refrigerator is due to the fact that the",
+      "options": [
+        {
+          "text": "water vapour in the air around the bottle gains some energy from the bottle",
+          "correct": false
+        },
+        {
+          "text": "temperature of the milk drops as it loses heat into the surroundings",
+          "correct": false
+        },
+        {
+          "text": "saturated vapour pressure of the milk is equal to the atmospheric pressure",
+          "correct": false
+        },
+        {
+          "text": "water vapour in the air around the bottle loses some of its energy to the bottle",
+          "correct": true
+        }
+      ],
+      "explanation": "The cold surface of the bottle cools the surrounding air, causing the water vapour in the air to lose thermal energy and condense into liquid water droplets. "
+    },
+    {
+      "question": "The volume of a given gas is Vcm³ at P mm Hg. what is the new volume of the gas if the pressure is reduced to half at constant temperature? ",
+      "options": [
+        {
+          "text": "4 V cm³",
+          "correct": false
+        },
+        {
+          "text": "2 V cm³",
+          "correct": true
+        },
+        {
+          "text": "V/2 cm³",
+          "correct": false
+        },
+        {
+          "text": "V cm³",
+          "correct": false
+        }
+      ],
+      "explanation": "According to Boyle's Law ($P₁V₁ = P₂V₂$), at a constant temperature, volume is inversely proportional to pressure. If pressure is halved ($P₂ = P₁/2$), the volume must double ($V₂ = 2V₁$) to maintain the constant product. "
+    },
+    {
+      "question": "Moving from left to right across a period, the general rise in the first ionization energy can be attributed to the",
+      "options": [
+        {
+          "text": "decrease in nuclear charge",
+          "correct": false
+        },
+        {
+          "text": "increase in nuclear charge",
+          "correct": true
+        },
+        {
+          "text": "decrease in screening effect",
+          "correct": false
+        },
+        {
+          "text": "increase in screening effect",
+          "correct": false
+        }
+      ],
+      "explanation": "As you move across a period, the number of protons in the nucleus increases. This leads to a stronger attraction between the nucleus and the electrons (increased nuclear charge), making it more difficult to remove the first electron. "
+    },
+    {
+      "question": "How many unpaired electron(s) are there in the nitrogen sub-levels?",
+      "options": [
+        {
+          "text": "3",
+          "correct": true
+        },
+        {
+          "text": "2",
+          "correct": false
+        },
+        {
+          "text": "1",
+          "correct": false
+        },
+        {
+          "text": "none",
+          "correct": false
+        }
+      ],
+      "explanation": "Nitrogen's electron configuration is 1s²2s²2p³. According to Hund's rule, the three electrons in the 2p sub-level will occupy the three p-orbitals singly before any pairing occurs, resulting in 3 unpaired electrons. "
+    },
+    {
+      "question": "The stability of the noble gases is due to the fact that they",
+      "options": [
+        {
+          "text": "have no electron in their outermost shells",
+          "correct": false
+        },
+        {
+          "text": "have duplet or octet electron configurations",
+          "correct": true
+        },
+        {
+          "text": "belong to group zero of the periodic table",
+          "correct": false
+        },
+        {
+          "text": "are volatile in nature",
+          "correct": false
+        }
+      ],
+      "explanation": "Noble gases are stable because they have a full outermost electron shell, which is a duplet (2 electrons) for Helium and an octet (8 electrons) for the others. This stable configuration makes them very unreactive. "
+    },
+    {
+      "question": "The maximum number of electrons in the L shell of an atom is",
+      "options": [
+        {
+          "text": "2",
+          "correct": false
+        },
+        {
+          "text": "8",
+          "correct": true
+        },
+        {
+          "text": "18",
+          "correct": false
+        },
+        {
+          "text": "32",
+          "correct": false
+        }
+      ],
+      "explanation": "The L shell corresponds to the principal quantum number n=2. The maximum number of electrons a shell can hold is given by the formula 2n². For the L shell, this is 2(2)² = 8 electrons. "
+    },
+    {
+      "question": "Elements in the same period in the periodic table have the same",
+      "options": [
+        {
+          "text": "number of shells",
+          "correct": true
+        },
+        {
+          "text": "atomic number",
+          "correct": false
+        },
+        {
+          "text": "chemical properties",
+          "correct": false
+        },
+        {
+          "text": "physical properties",
+          "correct": false
+        }
+      ],
+      "explanation": "Elements within the same period have their valence electrons in the same principal energy level, or electron shell. "
+    },
+    {
+      "question": "The reaction above illustrates",
+      "options": [
+        {
+          "text": "alpha decay",
+          "correct": false
+        },
+        {
+          "text": "artificial transmutation",
+          "correct": false
+        },
+        {
+          "text": "nuclear fusion",
+          "correct": true
+        },
+        {
+          "text": "nuclear fission",
+          "correct": false
+        }
+      ],
+      "explanation": "The reaction shows two light nuclei (Deuterium and Tritium) combining to form a heavier nucleus (Helium), releasing energy. This process is known as nuclear fusion. "
+    },
+    {
+      "question": "A noble gas with a high power of fog penetration used in aerodrome beacons is",
+      "options": [
+        {
+          "text": "krypton",
+          "correct": true
+        },
+        {
+          "text": "argon",
+          "correct": false
+        },
+        {
+          "text": "helium",
+          "correct": false
+        },
+        {
+          "text": "neon",
+          "correct": false
+        }
+      ],
+      "explanation": "Krypton is used in some high-intensity airport runway lights as it can penetrate fog well. Neon is also used for beacon lights but the provided answer key selects Krypton. "
+    },
+    {
+      "question": "Permanent hardness of water can be removed by",
+      "options": [
+        {
+          "text": "filtration",
+          "correct": false
+        },
+        {
+          "text": "adding slaked lime",
+          "correct": false
+        },
+        {
+          "text": "adding caustic soda",
+          "correct": true
+        },
+        {
+          "text": "boiling",
+          "correct": false
+        }
+      ],
+      "explanation": "Permanent hardness is caused by dissolved calcium and magnesium sulfates/chlorides. Adding caustic soda (sodium hydroxide) precipitates these ions as insoluble hydroxides, e.g., $CaSO₄(aq) + 2NaOH(aq) → Ca(OH)₂(s) + Na₂SO₄(aq)$. Boiling only removes temporary hardness. "
+    },
+    {
+      "question": "Substances employed as drying agents are usually",
+      "options": [
+        {
+          "text": "amphoteric",
+          "correct": false
+        },
+        {
+          "text": "hygroscopic",
+          "correct": true
+        },
+        {
+          "text": "efflorescent",
+          "correct": false
+        },
+        {
+          "text": "acidic",
+          "correct": false
+        }
+      ],
+      "explanation": "Hygroscopic substances have the ability to absorb moisture from the surrounding air, which makes them effective drying agents (desiccants). "
+    },
+    {
+      "question": "Calculate the solubility in mol dm⁻³ of 40g of CuSO₄ dissolved in 100g of water at 120⁰C. [Cu=64, S=32, O=16]",
+      "options": [
+        {
+          "text": "4.00",
+          "correct": false
+        },
+        {
+          "text": "2.50",
+          "correct": true
+        },
+        {
+          "text": "0.40",
+          "correct": false
+        },
+        {
+          "text": "0.25",
+          "correct": false
+        }
+      ],
+      "explanation": "Molar mass of CuSO₄ = 64 + 32 + 4(16) = 160 g/mol. Moles of CuSO₄ = 40g / 160 g/mol = 0.25 mol. Volume of water = 100g = 100cm³ = 0.1 dm³. Solubility (molarity) = moles/volume = 0.25 mol / 0.1 dm³ = 2.50 mol dm⁻³. "
+    },
+    {
+      "question": "Coffee stains can best be removed by",
+      "options": [
+        {
+          "text": "Kerosene",
+          "correct": false
+        },
+        {
+          "text": "turpentine",
+          "correct": false
+        },
+        {
+          "text": "a solution of borax in water",
+          "correct": false
+        },
+        {
+          "text": "ammonia solution",
+          "correct": true
+        }
+      ],
+      "explanation": "Ammonia solution is alkaline and can effectively break down the acidic compounds (tannins) in coffee stains, helping to remove them. "
+    },
+    {
+      "question": "Carbon (II) oxide is considered dangerous if inhaled mainly because it",
+      "options": [
+        {
+          "text": "can cause injury to the nervous system",
+          "correct": false
+        },
+        {
+          "text": "competes with oxygen in the blood",
+          "correct": true
+        },
+        {
+          "text": "competes with carbon (IV) oxide in the blood",
+          "correct": false
+        },
+        {
+          "text": "can cause lung cancer",
+          "correct": false
+        }
+      ],
+      "explanation": "Carbon monoxide binds to hemoglobin in red blood cells with an affinity about 200-250 times greater than oxygen, forming carboxyhemoglobin. This prevents the transport of oxygen to tissues, leading to poisoning and asphyxiation. "
+    },
+    {
+      "question": "The acid that is used to remove rust is",
+      "options": [
+        {
+          "text": "boric",
+          "correct": false
+        },
+        {
+          "text": "hydrochloric",
+          "correct": true
+        },
+        {
+          "text": "trioxonitrate (V)",
+          "correct": false
+        },
+        {
+          "text": "tetraoxosulphate (VI)",
+          "correct": false
+        }
+      ],
+      "explanation": "Acids like hydrochloric acid and phosphoric acid are used to remove rust (iron(III) oxide) by reacting with it to form a soluble salt. For example, $Fe₂O₃ + 6HCl → 2FeCl₃ + 3H₂O$. "
+    },
+    {
+      "question": "Calculate the volume of 0.5 mol dm⁻³ H₂SO₄ that is neutralized by 25 cm³ of 0.1 mol dm⁻³ NaOH.",
+      "options": [
+        {
+          "text": "5.0 cm³",
+          "correct": false
+        },
+        {
+          "text": "2.5 cm³",
+          "correct": true
+        },
+        {
+          "text": "0.4 cm³",
+          "correct": false
+        },
+        {
+          "text": "0.1 cm³",
+          "correct": false
+        }
+      ],
+      "explanation": "The balanced equation is H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. The mole ratio of acid to base is 1:2. Using the formula $C_aV_a/C_bV_b = n_a/n_b$, we get $(0.5 × V_a) / (0.1 × 25) = 1/2$. Solving for $V_a$, we find $V_a = (0.1 × 25) / (0.5 × 2) = 2.5 cm³$. "
+    },
+    {
+      "question": "The colour of methyl orange in alkaline medium is",
+      "options": [
+        {
+          "text": "yellow",
+          "correct": true
+        },
+        {
+          "text": "pink",
+          "correct": false
+        },
+        {
+          "text": "orange",
+          "correct": false
+        },
+        {
+          "text": "red",
+          "correct": false
+        }
+      ],
+      "explanation": "Methyl orange indicator is yellow in alkaline solutions (pH > 4.4) and red in acidic solutions (pH < 3.1). "
+    },
+    {
+      "question": "Which of the following salts is slightly soluble in water?",
+      "options": [
+        {
+          "text": "AgCl",
+          "correct": false
+        },
+        {
+          "text": "CaSO₄",
+          "correct": true
+        },
+        {
+          "text": "Na₂CO₃",
+          "correct": false
+        },
+        {
+          "text": "PbCl₂",
+          "correct": false
+        }
+      ],
+      "explanation": "According to solubility rules, most carbonates of alkali metals like Na₂CO₃ are soluble. AgCl and PbCl₂ are considered insoluble. Calcium sulfate, CaSO₄, is known to be sparingly or slightly soluble in water. "
+    },
+    {
+      "question": "In the reaction: 6AgNO₃(aq)+PH₃(g)+3H₂O(l) → 6Ag(s)+H₃PO₃(aq)+6HNO₃(aq), the reducing agent is",
+      "options": [
+        {
+          "text": "HNO₃(aq)",
+          "correct": false
+        },
+        {
+          "text": "H₂O(l)",
+          "correct": false
+        },
+        {
+          "text": "PH₃(g)",
+          "correct": true
+        },
+        {
+          "text": "AgNO₃(aq)",
+          "correct": false
+        }
+      ],
+      "explanation": "A reducing agent is itself oxidized. The oxidation state of phosphorus in PH₃ is -3, and in H₃PO₃ it is +3. Since the oxidation state of P increases, PH₃ is oxidized and is therefore the reducing agent. "
+    },
+    {
+      "question": "The IUPAC nomenclature of the compound LiAlH₄ is",
+      "options": [
+        {
+          "text": "lithiumtetrahydridoaluminate (III)",
+          "correct": true
+        },
+        {
+          "text": "aluminium tetrahydrido lithium",
+          "correct": false
+        },
+        {
+          "text": "tetrahydrido lithium aluminate (III)",
+          "correct": false
+        },
+        {
+          "text": "lithium aluminium hydride",
+          "correct": false
+        }
+      ],
+      "explanation": "This is a complex salt. The cation is lithium (Li⁺). The complex anion is [AlH₄]⁻, which is named tetrahydridoaluminate(III). The Roman numeral (III) indicates the oxidation state of the central aluminum atom. The common name is lithium aluminium hydride. "
+    },
+    {
+      "question": "Iron can be protected from corrosion by coating the surface with",
+      "options": [
+        {
+          "text": "gold",
+          "correct": false
+        },
+        {
+          "text": "silver",
+          "correct": false
+        },
+        {
+          "text": "copper",
+          "correct": false
+        },
+        {
+          "text": "zinc",
+          "correct": true
+        }
+      ],
+      "explanation": "Coating iron with zinc (galvanizing) provides sacrificial protection. Zinc is more reactive than iron, so it will corrode preferentially, acting as the anode and protecting the iron cathode. "
+    },
+    {
+      "question": "What quantity of aluminium is deposited when a current of 10A is passed through a solution of an aluminium salt for 1930s? [Al=27, F=96500 C mol⁻¹]",
+      "options": [
+        {
+          "text": "0.2 g",
+          "correct": false
+        },
+        {
+          "text": "1.8 g",
+          "correct": true
+        },
+        {
+          "text": "5.4 g",
+          "correct": false
+        },
+        {
+          "text": "14.2 g",
+          "correct": false
+        }
+      ],
+      "explanation": "First, find the total charge: Q = I × t = 10 A × 1930 s = 19300 C. The reaction is Al³⁺ + 3e⁻ → Al. This means 3 moles of electrons (3F) deposit 1 mole of Al (27g). Moles of electrons passed = 19300 C / 96500 C/mol = 0.2 mol. Moles of Al deposited = 0.2 mol e⁻ / 3 = 0.0667 mol Al. Mass of Al = 0.0667 mol × 27 g/mol = 1.8 g. "
+    },
+    {
+      "question": "In which of the following is the entropy change positive?",
+      "options": [
+        {
+          "text": "Thermal dissociation of ammonium chloride",
+          "correct": true
+        },
+        {
+          "text": "Reaction between an acid and a base",
+          "correct": false
+        },
+        {
+          "text": "Addition of concentrated acid to water",
+          "correct": false
+        },
+        {
+          "text": "Dissolution of sodium metal in water",
+          "correct": false
+        }
+      ],
+      "explanation": "A positive entropy change signifies an increase in disorder. The thermal dissociation of solid ammonium chloride ($NH₄Cl(s) → NH₃(g) + HCl(g)$) produces two moles of gas from one mole of solid, representing a large increase in disorder (positive ΔS). "
+    },
+    {
+      "question": "If a reaction is exothermic and there is a great disorder, it means that",
+      "options": [
+        {
+          "text": "the reaction is static",
+          "correct": false
+        },
+        {
+          "text": "the reaction is in a state of equilibrium",
+          "correct": false
+        },
+        {
+          "text": "there will be a large increase in free energy",
+          "correct": false
+        },
+        {
+          "text": "there will be a large decrease in free energy",
+          "correct": true
+        }
+      ],
+      "explanation": "The change in Gibbs free energy is given by ΔG = ΔH - TΔS. An exothermic reaction has a negative ΔH. Great disorder means a large, positive ΔS. Thus, ΔG will be a large negative number (ΔG = (negative) - T(positive)), indicating a spontaneous reaction and a large decrease in free energy. "
+    },
+    {
+      "question": "In the preparation of oxygen by heating KClO₃ in the presence of MnO₂, only moderate heat is needed because the catalyst acts by",
+      "options": [
+        {
+          "text": "lowering the pressure of the reaction",
+          "correct": false
+        },
+        {
+          "text": "increasing the surface area of the reactant",
+          "correct": false
+        },
+        {
+          "text": "increasing the rate of the reaction",
+          "correct": false
+        },
+        {
+          "text": "lowering the energy barrier of the reaction",
+          "correct": true
+        }
+      ],
+      "explanation": "A catalyst, like MnO₂ in this reaction, increases the reaction rate by providing an alternative reaction pathway with a lower activation energy (energy barrier), allowing the reaction to proceed with less energy input. While it does increase the rate, the mechanism is by lowering the energy barrier. "
+    },
+    {
+      "question": "The graph demonstrates the effect of",
+      "options": [
+        {
+          "text": "surface area on the rate of reaction",
+          "correct": true
+        },
+        {
+          "text": "catalyst on the rate of reaction",
+          "correct": false
+        },
+        {
+          "text": "pressure on the rate of reaction",
+          "correct": false
+        },
+        {
+          "text": "concentration on the rate of reaction",
+          "correct": false
+        }
+      ],
+      "explanation": "The graph shows that powdered marble reacts faster (reaches completion at t₁) than marble chips (reaches completion at t₂), while producing the same total amount of CO₂. Powdering increases the total surface area available for reaction, thus increasing the reaction rate. "
+    },
+    {
+      "question": "2H₂(g)+O₂(g) ⇌ 2H₂O(g) ΔH = -ve. What happens to the equilibrium constant of the reaction above if the temperature is increased? ",
+      "options": [
+        {
+          "text": "it is unaffected",
+          "correct": false
+        },
+        {
+          "text": "it becomes zero",
+          "correct": false
+        },
+        {
+          "text": "it decrease",
+          "correct": true
+        },
+        {
+          "text": "it increases",
+          "correct": false
+        }
+      ],
+      "explanation": "The reaction is exothermic (ΔH is negative). For an exothermic reaction, increasing the temperature shifts the equilibrium to the left (favoring reactants) to absorb the added heat, according to Le Chatelier's principle. This causes the value of the equilibrium constant, K, to decrease. "
+    },
+    {
+      "question": "To a solution of an unknown compound, a little dilute tetraoxosulphate (VI) acid was added with some freshly prepared iron (II) tetraoxosulphate (VI) solution. The brown ring observed after the addition of a stream of concentrated tetraoxosulphate (VI) acid confirmed the presence of",
+      "options": [
+        {
+          "text": "CO₃²⁻",
+          "correct": false
+        },
+        {
+          "text": "Cl⁻",
+          "correct": false
+        },
+        {
+          "text": "SO₄²⁻",
+          "correct": false
+        },
+        {
+          "text": "NO₃⁻",
+          "correct": true
+        }
+      ],
+      "explanation": "This procedure describes the 'brown ring test', which is the standard qualitative test for the presence of the nitrate ion (NO₃⁻). "
+    },
+    {
+      "question": "In the diagram above, the gas produced is",
+      "options": [
+        {
+          "text": "NO",
+          "correct": true
+        },
+        {
+          "text": "NO₂",
+          "correct": false
+        },
+        {
+          "text": "N₂O",
+          "correct": false
+        },
+        {
+          "text": "N₂O₄",
+          "correct": false
+        }
+      ],
+      "explanation": "The reaction shown is between copper turnings and moderately concentrated (50%) nitric acid. This reaction produces nitrogen monoxide (NO) gas, which is then collected over water. "
+    },
+    {
+      "question": "Which of the following is used in rocket fuels?",
+      "options": [
+        {
+          "text": "HNO₃",
+          "correct": true
+        },
+        {
+          "text": "CH₃COOH",
+          "correct": false
+        },
+        {
+          "text": "H₂SO₄",
+          "correct": false
+        },
+        {
+          "text": "HCl",
+          "correct": false
+        }
+      ],
+      "explanation": "Concentrated nitric acid (HNO₃) is a powerful oxidizing agent and is used as the oxidizer component in some liquid-propellant rocket fuels. "
+    },
+    {
+      "question": "In the diagram, the purpose of the platinized asbestos is to",
+      "options": [
+        {
+          "text": "absorb impurities",
+          "correct": false
+        },
+        {
+          "text": "catalyse the reaction",
+          "correct": true
+        },
+        {
+          "text": "solidify the gas",
+          "correct": false
+        },
+        {
+          "text": "dry the gas",
+          "correct": false
+        }
+      ],
+      "explanation": "The diagram shows a setup for the Contact Process, where sulphur(IV) oxide and oxygen react to form sulphur(VI) oxide. Platinized asbestos serves as the catalyst for this reaction. "
+    },
+    {
+      "question": "A constituent common to bronze and solder is",
+      "options": [
+        {
+          "text": "lead",
+          "correct": false
+        },
+        {
+          "text": "silver",
+          "correct": false
+        },
+        {
+          "text": "copper",
+          "correct": false
+        },
+        {
+          "text": "tin",
+          "correct": true
+        }
+      ],
+      "explanation": "Bronze is an alloy of copper and tin. Solder is an alloy of lead and tin. Therefore, tin is the common constituent. "
+    },
+    {
+      "question": "When iron is exposed to moist air, it gradually rusts. This is due to the formation of",
+      "options": [
+        {
+          "text": "hydrated iron (III) oxide",
+          "correct": true
+        },
+        {
+          "text": "anhydrous iron (III) oxide",
+          "correct": false
+        },
+        {
+          "text": "anhydrous iron (II) oxide",
+          "correct": false
+        },
+        {
+          "text": "hydrated iron (II) oxide",
+          "correct": false
+        }
+      ],
+      "explanation": "Rust is the common term for the chemical compound hydrated iron(III) oxide, with the general formula Fe₂O₃·nH₂O, which forms when iron is exposed to oxygen and moisture. "
+    },
+    {
+      "question": "A compound gives an orange-red colour to a non-luminous flame. This compound is likely to contain",
+      "options": [
+        {
+          "text": "Na⁺",
+          "correct": false
+        },
+        {
+          "text": "Ca²⁺",
+          "correct": true
+        },
+        {
+          "text": "Fe³⁺",
+          "correct": false
+        },
+        {
+          "text": "Fe²⁺",
+          "correct": false
+        }
+      ],
+      "explanation": "In a flame test, calcium ions (Ca²⁺) produce a characteristic orange-red color. Sodium (Na⁺) gives an intense yellow flame. "
+    },
+    {
+      "question": "Stainless steel is used for making",
+      "options": [
+        {
+          "text": "magnets",
+          "correct": false
+        },
+        {
+          "text": "tools",
+          "correct": false
+        },
+        {
+          "text": "coins and medals",
+          "correct": true
+        },
+        {
+          "text": "moving parts of clocks",
+          "correct": false
+        }
+      ],
+      "explanation": "While stainless steel is famously used for tools and cutlery, its corrosion resistance also makes it suitable for some coins and medals. Based on the provided answer key, this is the correct option. "
+    },
+    {
+      "question": "The residual solids from the fractional distillation of petroleum are used as",
+      "options": [
+        {
+          "text": "coatings of pipes",
+          "correct": true
+        },
+        {
+          "text": "raw materials for the cracking process",
+          "correct": false
+        },
+        {
+          "text": "fuel for the driving tractors",
+          "correct": false
+        },
+        {
+          "text": "fuel for jet engines",
+          "correct": false
+        }
+      ],
+      "explanation": "The residue from petroleum distillation is bitumen (asphalt), a thick, black, sticky solid used for paving roads and for waterproof coatings on pipes and roofs. "
+    },
+    {
+      "question": "The IUPAC nomenclature of the compound shown is",
+      "options": [
+        {
+          "text": "4-ethyloctane",
+          "correct": false
+        },
+        {
+          "text": "5-ethyloctane",
+          "correct": false
+        },
+        {
+          "text": "5-propylheptane",
+          "correct": false
+        },
+        {
+          "text": "3-propylheptane",
+          "correct": true
+        }
+      ],
+      "explanation": "There appears to be an error in the question's diagram/formula as it resolves to 5-ethyloctane. However, following the provided answer key, the correct answer is 3-propylheptane, which has a 7-carbon main chain (heptane) with a propyl group on the third carbon. "
+    },
+    {
+      "question": "Which of the following is used as fuel in miners' lamp?",
+      "options": [
+        {
+          "text": "Ethanal",
+          "correct": false
+        },
+        {
+          "text": "Ethyne",
+          "correct": true
+        },
+        {
+          "text": "Ethene",
+          "correct": false
+        },
+        {
+          "text": "Ethane",
+          "correct": false
+        }
+      ],
+      "explanation": "Ethyne (acetylene), produced from the reaction of calcium carbide with water, burns with a very bright, luminous flame and was historically used in carbide lamps for miners. "
+    },
+    {
+      "question": "Which of the following organic compounds is very soluble in water?",
+      "options": [
+        {
+          "text": "CH₃COOH",
+          "correct": true
+        },
+        {
+          "text": "C₂H₂",
+          "correct": false
+        },
+        {
+          "text": "C₂H₄",
+          "correct": false
+        },
+        {
+          "text": "CH₃COOC₂H₅",
+          "correct": false
+        }
+      ],
+      "explanation": "Ethanoic acid (CH₃COOH) contains a polar carboxyl group (-COOH) that can form strong hydrogen bonds with water molecules, making it miscible (very soluble) in water. "
+    },
+    {
+      "question": "Benzene reacts with hydrogen in the presence of nickel catalyst at 180°C to give",
+      "options": [
+        {
+          "text": "xylene",
+          "correct": false
+        },
+        {
+          "text": "toluene",
+          "correct": false
+        },
+        {
+          "text": "cyclopentane",
+          "correct": false
+        },
+        {
+          "text": "cyclohexane",
+          "correct": true
+        }
+      ],
+      "explanation": "This reaction is the catalytic hydrogenation of benzene. The three double bonds in the benzene ring are reduced, adding six hydrogen atoms to form the saturated cyclic alkane, cyclohexane. "
+    },
+    {
+      "question": "Which of the following is used to hasten the ripening of fruit?",
+      "options": [
+        {
+          "text": "Ethene",
+          "correct": true
+        },
+        {
+          "text": "Ethanol",
+          "correct": false
+        },
+        {
+          "text": "Ethyne",
+          "correct": false
+        },
+        {
+          "text": "Ethane",
+          "correct": false
+        }
+      ],
+      "explanation": "Ethene is a natural plant hormone that plays a key role in the ripening process of many fruits. "
+    },
+    {
+      "question": "The final products of the reaction between methane and chlorine in the presence of ultraviolet light are hydrogen chloride and",
+      "options": [
+        {
+          "text": "trichloromethane",
+          "correct": false
+        },
+        {
+          "text": "dichloromethane",
+          "correct": false
+        },
+        {
+          "text": "tetrachloromethane",
+          "correct": true
+        },
+        {
+          "text": "chloromethane",
+          "correct": false
+        }
+      ],
+      "explanation": "This is a free-radical substitution reaction. In the presence of excess chlorine and UV light, all four hydrogen atoms on the methane molecule will be substituted, leading to the final products of tetrachloromethane (CCl₄) and hydrogen chloride (HCl). "
+    },
+    {
+      "question": "The correct order of increasing boiling points of the following compounds C₃H₇OH, C₇H₁₆ and C₄H₁₀ is",
+      "options": [
+        {
+          "text": "C₃H₇OH → C₄H₁₀ → C₇H₁₆",
+          "correct": false
+        },
+        {
+          "text": "C₄H₁₀ → C₇H₁₆ → C₃H₇OH",
+          "correct": false
+        },
+        {
+          "text": "C₇H₁₆ → C₃H₇OH → C₄H₁₀",
+          "correct": false
+        },
+        {
+          "text": "C₄H₁₀ → C₃H₇OH → C₇H₁₆",
+          "correct": true
+        }
+      ],
+      "explanation": "Boiling points increase with stronger intermolecular forces. C₄H₁₀ (butane, ~-1°C) has weak van der Waals forces. C₃H₇OH (propanol, ~97°C) has strong hydrogen bonds. C₇H₁₆ (heptane, ~98°C) has much stronger van der Waals forces than butane due to its larger size, making its boiling point the highest. The correct order is C₄H₁₀ < C₃H₇OH < C₇H₁₆. "
+    },
+    {
+      "question": "One of the major uses of alkanes is",
+      "options": [
+        {
+          "text": "as domestic and industrial fuel",
+          "correct": true
+        },
+        {
+          "text": "in the hydrogenation of oils",
+          "correct": false
+        },
+        {
+          "text": "in the textile industries",
+          "correct": false
+        },
+        {
+          "text": "in the production of plastics",
+          "correct": false
+        }
+      ],
+      "explanation": "Alkanes, such as natural gas (methane) and liquefied petroleum gas (propane, butane), undergo combustion to release large amounts of energy, making them excellent fuels for heating, cooking, and power generation. "
+    },
+    {
+      "question": "The haloalkanes used in dry-cleaning industries are",
+      "options": [
+        {
+          "text": "trichloromethane and tetrachloromethane",
+          "correct": true
+        },
+        {
+          "text": "chloroethene and dichloroethene",
+          "correct": false
+        },
+        {
+          "text": "trichloroethene and tetrachloroethene",
+          "correct": false
+        },
+        {
+          "text": "chloroethane and dichloroethane",
+          "correct": false
+        }
+      ],
+      "explanation": "Historically, tetrachloromethane (carbon tetrachloride) was widely used as a dry-cleaning solvent due to its effectiveness in dissolving grease. Although its use is now restricted due to toxicity, it is the correct answer according to the provided answer key. "
+    },
+    {
+      "question": "Two hydrocarbons X and Y were treated with bromine water. X decolorized the solution and Y did not. Which class of compound does Y belong to?",
+      "options": [
+        {
+          "text": "Benzene",
+          "correct": false
+        },
+        {
+          "text": "Alkynes",
+          "correct": false
+        },
+        {
+          "text": "Alkenes",
+          "correct": false
+        },
+        {
+          "text": "Alkanes",
+          "correct": true
+        }
+      ],
+      "explanation": "The decolorization of bromine water is a test for unsaturation (C=C or C≡C bonds). Since hydrocarbon Y did not decolorize the solution, it must be a saturated compound. Alkanes are saturated hydrocarbons. "
+    },
+    {
+      "question": "The compound that is used as an anaesthetic is",
+      "options": [
+        {
+          "text": "CCl₄",
+          "correct": false
+        },
+        {
+          "text": "CHCl₃",
+          "correct": true
+        },
+        {
+          "text": "CH₂Cl₂",
+          "correct": false
+        },
+        {
+          "text": "CH₃Cl",
+          "correct": false
+        }
+      ],
+      "explanation": "CHCl₃ is the chemical formula for trichloromethane, commonly known as chloroform, which was historically used as a potent inhalation anaesthetic. "
+    }
+  ]
+}

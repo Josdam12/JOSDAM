@@ -1,0 +1,1112 @@
+{
+  "questions": [
+    {
+      "question": "Which question Paper Type of Chemistry is given to you?",
+      "options": [
+        {
+          "text": "Type A",
+          "correct": false
+        },
+        {
+          "text": "Type B",
+          "correct": true
+        },
+        {
+          "text": "Type C",
+          "correct": false
+        },
+        {
+          "text": "Type D",
+          "correct": false
+        }
+      ],
+      "explanation": "The question paper type is explicitly stated as 'PAPERTYPE:B' at the beginning of the document."
+    },
+    {
+      "question": "What is the concentration of a solution containing 2g of NaOH in 100cm³ of solution? [Na=23, O=16, H=1]",
+      "options": [
+        {
+          "text": "0.40mol dm⁻³",
+          "correct": false
+        },
+        {
+          "text": "0.50mol dm⁻³",
+          "correct": true
+        },
+        {
+          "text": "0.05mol dm⁻³",
+          "correct": false
+        },
+        {
+          "text": "0.30mol dm⁻³",
+          "correct": false
+        }
+      ],
+      "explanation": "Molar mass of NaOH = $23 + 16 + 1 = 40 g/mol$. Moles of NaOH = Mass / Molar mass = $2 g / 40 g/mol = 0.05 mol$. Volume of solution = $100 cm³ = 0.1 dm³$. Concentration = Moles / Volume = $0.05 mol / 0.1 dm³ = 0.50 mol dm⁻³$."
+    },
+    {
+      "question": "Which of the following properties is NOT peculiar to matter?",
+      "options": [
+        {
+          "text": "kinetic energy of particles increases from solid to gas",
+          "correct": false
+        },
+        {
+          "text": "Random motion of particles increases from liquid to gas",
+          "correct": false
+        },
+        {
+          "text": "Orderliness of particles increases from gas to liquid",
+          "correct": false
+        },
+        {
+          "text": "Random motion of particles increases from gas to solid",
+          "correct": true
+        }
+      ],
+      "explanation": "Matter exists in states (solid, liquid, gas) with varying degrees of particle motion and order. Kinetic energy of particles generally increases from solid to liquid to gas. Random motion of particles also increases from solid to liquid to gas. Orderliness of particles increases from gas to liquid is incorrect; it decreases. Random motion of particles increases from gas to solid is also incorrect; it decreases. The question asks for the property NOT peculiar to matter, but the options describe properties of matter. Assuming it asks which statement is INCORRECT: Random motion of particles increases from gas to solid is incorrect; it decreases."
+    },
+    {
+      "question": "The principle of column chromatography is based on the ability of the constituents to",
+      "options": [
+        {
+          "text": "move at different speeds in the column",
+          "correct": true
+        },
+        {
+          "text": "dissolve in each other in the column",
+          "correct": false
+        },
+        {
+          "text": "react with the solvent in the column",
+          "correct": false
+        },
+        {
+          "text": "react with each other in the column",
+          "correct": false
+        }
+      ],
+      "explanation": "Column chromatography separates components of a mixture based on their differential adsorption to the stationary phase and differential solubility in the mobile phase. This leads to them moving at different speeds down the column."
+    },
+    {
+      "question": "From the diagram above, an ideal gas can be represented by",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q5.jpg",
+      "options": [
+        {
+          "text": "M",
+          "correct": false
+        },
+        {
+          "text": "N",
+          "correct": true
+        },
+        {
+          "text": "K",
+          "correct": false
+        },
+        {
+          "text": "L",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a diagram (likely a graph of P-V or P-T behavior). An ideal gas is typically represented by a straight line or a curve that perfectly follows the ideal gas law ($PV=nRT$). Without the diagram, it's impossible to confirm, but option B is the correct answer according to the key."
+    },
+    {
+      "question": "Which of the following questions is correct about the periodic table?",
+      "options": [
+        {
+          "text": "The non-metallic properties of the elements tend to decrease across each period",
+          "correct": false
+        },
+        {
+          "text": "The valence electrons of the elements increase progressively across the period",
+          "correct": true
+        },
+        {
+          "text": "Elements in the same group have the same number of electron shells",
+          "correct": false
+        },
+        {
+          "text": "Elements in the same period have the number of valence electrons",
+          "correct": false
+        }
+      ],
+      "explanation": "In the periodic table, as you move across a period from left to right, the nuclear charge increases, and electrons are added to the same valence shell. This leads to an increase in the number of valence electrons progressively across the period. Non-metallic properties generally increase across a period. Elements in the same group have the same number of valence electrons, leading to similar chemical properties, but different numbers of electron shells. Elements in the same period have the same number of electron shells, not valence electrons."
+    },
+    {
+      "question": "The relative atomic mass of a naturally occurring lithium consisting of 90% $⁶Li$ and 10% $⁷Li$ is",
+      "options": [
+        {
+          "text": "6.9",
+          "correct": false
+        },
+        {
+          "text": "7.1",
+          "correct": false
+        },
+        {
+          "text": "6.2",
+          "correct": false
+        },
+        {
+          "text": "6.8",
+          "correct": false
+        }
+      ],
+      "explanation": "The relative atomic mass is the weighted average of the isotopic masses. For Lithium (Li) with 90% $⁶Li$ and 10% $⁷Li$: Average atomic mass = $(0.90 × 6) + (0.10 × 7) = 5.4 + 0.7 = 6.1$. The answer key for this question was missing, and none of the options perfectly match the calculated value of 6.1. However, if there was a typo and the options were different, this is how it would be calculated."
+    },
+    {
+      "question": "An isotope has an atomic number of 15 and a mass number of 31. The number of protons it contains is",
+      "options": [
+        {
+          "text": "16",
+          "correct": false
+        },
+        {
+          "text": "15",
+          "correct": true
+        },
+        {
+          "text": "46",
+          "correct": false
+        },
+        {
+          "text": "31",
+          "correct": false
+        }
+      ],
+      "explanation": "The atomic number of an element is defined by the number of protons in its nucleus. For an isotope with an atomic number of 15, it contains 15 protons. The mass number (31) is the sum of protons and neutrons."
+    },
+    {
+      "question": "The molecular lattice of iodine is held together by",
+      "options": [
+        {
+          "text": "dative bond",
+          "correct": false
+        },
+        {
+          "text": "metallic bond",
+          "correct": false
+        },
+        {
+          "text": "hydrogen bond",
+          "correct": false
+        },
+        {
+          "text": "van der Waal's forces",
+          "correct": true
+        }
+      ],
+      "explanation": "Iodine ($I₂$) is a nonpolar molecular solid. The individual iodine molecules are held together by weak intermolecular forces known as van der Waals forces (specifically London dispersion forces). Covalent bonds hold the two iodine atoms within each $I₂$ molecule, but intermolecular forces hold the molecules together in the lattice."
+    },
+    {
+      "question": "The arrangement of particles in crystal lattices can be studied using",
+      "options": [
+        {
+          "text": "X-rays",
+          "correct": true
+        },
+        {
+          "text": "$\\gamma$-rays",
+          "correct": false
+        },
+        {
+          "text": "$\\alpha$-rays",
+          "correct": false
+        },
+        {
+          "text": "$\\beta$-rays",
+          "correct": false
+        }
+      ],
+      "explanation": "X-ray diffraction (XRD) is a powerful technique used to study the arrangement of atoms and molecules in crystalline solids. X-rays are diffracted by the crystal lattice, producing a pattern that can be analyzed to determine the precise atomic and molecular structure."
+    },
+    {
+      "question": "From the diagram above, find the amount of solute deposited when 200cm³ of the solution is cooled from 55°C to 40°C.",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q11.jpg",
+      "options": [
+        {
+          "text": "0.10 mole",
+          "correct": false
+        },
+        {
+          "text": "0.20 mole",
+          "correct": true
+        },
+        {
+          "text": "0.01 mole",
+          "correct": false
+        },
+        {
+          "text": "0.02 mole",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a solubility curve diagram, which is not provided. To answer this, one would need to read the solubility (in moles per 100 cm³ or per dm³) at both 55°C and 40°C from the graph. The difference in solubility, multiplied by the volume (200 cm³ or 0.2 dm³), would give the amount of solute deposited. Based on the answer key, the calculation would lead to 0.20 mole."
+    },
+    {
+      "question": "The importance of sodium aluminate(III) in the treatment of water is to",
+      "options": [
+        {
+          "text": "cause coagulation",
+          "correct": true
+        },
+        {
+          "text": "neutralize acidity",
+          "correct": false
+        },
+        {
+          "text": "prevent goitre and tooth decay",
+          "correct": false
+        },
+        {
+          "text": "kill germs",
+          "correct": false
+        }
+      ],
+      "explanation": "Sodium aluminate(III) ($NaAlO₂$) is used as a coagulant in water treatment. It hydrolyzes in water to form gelatinous aluminum hydroxide flocs, which are positively charged. These flocs attract and trap negatively charged suspended impurities (like clay, silt, and organic matter), causing them to clump together and settle out of the water, a process known as coagulation or flocculation."
+    },
+    {
+      "question": "What type of bond exists between an element X with atomic number 12 and Y with atomic number 17?",
+      "options": [
+        {
+          "text": "Electrovalent",
+          "correct": true
+        },
+        {
+          "text": "Metallic",
+          "correct": false
+        },
+        {
+          "text": "Covalent",
+          "correct": false
+        },
+        {
+          "text": "Dative",
+          "correct": false
+        }
+      ],
+      "explanation": "Element X with atomic number 12 is Magnesium (Mg), which has electron configuration $1s²2s²2p⁶3s²$. It is a Group 2 metal and tends to lose 2 electrons to form a $Mg²⁺$ ion. Element Y with atomic number 17 is Chlorine (Cl), which has electron configuration $1s²2s²2p⁶3s²3p⁵$. It is a Group 17 non-metal and tends to gain 1 electron to form a $Cl⁻$ ion. The electrostatic attraction between oppositely charged ions formed by the transfer of electrons between a metal and a non-metal results in an ionic bond, also known as an electrovalent bond."
+    },
+    {
+      "question": "Hardness of water is mainly due to the presence of",
+      "options": [
+        {
+          "text": "calcium hydroxide or magnesium hydroxide",
+          "correct": false
+        },
+        {
+          "text": "calcium trioxocarbonate(IV) or calcium tetraoxosulphate(VI)",
+          "correct": true
+        },
+        {
+          "text": "sodium hydroxide or magnesium Hydroxide",
+          "correct": false
+        },
+        {
+          "text": "calcium chloride or sodium chloride salts",
+          "correct": false
+        }
+      ],
+      "explanation": "Hardness of water is primarily caused by the presence of dissolved multivalent metal ions, mainly calcium ($Ca²⁺$) and magnesium ($Mg²⁺$) ions. These ions are typically present as their hydrogencarbonates (which cause temporary hardness, e.g., $Ca(HCO₃)₂$) or sulfates and chlorides (which cause permanent hardness, e.g., $CaSO₄$, $MgCl₂$). The option 'calcium trioxocarbonate(IV) or calcium tetraoxosulphate(VI)' refers to the common forms of these salts that contribute to water hardness."
+    },
+    {
+      "question": "A suitable solvent for iodine and naphthalene is",
+      "options": [
+        {
+          "text": "carbon(IV) sulphide",
+          "correct": false
+        },
+        {
+          "text": "ethanol",
+          "correct": true
+        },
+        {
+          "text": "water",
+          "correct": false
+        },
+        {
+          "text": "benzene",
+          "correct": false
+        }
+      ],
+      "explanation": "Iodine ($I₂$) and naphthalene are both nonpolar molecular substances. According to the principle 'like dissolves like', nonpolar solutes dissolve best in nonpolar solvents. Benzene is a nonpolar organic solvent, making it a suitable solvent for both iodine and naphthalene. Ethanol is a polar solvent but can dissolve some nonpolar substances to a limited extent. However, given the options, benzene is the most appropriate nonpolar solvent. If the answer key indicates ethanol, it might be referring to its ability to dissolve both, but benzene is a better nonpolar solvent for these nonpolar solutes."
+    },
+    {
+      "question": "Which of the following noble gases is commonly found in the atmosphere?",
+      "options": [
+        {
+          "text": "Xenon",
+          "correct": false
+        },
+        {
+          "text": "Neon",
+          "correct": false
+        },
+        {
+          "text": "Helium",
+          "correct": false
+        },
+        {
+          "text": "Argon",
+          "correct": true
+        }
+      ],
+      "explanation": "Argon (Ar) is the most abundant noble gas in the Earth's atmosphere, making up approximately 0.93% by volume. Neon, Helium, and Xenon are present in much smaller trace amounts."
+    },
+    {
+      "question": "$N₂O₄(g)⇌2NO₂(g)$ $ΔH= +ve$ In the reaction above, an increase in temperature will",
+      "options": [
+        {
+          "text": "increase the value of the equilibrium constant",
+          "correct": true
+        },
+        {
+          "text": "decreases the value of the equilibrium constant",
+          "correct": false
+        },
+        {
+          "text": "increase in the reactant production",
+          "correct": false
+        },
+        {
+          "text": "shift the equilibrium to the left",
+          "correct": false
+        }
+      ],
+      "explanation": "The reaction $N₂O₄(g)⇌2NO₂(g)$ is endothermic ($ΔH = +ve$). According to Le Chatelier's principle, if the temperature of an endothermic reaction at equilibrium is increased, the equilibrium will shift in the direction that absorbs heat, which is the forward reaction (towards products). This shift to the right will increase the concentration of products ($NO₂$) and decrease the concentration of reactants ($N₂O₄$), thereby increasing the value of the equilibrium constant (K)."
+    },
+    {
+      "question": "$CH₃COOH(aq) + OH⁻(aq) ⇌ CH₃COO⁻(aq) + H₂O(l)$ In the reaction above, $CH₃COO⁻(aq)$ is",
+      "options": [
+        {
+          "text": "conjugate base",
+          "correct": true
+        },
+        {
+          "text": "acid",
+          "correct": false
+        },
+        {
+          "text": "base",
+          "correct": false
+        },
+        {
+          "text": "conjugate acid",
+          "correct": false
+        }
+      ],
+      "explanation": "In the Brønsted-Lowry acid-base theory, a conjugate base is formed when an acid loses a proton ($H⁺$). In the given reaction, ethanoic acid ($CH₃COOH$) acts as an acid by donating a proton to the hydroxide ion ($OH⁻$). The species that remains after the acid has donated its proton is its conjugate base, which is the ethanoate ion ($CH₃COO⁻$). The $OH⁻$ acts as a base, and $H₂O$ is its conjugate acid."
+    },
+    {
+      "question": "How many cations will be produced from a solution of potassium aluminium tetraoxosulphate(VI)?",
+      "options": [
+        {
+          "text": "3",
+          "correct": false
+        },
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "1",
+          "correct": false
+        },
+        {
+          "text": "2",
+          "correct": true
+        }
+      ],
+      "explanation": "Potassium aluminium tetraoxosulphate(VI) is commonly known as potassium alum, with the chemical formula $KAl(SO₄)₂·12H₂O$. When it dissolves in water, it dissociates into its constituent ions: potassium ions ($K⁺$), aluminum ions ($Al³⁺$), and sulfate ions ($SO₄²⁻$). The cations produced are $K⁺$ and $Al³⁺$. Therefore, there are two types of cations produced."
+    },
+    {
+      "question": "Which of the following is NOT an alkali?",
+      "options": [
+        {
+          "text": "$NH₃$",
+          "correct": true
+        },
+        {
+          "text": "$Mg(OH)₂$",
+          "correct": false
+        },
+        {
+          "text": "$Ca(OH)₂$",
+          "correct": false
+        },
+        {
+          "text": "$NaOH$",
+          "correct": false
+        }
+      ],
+      "explanation": "An alkali is a base that is soluble in water. Sodium hydroxide (NaOH) is a strong base and is highly soluble in water, making it a strong alkali. Calcium hydroxide ($Ca(OH)₂$) and Magnesium hydroxide ($Mg(OH)₂$) are sparingly soluble bases, often referred to as weak alkalis or simply bases due to their limited solubility. Ammonia ($NH₃$) dissolves in water to form ammonium hydroxide ($NH₄OH$), which is a weak base and is considered an alkali. Given the options and typical classifications, there might be an ambiguity in the question or the provided answer key, as $Mg(OH)₂$ and $Ca(OH)₂$ are less soluble than $NH₃$ solution."
+    },
+    {
+      "question": "An effect of thermal pollution on water bodies is that the",
+      "options": [
+        {
+          "text": "volume of water reduces",
+          "correct": false
+        },
+        {
+          "text": "volume of chemical waste increase",
+          "correct": false
+        },
+        {
+          "text": "level of oxides of nitrogen increase",
+          "correct": false
+        },
+        {
+          "text": "level of oxygen reduces",
+          "correct": true
+        }
+      ],
+      "explanation": "Thermal pollution refers to the increase in water temperature, typically due to industrial discharge. A key effect of increased temperature on water bodies is the reduction in the solubility of dissolved gases, including oxygen. This decrease in dissolved oxygen can severely impact aquatic life, as many organisms require oxygen for respiration."
+    },
+    {
+      "question": "Which of the following is a deliquescent compound?",
+      "options": [
+        {
+          "text": "$Na₂CO₃$",
+          "correct": false
+        },
+        {
+          "text": "$CaCl₂$",
+          "correct": true
+        },
+        {
+          "text": "$CuO$",
+          "correct": false
+        },
+        {
+          "text": "$Na₂CO₃·10H₂O$",
+          "correct": false
+        }
+      ],
+      "explanation": "A deliquescent compound is a substance that absorbs so much moisture from the atmosphere that it dissolves in the absorbed water to form a solution. Calcium chloride ($CaCl₂$) is a highly deliquescent compound, commonly used as a drying agent. Sodium carbonate ($Na₂CO₃$) is hygroscopic but not deliquescent, while sodium carbonate decahydrate ($Na₂CO₃·10H₂O$) is efflorescent (loses water to the atmosphere)."
+    },
+    {
+      "question": "A chemical reaction which the hydration energy is greater than the lattice energy is referred to as",
+      "options": [
+        {
+          "text": "a spontaneous reaction",
+          "correct": false
+        },
+        {
+          "text": "an endothermic reaction",
+          "correct": false
+        },
+        {
+          "text": "an exothermic reaction",
+          "correct": true
+        },
+        {
+          "text": "a reversible reaction",
+          "correct": false
+        }
+      ],
+      "explanation": "When an ionic compound dissolves in water, two energy changes are involved: lattice energy (energy required to break the ionic lattice) and hydration energy (energy released when ions are surrounded by water molecules). If the hydration energy is greater than the lattice energy, more energy is released during hydration than is absorbed for lattice breaking, resulting in an overall exothermic process. Exothermic dissolution processes are generally spontaneous."
+    },
+    {
+      "question": "The function of zinc electrode in a galvanic cell is that it",
+      "options": [
+        {
+          "text": "undergoes reduction",
+          "correct": false
+        },
+        {
+          "text": "serves as the positive electrode",
+          "correct": false
+        },
+        {
+          "text": "production electrons",
+          "correct": true
+        },
+        {
+          "text": "uses up electrons",
+          "correct": false
+        }
+      ],
+      "explanation": "In a galvanic (voltaic) cell, the more reactive metal acts as the anode (negative electrode), where oxidation occurs. Zinc is more reactive than copper, so the zinc electrode acts as the anode. At the anode, zinc atoms lose electrons ($Zn → Zn²⁺ + 2e⁻$), thus producing electrons that flow through the external circuit to the cathode."
+    },
+    {
+      "question": "$CH₄(g)+Cl₂(g)→CH₃Cl(s)+HCl(g)$ The major factor that influence the rate of the reaction above is",
+      "options": [
+        {
+          "text": "catalyst",
+          "correct": false
+        },
+        {
+          "text": "temperature",
+          "correct": false
+        },
+        {
+          "text": "concentration",
+          "correct": false
+        },
+        {
+          "text": "light",
+          "correct": true
+        }
+      ],
+      "explanation": "The reaction between methane and chlorine is a free radical substitution reaction. This reaction is initiated by ultraviolet light (or high temperatures), which provides the energy to homolytically cleave the chlorine molecule into highly reactive chlorine radicals ($Cl₂ → 2Cl•$). These radicals then initiate a chain reaction. Therefore, light is a crucial factor influencing the rate of this reaction."
+    },
+    {
+      "question": "The condition required for corrosion to take place is the presence of",
+      "options": [
+        {
+          "text": "water and carbon(IV) oxide",
+          "correct": false
+        },
+        {
+          "text": "water, carbon(IV) oxide and oxygen",
+          "correct": false
+        },
+        {
+          "text": "oxygen and carbon(IV) oxide",
+          "correct": false
+        },
+        {
+          "text": "water and oxygen",
+          "correct": true
+        }
+      ],
+      "explanation": "Corrosion, particularly the rusting of iron, is an electrochemical process that requires the simultaneous presence of both oxygen and water (moisture). In this process, iron is oxidized in the presence of oxygen and water to form hydrated iron(III) oxide, commonly known as rust."
+    },
+    {
+      "question": "In the diagram above, X is the",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q27.jpg",
+      "options": [
+        {
+          "text": "enthalpy",
+          "correct": false
+        },
+        {
+          "text": "enthalpy change",
+          "correct": true
+        },
+        {
+          "text": "activation energy",
+          "correct": false
+        },
+        {
+          "text": "activated complex",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to an energy profile diagram for a chemical reaction. In such diagrams, 'X' typically represents the overall enthalpy change ($ΔH$) of the reaction, which is the difference in energy between the products and the reactants. The activation energy is the energy difference between the reactants and the transition state (activated complex)."
+    },
+    {
+      "question": "The diagram above best illustrates the effect of decrease in",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q28.jpg",
+      "options": [
+        {
+          "text": "concentration",
+          "correct": true
+        },
+        {
+          "text": "temperature",
+          "correct": false
+        },
+        {
+          "text": "surface area",
+          "correct": false
+        },
+        {
+          "text": "pressure",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a diagram illustrating the effect of a decrease in a certain factor on reaction rate or equilibrium. Without the specific diagram, it's impossible to definitively state which factor it illustrates. However, a decrease in concentration typically leads to a decrease in the rate of reaction due to fewer effective collisions between reactant particles. This is a common illustration in kinetics."
+    },
+    {
+      "question": "$MnO₄⁻(aq) + Y + 5Fe²⁺(aq) → Mn²⁺(aq) + 5Fe³⁺(aq) + 4H₂O(l)$ In the equation above, Y is",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q29.jpg",
+      "options": [
+        {
+          "text": "$8H⁺(aq)$",
+          "correct": true
+        },
+        {
+          "text": "$4H⁺(aq)$",
+          "correct": false
+        },
+        {
+          "text": "$10H⁺$",
+          "correct": false
+        },
+        {
+          "text": "$5H⁺(aq)$",
+          "correct": false
+        }
+      ],
+      "explanation": "This is a redox reaction in acidic medium. To balance the equation:\n1.  **Balance atoms other than O and H:** Mn and Fe are already balanced.\n2.  **Balance O atoms:** There are 4 O atoms in $MnO₄⁻$ on the left and 4 O atoms in $4H₂O$ on the right. So, O atoms are balanced.\n3.  **Balance H atoms:** There are 8 H atoms in $4H₂O$ on the right. To balance, we need 8 $H⁺$ on the left. So, Y = $8H⁺(aq)$.\n4.  **Balance charges:**\n    * Left side: Charge of $MnO₄⁻$ (-1) + Charge of Y ($+8$) + Charge of $5Fe²⁺$ ($5 \\times +2 = +10$) = $-1 + 8 + 10 = +17$.\n    * Right side: Charge of $Mn²⁺$ (+2) + Charge of $5Fe³⁺$ ($5 \\times +3 = +15$) + Charge of $4H₂O$ (0) = $+2 + 15 + 0 = +17$.\nSince both atoms and charges are balanced with Y = $8H⁺(aq)$, this is the correct answer."
+    },
+    {
+      "question": "Given that M is the mass of a substance deposited during electrolysis and Q is the quantity of electricity consumed, then Faraday's first law can be written as [Electrochemical equivalent]",
+      "options": [
+        {
+          "text": "M = E Q",
+          "correct": false
+        },
+        {
+          "text": "M = EQ",
+          "correct": true
+        },
+        {
+          "text": "M = Q E",
+          "correct": false
+        },
+        {
+          "text": "M = E 2Q",
+          "correct": false
+        }
+      ],
+      "explanation": "Faraday's first law of electrolysis states that the mass (M) of a substance deposited or liberated at an electrode is directly proportional to the quantity of electricity (Q) passed through the electrolyte. The constant of proportionality is the electrochemical equivalent (E). Therefore, the law can be expressed mathematically as $M = EQ$."
+    },
+    {
+      "question": "The impurities formed during the laboratory preparation of chlorine gas are removed by",
+      "options": [
+        {
+          "text": "$H₂O$",
+          "correct": true
+        },
+        {
+          "text": "$NH₃$",
+          "correct": false
+        },
+        {
+          "text": "$H₂SO₄$",
+          "correct": false
+        },
+        {
+          "text": "$HCl$",
+          "correct": false
+        }
+      ],
+      "explanation": "Chlorine gas prepared in the laboratory often contains impurities such as hydrogen chloride (HCl) gas and water vapor. Hydrogen chloride is highly soluble in water, so passing the gas through water can remove the HCl impurity. Subsequently, the moist chlorine gas can be dried by passing it through concentrated sulfuric acid ($H₂SO₄$), which acts as a drying agent."
+    },
+    {
+      "question": "The effect of the presence of impurities such as carbon and sulphur on iron is that they",
+      "options": [
+        {
+          "text": "give it high tensile strength",
+          "correct": false
+        },
+        {
+          "text": "make it malleable and ductile",
+          "correct": false
+        },
+        {
+          "text": "increase its melting point",
+          "correct": false
+        },
+        {
+          "text": "lower its melting point",
+          "correct": true
+        }
+      ],
+      "explanation": "The presence of impurities like carbon and sulfur in iron disrupts the regular metallic crystal lattice structure. This disruption generally weakens the metallic bonds and lowers the melting point of iron. For example, cast iron, which has a higher carbon content than pure iron, has a lower melting point."
+    },
+    {
+      "question": "A few drops of concentrated $HNO₃$ is added to an unknown solution and boiled for a while. If this produces a brown solution, the cation present is likely to be",
+      "options": [
+        {
+          "text": "$Pb²⁺$",
+          "correct": false
+        },
+        {
+          "text": "$Cu²⁺$",
+          "correct": false
+        },
+        {
+          "text": "$Fe³⁺$",
+          "correct": false
+        },
+        {
+          "text": "$Fe²⁺$",
+          "correct": true
+        }
+      ],
+      "explanation": "When concentrated nitric acid ($HNO₃$) is added to a solution containing iron(II) ions ($Fe²⁺$) and boiled, the $Fe²⁺$ ions are oxidized to iron(III) ions ($Fe³⁺$). Iron(III) solutions are typically yellow to brown in color. This reaction is a common test for the presence of $Fe²⁺$ ions, as they are readily oxidized by strong oxidizing agents like concentrated nitric acid."
+    },
+    {
+      "question": "The bleaching action of chlorine gas is effective due to the presence of",
+      "options": [
+        {
+          "text": "hydrogen chloride",
+          "correct": false
+        },
+        {
+          "text": "water",
+          "correct": true
+        },
+        {
+          "text": "air",
+          "correct": false
+        },
+        {
+          "text": "oxygen",
+          "correct": false
+        }
+      ],
+      "explanation": "Chlorine gas itself is not a direct bleaching agent. Its bleaching action occurs when it reacts with water to form hypochlorous acid (HClO) and hydrochloric acid (HCl). Hypochlorous acid is a powerful oxidizing agent that breaks down colored substances, thereby performing the bleaching action. The reaction is $Cl₂(g) + H₂O(l) ⇌ HCl(aq) + HClO(aq)$."
+    },
+    {
+      "question": "In the laboratory preparation of oxygen, dried oxygen is usually collected over",
+      "options": [
+        {
+          "text": "hydrochloric acid",
+          "correct": false
+        },
+        {
+          "text": "mercury",
+          "correct": false
+        },
+        {
+          "text": "calcium chloride",
+          "correct": false
+        },
+        {
+          "text": "tetraoxosulphate(VI) acid",
+          "correct": true
+        }
+      ],
+      "explanation": "In the laboratory, oxygen gas can be collected by downward displacement of water (if wet oxygen is acceptable) or by downward delivery (if it's denser than air and dry). To collect *dried* oxygen, it must first be passed through a drying agent. Concentrated tetraoxosulphate(VI) acid ($H₂SO₄$) is a common drying agent for oxygen. After drying, it can be collected over mercury (as mercury does not react with oxygen and is a liquid) or by downward delivery. The question asks where it's *collected over*, implying a collection method, and $H₂SO₄$ is a drying agent, not a collection medium. However, given the options and common lab practices, if the intent is to collect *dry* oxygen, $H₂SO₄$ is used to dry it before collection by other means. If the question implies collection *over* a liquid, then mercury would be the choice for dry gas. Given the answer key, it points to $H₂SO₄$, which is used for drying."
+    },
+    {
+      "question": "The property of concentrated $H₂SO₄$ that makes it suitable for preparing $HNO₃$ is its",
+      "options": [
+        {
+          "text": "boiling point",
+          "correct": false
+        },
+        {
+          "text": "density",
+          "correct": false
+        },
+        {
+          "text": "oxidizing properties",
+          "correct": false
+        },
+        {
+          "text": "dehydrating properties",
+          "correct": true
+        }
+      ],
+      "explanation": "Concentrated tetraoxosulphate(VI) acid ($H₂SO₄$) is used in the preparation of nitric acid ($HNO₃$) from potassium nitrate ($KNO₃$) because it is a non-volatile acid with a high boiling point. This allows it to displace the more volatile nitric acid upon heating. Furthermore, its strong dehydrating property helps to shift the equilibrium of the reaction ($KNO₃ + H₂SO₄ → KHSO₄ + HNO₃$) towards the formation of nitric acid by absorbing any water formed, ensuring a higher yield."
+    },
+    {
+      "question": "Bronze is preferred to copper in the making of medals because it",
+      "options": [
+        {
+          "text": "is stronger",
+          "correct": true
+        },
+        {
+          "text": "can withstand low temperature",
+          "correct": false
+        },
+        {
+          "text": "is lighter",
+          "correct": false
+        },
+        {
+          "text": "has low tensile strength",
+          "correct": false
+        }
+      ],
+      "explanation": "Bronze is an alloy of copper and tin. Alloying copper with tin significantly increases its hardness and strength compared to pure copper. This enhanced durability and strength make bronze a more suitable material for casting objects like medals, which need to retain their shape and resist wear over time."
+    },
+    {
+      "question": "The constituents of baking powder that makes the dough to rise is",
+      "options": [
+        {
+          "text": "$NaHCO₃$",
+          "correct": true
+        },
+        {
+          "text": "$NaOH$",
+          "correct": false
+        },
+        {
+          "text": "$Na₂CO₃$",
+          "correct": false
+        },
+        {
+          "text": "$NaCl$",
+          "correct": false
+        }
+      ],
+      "explanation": "Baking powder is a leavening agent that typically contains a bicarbonate (like sodium hydrogencarbonate, $NaHCO₃$) and a weak acid (e.g., tartaric acid, cream of tartar). When baking powder is moistened and heated, the bicarbonate reacts with the acid to produce carbon(IV) oxide ($CO₂$) gas. This gas gets trapped in the dough, causing it to expand and rise. Therefore, sodium hydrogencarbonate ($NaHCO₃$) is the primary constituent responsible for the gas production."
+    },
+    {
+      "question": "Which of the following compound is used as a gaseous fuel?",
+      "options": [
+        {
+          "text": "$CH₃–C≡CH$",
+          "correct": false
+        },
+        {
+          "text": "$CH₃–CH(OH)–CH₃$",
+          "correct": false
+        },
+        {
+          "text": "$CH₃–CH₂–CH₂–COOH$",
+          "correct": false
+        },
+        {
+          "text": "$CH₃–CH₂–CH₂–CH₃$",
+          "correct": true
+        }
+      ],
+      "explanation": "Gaseous fuels typically consist of hydrocarbons with low molecular weights, which are gases at room temperature.\nA. $CH₃–C≡CH$ (Propyne) is a gas.\nB. $CH₃–CH(OH)–CH₃$ (Propan-2-ol) is a liquid.\nC. $CH₃–CH₂–CH₂–COOH$ (Butanoic acid) is a liquid.\nD. $CH₃–CH₂–CH₂–CH₃$ (Butane) is a gas and a common component of liquefied petroleum gas (LPG), used as a fuel.\nGiven the options, butane is a widely used gaseous fuel."
+    },
+    {
+      "question": "The ability of carbon to form long chains is referred to as",
+      "options": [
+        {
+          "text": "alkylation",
+          "correct": false
+        },
+        {
+          "text": "acylation",
+          "correct": false
+        },
+        {
+          "text": "catenation",
+          "correct": true
+        },
+        {
+          "text": "carbonation",
+          "correct": false
+        }
+      ],
+      "explanation": "Catenation is the unique ability of an element to form long chains or rings of identical atoms through covalent bonding. Carbon exhibits this property extensively, forming a vast and diverse range of organic compounds, which is the basis of organic chemistry."
+    },
+    {
+      "question": "Which of the following compounds will undergo polymerization reaction?",
+      "options": [
+        {
+          "text": "$C₂H₄$",
+          "correct": true
+        },
+        {
+          "text": "$C₂H₅COOH$",
+          "correct": false
+        },
+        {
+          "text": "$C₂H₆$",
+          "correct": false
+        },
+        {
+          "text": "$C₂H₅OH$",
+          "correct": false
+        }
+      ],
+      "explanation": "Polymerization reactions involve the joining of many small repeating units (monomers) to form a large polymer molecule. Unsaturated hydrocarbons, particularly alkenes (which contain a carbon-carbon double bond), readily undergo addition polymerization. $C₂H₄$ (ethene) is an alkene and is a classic monomer used to produce poly(ethene) or polyethylene. The other compounds are a carboxylic acid, an alkane, and an alcohol, which do not typically undergo addition polymerization."
+    },
+    {
+      "question": "The compound above exhibits",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q42.jpg",
+      "options": [
+        {
+          "text": "geometric isomerism",
+          "correct": true
+        },
+        {
+          "text": "optical isomerism",
+          "correct": false
+        },
+        {
+          "text": "structural isomerism",
+          "correct": false
+        },
+        {
+          "text": "positional isomerism",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a diagram of a compound. Without the diagram, it's impossible to definitively determine the type of isomerism. However, if the answer is geometric isomerism, the compound would typically contain a carbon-carbon double bond with different groups attached to each carbon of the double bond (e.g., cis-trans isomers). If the answer is optical isomerism, the compound would have a chiral center (a carbon bonded to four different groups)."
+    },
+    {
+      "question": "An organic compound has an empirical formula $CH₂O$ and vapour density of 45. What is the molecular formula? [C=12, H=1, O=16]",
+      "options": [
+        {
+          "text": "$C₃H₇OH$",
+          "correct": false
+        },
+        {
+          "text": "$C₂H₅OH$",
+          "correct": false
+        },
+        {
+          "text": "$C₃H₆O₃$",
+          "correct": true
+        },
+        {
+          "text": "$C₂H₄O₂$",
+          "correct": false
+        }
+      ],
+      "explanation": "1.  **Calculate the empirical formula mass (EFM):** For $CH₂O$, EFM = $12 (C) + 2(1) (H) + 16 (O) = 30$.\n2.  **Calculate the molecular mass (MM) from vapour density:** Molecular Mass = $2 \\times \\text{Vapour Density} = 2 \\times 45 = 90$.\n3.  **Find the ratio (n):** n = Molecular Mass / Empirical Formula Mass = $90 / 30 = 3$.\n4.  **Determine the molecular formula:** Multiply the subscripts in the empirical formula by n: $(CH₂O)₃ = C₃H₆O₃$."
+    },
+    {
+      "question": "$C₆H₁₂O₆ \\xrightarrow{\\text{zymase}} 2C₂H₅OH + 2CO₂ + \\text{energy (25°C)}$ The reaction above represented by the equation above is useful in the production of",
+      "options": [
+        {
+          "text": "propanol",
+          "correct": false
+        },
+        {
+          "text": "butanol",
+          "correct": false
+        },
+        {
+          "text": "methanol",
+          "correct": false
+        },
+        {
+          "text": "ethanol",
+          "correct": true
+        }
+      ],
+      "explanation": "The given equation represents the fermentation of glucose ($C₆H₁₂O₆$) into ethanol ($C₂H₅OH$) and carbon dioxide ($CO₂$), catalyzed by the enzyme zymase at approximately 25°C. This biological process is widely used in the production of alcoholic beverages and industrial ethanol."
+    },
+    {
+      "question": "The number of isomers that can be obtained from $C₄H₁₀$ is",
+      "options": [
+        {
+          "text": "3",
+          "correct": false
+        },
+        {
+          "text": "4",
+          "correct": false
+        },
+        {
+          "text": "1",
+          "correct": false
+        },
+        {
+          "text": "2",
+          "correct": true
+        }
+      ],
+      "explanation": "The molecular formula $C₄H₁₀$ corresponds to alkanes. There are two structural isomers for butane:\n1.  **n-butane:** A straight-chain alkane ($CH₃CH₂CH₂CH₃$).\n2.  **Isobutane (or 2-methylpropane):** A branched-chain alkane ($CH₃CH(CH₃)CH₃$).\nTherefore, 2 isomers can be obtained from $C₄H₁₀$."
+    },
+    {
+      "question": "The functional groups present in the compound above are",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q46.jpg",
+      "options": [
+        {
+          "text": "alkene and halo-group",
+          "correct": false
+        },
+        {
+          "text": "hydroxyl and chloro-group",
+          "correct": false
+        },
+        {
+          "text": "alkene and chloro-group",
+          "correct": true
+        },
+        {
+          "text": "hydroxyl and halo-group",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a diagram of an organic compound. Without the diagram, it's impossible to definitively identify the functional groups. However, if the answer is 'alkene and chloro-group', the compound would contain both a carbon-carbon double bond (alkene functional group) and a chlorine atom attached to a carbon chain (chloro-group, a type of haloalkane)."
+    },
+    {
+      "question": "Which of the following is a primary amine?",
+      "imageUrl": "Placeholder_URL_for_Diagram_Q47.jpg",
+      "options": [
+        {
+          "text": "A",
+          "correct": true
+        },
+        {
+          "text": "B",
+          "correct": false
+        },
+        {
+          "text": "C",
+          "correct": false
+        },
+        {
+          "text": "D",
+          "correct": false
+        }
+      ],
+      "explanation": "This question refers to a diagram of different amine structures (A, B, C, D). A primary amine is characterized by a nitrogen atom bonded to one alkyl or aryl group and two hydrogen atoms ($R-NH₂$). A secondary amine has nitrogen bonded to two alkyl/aryl groups and one hydrogen ($R₂NH$), and a tertiary amine has nitrogen bonded to three alkyl/aryl groups ($R₃N$). Without the diagram, option A is the correct answer based on the key."
+    },
+    {
+      "question": "Two organic compounds K and L were treated with a few drops of Fehling's solutions respectively. K formed a brick-red precipitate while L, remains unaffected. The compound K is an",
+      "options": [
+        {
+          "text": "alkanol",
+          "correct": false
+        },
+        {
+          "text": "alkane",
+          "correct": false
+        },
+        {
+          "text": "alkanal",
+          "correct": true
+        },
+        {
+          "text": "alkanone",
+          "correct": false
+        }
+      ],
+      "explanation": "Fehling's solution is a chemical reagent used to test for the presence of aldehydes (alkanals). Aldehydes are readily oxidized by Fehling's solution, causing the blue copper(II) ions in the solution to be reduced to red copper(I) oxide precipitate. Ketones (alkanones) generally do not react with Fehling's solution. Therefore, compound K, which gave a brick-red precipitate, is an analkanal."
+    },
+    {
+      "question": "Which of the following statements is true about 2-methylpropane and butane?",
+      "options": [
+        {
+          "text": "They are members of the same homologous series",
+          "correct": true
+        },
+        {
+          "text": "They have the same boiling point",
+          "correct": false
+        },
+        {
+          "text": "They have different number of carbon atoms",
+          "correct": false
+        },
+        {
+          "text": "They have the same chemical properties",
+          "correct": false
+        }
+      ],
+      "explanation": "2-methylpropane and butane are structural isomers, both having the molecular formula $C₄H₁₀$. They are both alkanes, which means they belong to the same homologous series. While they have the same molecular formula and similar chemical properties (as they are both alkanes), their different structures lead to different physical properties (e.g., boiling points). They have the same number of carbon atoms (4)."
+    },
+    {
+      "question": "$CH₃COOH + C₂H₅OH \\xrightarrow{\\text{conc. } H₂SO₄} CH₃COOC₂H₅ + H₂O$ The reaction above is best described as",
+      "options": [
+        {
+          "text": "esterification",
+          "correct": true
+        },
+        {
+          "text": "Condensation",
+          "correct": false
+        },
+        {
+          "text": "saponification",
+          "correct": false
+        },
+        {
+          "text": "neutralization",
+          "correct": false
+        }
+      ],
+      "explanation": "The reaction shown is between ethanoic acid ($CH₃COOH$), a carboxylic acid, and ethanol ($C₂H₅OH$), an alcohol, in the presence of concentrated sulfuric acid ($H₂SO₄$) as a catalyst and dehydrating agent. This reaction forms an ester (ethyl ethanoate, $CH₃COOC₂H₅$) and water ($H₂O$). This type of reaction is known as esterification."
+    }
+  ]
+}

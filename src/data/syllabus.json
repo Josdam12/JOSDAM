@@ -1,0 +1,24 @@
+{
+  "jamb": {
+    "Chemistry": {
+      "topics": ["Separation of mixtures", "Atomic Structure", "Periodic Table"],
+      "downloadUrl": "/pdfs/jamb_chemistry.pdf"
+    },
+    "Mathematics": {
+      "topics": ["Number bases", "Logarithms", "Quadratic Equations"],
+      "downloadUrl": "/pdfs/jamb_mathematics.pdf"
+    }
+  },
+  "waec": {
+    "Chemistry": {
+      "topics": ["Stoichiometry", "Organic Chemistry"],
+      "downloadUrl": "/pdfs/waec_chemistry.pdf"
+    }
+  },
+  "neco": {
+    "Biology": {
+      "topics": ["Cell structure", "Photosynthesis"],
+      "downloadUrl": "/pdfs/neco_biology.pdf"
+    }
+  }
+}
